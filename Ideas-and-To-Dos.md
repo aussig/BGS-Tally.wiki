@@ -4,3 +4,4 @@
 * Ability to click a button to add a CZ win (H / M / L in space / on foot).  Grrr there are no Journal entries for these.
 * Ability to clear progress, with warning.
 * Ability to shorten faction names to abbreviations
+* Ability to report only primary mission +ve INF changes, not secondary -ve INF
