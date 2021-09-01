@@ -5,3 +5,4 @@
 * Ability to clear progress, with warning.
 * Ability to shorten faction names to abbreviations
 * Ability to report only primary mission +ve INF changes, not secondary -ve INF
+* Expand missions that contribute to elections, particularly odyssey on-foot non-violent
