@@ -36,7 +36,7 @@ Open the Plugins panel within the settings screen:
 
 ### Step 7 - Open the Plugins Folder
 
-Click the _Open..._ button which will open a Windows File Browser where all your EDMC plugins are installed.
+Click the _Open_ button which will open a Windows File Browser where all your EDMC plugins are installed.
 
 [[/images/installation/4.png| width=500px | alt=EDMC Open Plugin File Browser]]
 
@@ -50,6 +50,37 @@ Quit EDMC and restart it, you should now see a new panel in your main EDMC windo
 
 [[/images/installation/5.png| width=500px | alt=EDMC With BGS Tally]]
 
+If you can see the panel, everything is installed and working.
+
 
 ## Setup
 
+### Step 1 - Open the EDMC Settings Screen (again)
+
+Open the EDMC settings screen again:
+
+[[/images/setup/1.png| width=500px | alt=EDMC Settings Menu]]
+
+### Step 2 - Open the BGS Tally Settings Panel
+
+This time, open the BGS Tally settings tab:
+
+[[/images/setup/2.png| width=500px | alt=BGS Tally Settings]]
+
+### Step 3 - Switch the Plugin On
+
+Check the _BGS Tally Active_ checkbox:
+
+[[/images/setup/3.png| width=500px | alt=BGS Tally Active Checkbox]]
+
+### Step 4 - Enable Discord Integration
+
+If you want to be able to post to Discord with a single click, paste in your Discord Webhook. You can get this from your Discord server administrator:
+
+[[/images/setup/4.png| width=500px | alt=Discord Webhook]]
+
+### Step 5 - Set Discord Username
+
+If you have enabled posting to Discord, set your Discord username here so that the post will be labelled with your username (otherwise it will just show as a 'Bot' post):
+
+[[/images/setup/5.png| width=500px | alt=Discord Username]]
