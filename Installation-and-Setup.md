@@ -84,3 +84,7 @@ If you want to be able to post to Discord with a single click, paste in your Dis
 If you have enabled posting to Discord, set your Discord username here so that the post will be labelled with your username (otherwise it will just show as a 'Bot' post):
 
 [[/images/setup/5.png| width=500px | alt=Discord Username]]
+
+### Step 6 - Close the Settings
+
+Close the settings panel by clicking _OK_. The plugin is now all set up and ready to go.
