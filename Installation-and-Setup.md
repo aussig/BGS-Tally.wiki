@@ -40,7 +40,7 @@ Click the _Open_ button which will open a Windows File Browser where all your ED
 
 ### Step 8 - Move BGS Tally to the Plugins Folder
 
-Move the `BGS-Tally` folder you extracted from the zip in step 3 from your _Downloads_ folder into the plugins folder opened in step 7.
+Move the `BGS-Tally` folder you extracted from the zip earlier into the plugins folder opened in the previous step.
 
 ### Step 9 - Quit and Restart EDMC
 
