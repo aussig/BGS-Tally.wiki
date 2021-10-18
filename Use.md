@@ -60,6 +60,6 @@ The _Copy to Clipboard_ button does just that - copies the contents of the Disco
 
 The _Post to Discord_ button automatically posts your activity to the Discord channel associated with the webhook in the settings.
 
-If you have already posted in the same session, your previous Discord message will be automatically updated to reflect your latest BGS work.
-
 [[/images/basic-use/7.png| width=500px | alt=Discord Post]]
+
+If you have already posted in the same session, your previous Discord message will be automatically updated to reflect your latest BGS work.

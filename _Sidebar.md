@@ -1,2 +1,3 @@
-* Home
-* Installation and Setup
+* [[Home]]
+* [[Installation and Setup]]
+* [[Use]]
