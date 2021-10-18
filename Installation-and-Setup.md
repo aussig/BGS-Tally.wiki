@@ -1,5 +1,3 @@
-# Installation and Setup
-
 ## Installation
 
 ### Step 1 - Install EDMC
@@ -42,7 +40,7 @@ Click the _Open_ button which will open a Windows File Browser where all your ED
 
 ### Step 8 - Move BGS Tally to the Plugins Folder
 
-Move the `BGS-Tally` folder you extracted from the zip in step 3 from your _Downloads_ folder into the plugins folder from step 7.
+Move the `BGS-Tally` folder you extracted from the zip in step 3 from your _Downloads_ folder into the plugins folder opened in step 7.
 
 ### Step 9 - Quit and Restart EDMC
 
