@@ -6,14 +6,12 @@ Each of these is shown in its own window - access them both from the main EDMC w
 
 [[/images/basic-use/1.png| width=500px | alt=BGS Tally Main Buttons]]
 
-This panel also shows whether the plugin is currently active, and also when the last tick was.
+The panel also shows whether the plugin is currently active, and also when the last tick was.
 
 
 ### Activity Window
 
-The current and previous activity windows work in exactly the same way:
-
-[[/images/basic-use/2.png| width=500px | alt=BGS Tally Activity Window]]
+The current and previous activity windows work in exactly the same way.
 
 #### Tabs
 
@@ -23,7 +21,7 @@ At the top of the window are a set of tabs, one for each system you have visited
 
 #### Factions
 
-The factions in the system are listed below in a table, with the following columns:
+The factions in the selected system are listed below in a table, with the following columns:
 
 * **State** The state the faction is currently experiencing
 * **INF Pri** The primary Influence you have accumulated for this faction through missions. "Primary" means the mission originated for this faction.
