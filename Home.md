@@ -2,7 +2,7 @@
 
 This is a plugin to track and report on your personal Background Simulation (BGS) activity in Elite Dangerous. It generates Discord-ready text, summarising your activity for various factions, that can either be copied-and-pasted or automatically posted to Discord at the click of a button.
 
-[[/images/basic-use/7.png| width=500px | alt=Discord Post]]
+[[/images/basic-use/7.png | alt=Discord Post]]
 
 ## It Tracks BGS Activity
 
@@ -12,15 +12,18 @@ The plugin ***automatically*** tracks the following activities, for each faction
 1. Election / War / CivilWar mission count
 1. Total trade profit, and negative trade loss
 1. Cartographic data sold
+1. Exobiology data sold
 1. Bounty Vouchers claimed
 1. Combat Bonds claimed
 1. Missions Failed
 1. Ships murdered
+1. On-foot Conflict Zones, and names of settlements fought at
 
-Also, it allows you to ***manually*** tally up your Conflict Zone wins. These can't currently be tracked automatically because the game doesn't let the plugin know when a win has happened.
+Also, it allows you to ***manually*** tally up your in-space Conflict Zone wins. These can't currently be tracked automatically because the game doesn't let the plugin know when a win has happened.
 
 ## It Reports BGS Activity
 
 The plugin allows you to report your activity to a Discord server of your choice at the click of a button.
 
 If you prefer to do this manually, there is also a quick copy-to-clipboard button for the activity report.
+

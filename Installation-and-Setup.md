@@ -67,7 +67,7 @@ This time, open the BGS Tally settings tab:
 
 ### Step 3 - Switch the Plugin On
 
-Check the _BGS Tally Active_ checkbox:
+Ensure the _BGS Tally Active_ checkbox is ticked:
 
 [[/images/setup/3.png| width=500px | alt=BGS Tally Active Checkbox]]
 
