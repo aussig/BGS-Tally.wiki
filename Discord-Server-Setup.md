@@ -1,0 +1,17 @@
+## Discord Server Setup
+
+The plugin generates Discord-ready text for copying-and-pasting manually into Discord and it also supports direct posting into a Discord server of your choice using a webhook. You will need to create this webhook on your Discord server first.
+
+The steps are as follows:
+
+1. In your Discord server, click the Cog / Gear icon &#9881; alongside the channel name.
+2. In the menu that appears, click _Integrations_.
+3. In the Webhooks panel, click _Create Webhook_.  (If you have any webhooks already set up on the channel, instead click _View Webhooks_ and then _New Webhook_).
+4. In the _Name_ field, give your webhook a name, for example 'BGS Tally' would be sensible.
+5. Click _Copy Webhook URL_.
+6. In EDMC, go to _File_ &rarr; _Settings_ &rarr; _BGS Tally_ and paste the Webhook URL into the _Discord Webhook URL_ field.
+7. Optionally, you can also set a username that the Discord post will appear as - type this into the _Discord Post as User_ field. It would be sensible to type in your Discord username, but you can use anything you like.
+
+Once the connection is configured, a new button will appear on the BGS Tally windows titled _Post to Discord_. This will automatically send your report to your Discord server via the Webhook you have configured.
+
+If you post again within the same tick, the plugin will **update** your previous post, rather than creating a second post.

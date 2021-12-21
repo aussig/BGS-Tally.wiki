@@ -77,6 +77,8 @@ If you want to be able to post to Discord with a single click, paste in your Dis
 
 [[/images/setup/4.png| width=500px | alt=Discord Webhook]]
 
+If you manage your own Discord server, **[instructions for setting up the webhook within Discord are here](https://github.com/aussig/BGS-Tally/wiki/Discord-Server-Setup)**.
+
 ### Step 5 - Set Discord Username
 
 If you have enabled posting to Discord, set your Discord username here so that the post will be labelled with your username (otherwise it will just show as a 'Bot' post):
