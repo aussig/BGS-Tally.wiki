@@ -26,7 +26,9 @@ The factions in the selected system are listed below in a table, with the follow
 * **State** The state the faction is currently experiencing
 * **INF Pri** The primary Influence you have accumulated for this faction through missions. "Primary" means the mission originated for this faction.
 * **INF Sec** The secondary Influence you have accumulated for this faction through missions. "Secondary" means this was usually INF gained because this was the target (destination) faction for the mission.
-* **Trade** The +ve or -ve trade profit for this faction - this is accumulated for the controlling faction of the station where the goods were sold.
+* **Trade Purch** The value of commodities purchased - this is accumulated for the controlling faction of the station where the goods were bought.
+* **Trade Prof** The +ve or -ve trade profit for this faction - this is accumulated for the controlling faction of the station where the goods were sold.
+* **Trade BM Prof** The +ve or -ve Black Market trade profit for this faction - this is accumulated for the controlling faction of the station where the goods were sold.
 * **BVs** Accumulated Bounty Vouchers handed in for the faction.
 * **Expl** Exploration data sold - this is accumulated for the controlling faction of the station where the data was sold.
 * **Exo** Exobiology data sold - this is accumulated for the controlling faction of the station where the data was sold (Note that Exo data is not currently thought to have any impact on the BGS, but it's here for reference and future-proofing).

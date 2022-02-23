@@ -10,7 +10,9 @@ The plugin ***automatically*** tracks the following activities, for each faction
 
 1. Mission INF +++
 1. Election / War / CivilWar mission count
+1. Total trade purchases
 1. Total trade profit, and negative trade loss
+1. Black Market trade profit, and negative trade loss
 1. Cartographic data sold
 1. Exobiology data sold
 1. Bounty Vouchers claimed
