@@ -35,6 +35,7 @@ The factions in the selected system are listed below in a table, with the follow
 * **CBs** Combat Bonds handed in for the faction.
 * **Fails** Missions failed for the faction.
 * **Murders** Faction ships killed.
+* **Scens** Megaship and Space Installation scenarios won for the faction.
 * **Space CZs** Low, Medium and High in-space Conflict Zones completed for the faction.
 * **On-foot CZs** Low, Medium and High on-foot Conflict Zones completed for the faction.
 
