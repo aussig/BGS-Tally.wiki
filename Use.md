@@ -25,23 +25,30 @@ The factions in the selected system are listed below in a table, with the follow
 
 * **State** The state the faction is currently experiencing
 * **INF Pri** The primary Influence you have accumulated for this faction through missions. "Primary" means the mission originated for this faction.
-* **INF Sec** The secondary Influence you have accumulated for this faction through missions. "Secondary" means this was usually INF gained because this was the target (destination) faction for the mission.
+<span style="font-size:0.75em;">_Note that The plugin will honor `INF` values if they are present for completed missions in the player journal. However, if no `INF` value is reported and the faction is in Elections, non-violent mission types are counted and reported. Similarly if no `INF` value is reported and the faction is at War or Civil War, violent mission types are counted and reported. Gathering a full list of mission types that count towards victory is still a work in progress. Note this may all be obsolete since Odyssey patch 7, as it now apparently reports `INF` in all circumstances (yet to be fully confirmed)._</span>
+* **INF Sec** The secondary Influence you have accumulated for this faction through missions. "Secondary" means this was usually influence gained because this was the target (destination) faction for the mission.
+<span style="font-size:0.75em;">_Note that secondary `INF` can be excluded from reports if you wish (see the [Discord](#discord) section below)._</span>
 * **Trade Purch** The value of commodities purchased - this is accumulated for the controlling faction of the station where the goods were bought.
 * **Trade Prof** The +ve or -ve trade profit for this faction - this is accumulated for the controlling faction of the station where the goods were sold.
 * **Trade BM Prof** The +ve or -ve Black Market trade profit for this faction - this is accumulated for the controlling faction of the station where the goods were sold.
 * **BVs** Accumulated Bounty Vouchers handed in for the faction.
 * **Expl** Exploration data sold - this is accumulated for the controlling faction of the station where the data was sold.
-* **Exo** Exobiology data sold - this is accumulated for the controlling faction of the station where the data was sold (Note that Exo data is not currently thought to have any impact on the BGS, but it's here for reference and future-proofing).
+* **Exo** Exobiology data sold - this is accumulated for the controlling faction of the station where the data was sold.
+<span style="font-size:0.75em;">_Note that Exo data is not currently thought to have any impact on the BGS, but it's here for reference and future-proofing._</span>
 * **CBs** Combat Bonds handed in for the faction.
 * **Fails** Missions failed for the faction.
 * **Murders** Faction ships killed.
 * **Scens** Megaship and Space Installation scenarios won for the faction.
+<span style="font-size:0.75em;">_Note that these must be tallied manually by you, because they are not included in Elite's Player Journal, so there is no way of automatically working out whether they have been fought at._</span>
 * **Space CZs** Low, Medium and High in-space Conflict Zones completed for the faction.
+<span style="font-size:0.75em;">_Note that these must be tallied manually by you, because they are not included in Elite's Player Journal, so there is no way of automatically working out whether they have been fought at._</span>
 * **On-foot CZs** Low, Medium and High on-foot Conflict Zones completed for the faction.
+<span style="font-size:0.75em;">_Note that the plugin will attempt to automatically determine the type of on-foot CZs and count them. However, there is no way of knowing whether you have won a CZ, so we assume you'll win and count the CZ if you fight there._</span>
 
 If you have fought at on-foot CZs, the settlement names are listed below the faction.
 
-Some of the above have manual controls for adjusting your count. In the case of in-space CZs, manual is currently the only way to tally them. In the case of INF, the game can be inaccurate when calculating +INF (for example, none is logged when doing missions for NPCs standing in stations) so this allows you to tweak the tally.
+Some of the above have manual controls for adjusting your count. In the case of in-space CZs and in-space scenarios, manual is currently the only way to tally them. In the case of `INF`, the game can be inaccurate when calculating it (for example, none is logged when doing missions for NPCs standing in stations) so this allows you to tweak the tally.
+
 
 #### Discord
 
@@ -53,7 +60,7 @@ There are two settings for adjusting the report:
 
 [[/images/basic-use/5.png| width=500px | alt=BGS Tally Discord Report]]
 
-The first abbreviates all faction names to their initials, while the second allows you to exclude all secondary INF from the report if you wish.
+The first abbreviates all faction names to their initials, while the second allows you to exclude all secondary `INF` from the report if you wish.
 
 
 ## Reporting your BGS Activity
