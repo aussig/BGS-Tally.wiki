@@ -34,4 +34,4 @@ The plugin allows you to report your activity to a Discord server of your choice
 
 If you prefer to do this manually, there is also a quick copy-to-clipboard button for the activity report.
 
-[Next: Installation and Setup ->](Installation-and-Setup)
+[Next: Installation and Setup &rarr;](Installation-and-Setup)
