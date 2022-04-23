@@ -89,4 +89,4 @@ If you have enabled posting to Discord, set your Discord username here so that t
 
 Close the settings panel by clicking _OK_. The plugin is now all set up and ready to go.
 
-[Next: Using the Plugin ->](Use)
+[Next: Using the Plugin &rarr;](Use)

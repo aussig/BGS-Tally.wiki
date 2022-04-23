@@ -21,7 +21,12 @@ The plugin ***automatically*** tracks the following activities, for each faction
 1. Ships murdered
 1. On-foot Conflict Zones, and names of settlements fought at
 
-Also, it allows you to ***manually*** tally up your in-space Conflict Zone wins. These can't currently be tracked automatically because the game doesn't let the plugin know when a win has happened.
+Also, it allows you to ***manually*** tally up the following activities:
+
+1. In-space Conflict Zone wins
+1. Megaship / Space Installation Scenario wins
+
+These can't currently be tracked automatically because the game doesn't let the plugin know when a win has happened.
 
 ## It Reports BGS Activity
 
@@ -29,4 +34,4 @@ The plugin allows you to report your activity to a Discord server of your choice
 
 If you prefer to do this manually, there is also a quick copy-to-clipboard button for the activity report.
 
-[Next: Installation and Setup ->](Installation-and-Setup)
+[Next: Installation and Setup &rarr;](Installation-and-Setup)
