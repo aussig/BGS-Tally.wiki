@@ -1,6 +1,6 @@
 ## Initial Installation
 
-If you are upgrading from a previous version, [follow these instructions instead](Upgrade).
+If you are upgrading from a previous version, [follow these instructions instead &rarr;](Upgrade).
 
 ### Step 1 - Install EDMC
 
@@ -12,9 +12,9 @@ The latest version of the plugin can always be downloaded [by clicking this link
 
 ### Step 3 - Extract the Zip file
 
-Once this is downloaded, go to your downloads folder and right-click the `BGS-Tally.zip` file, then select _Extract All..._
+Once this is downloaded, go to your `Downloads` folder and right-click the `BGS-Tally.zip` file, then select _Extract All..._
 
-It will ask you where to extract the contents, just click _Extract_, which will put them inside a _BGS Tally_ folder inside your _Downloads_ folder.
+It will ask you where to extract the contents, just click _Extract_, which will put them inside a `BGS-Tally` folder inside your `Downloads` folder.
 
 ### Step 4 - Open EDMC
 

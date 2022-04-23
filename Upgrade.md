@@ -11,20 +11,20 @@ The latest version of the plugin can always be downloaded [by clicking this link
 
 ### Step 2 - Extract the Zip file
 
-Once this is downloaded, go to your downloads folder and right-click the `BGS-Tally.zip` file, then select _Extract All..._
+Once this is downloaded, go to your `Downloads` folder and right-click the `BGS-Tally.zip` file, then select _Extract All..._
 
-It will ask you where to extract the contents, just click _Extract_, which will put them inside a _BGS Tally_ folder inside your _Downloads_ folder.
+It will ask you where to extract the contents, just click _Extract_, which will put them inside a `BGS-Tally` folder inside your `Downloads` folder.
 
 ### Step 3 - Keeping your Current Data
 
-The plugin writes your activity to three files in the BGS-Tally folder, so if you want it to keep your progress, after quitting EDMC copy these three files across from your old BGS-Tally folder to the new one you extracted in Step 2:
+The plugin writes your activity to three files in the `BGS-Tally` folder, so if you want it to keep your progress, after quitting EDMC copy these three files across from your old `BGS-Tally` folder to the new one you extracted in Step 2:
 
 * `Today.txt`
 * `Yesterday.txt`
 * `MissionLog.txt`
 
-If you don't know where your old BGS-Tally folder is, you can find it in the Plugin Settings panel in EDMC: See [Steps 5-7 in the Installation instructions page](Installation-and-Setup#step-5---open-the-edmc-settings-screen) for info on how to do this.
+If you don't know where your old `BGS-Tally` folder is, you can find it in the Plugin Settings panel in EDMC: See [Steps 5-7 in the Installation instructions page](Installation-and-Setup#step-5---open-the-edmc-settings-screen) for info on how to do this.
 
 ### Step 4 - Replace the Old with the New
 
-Finally, just replace your old BGS-Tally folder with the new one you just downloaded.
+Finally, just replace your old `BGS-Tally` folder with the new one you just downloaded, and relaunch EDMC.
