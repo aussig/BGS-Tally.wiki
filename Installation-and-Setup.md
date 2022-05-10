@@ -1,6 +1,6 @@
 ## Initial Installation
 
-If you are upgrading from a previous version, [follow these instructions instead &rarr;](Upgrade).
+> **⚠ WARNING: If you are upgrading from a previous version, [follow these instructions instead &rarr;](Upgrade).**
 
 ### Step 1 - Install EDMC
 

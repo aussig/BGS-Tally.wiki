@@ -26,7 +26,7 @@ The factions in the selected system are listed below in a table, with the follow
 * **State** The state the faction is currently experiencing
 * **INF Pri** The primary Influence you have accumulated for this faction through missions. "Primary" means the mission originated for this faction.
 
-    <span style="font-size:0.75em;">_Note that The plugin will honor `INF` values if they are present for completed missions in the player journal. However, if no `INF` value is reported and the faction is in Elections, non-violent mission types are counted and reported. Similarly if no `INF` value is reported and the faction is at War or Civil War, violent mission types are counted and reported. Gathering a full list of mission types that count towards victory is still a work in progress. Note this may all be obsolete since Odyssey patch 7, as it now apparently reports `INF` in all circumstances (yet to be fully confirmed)._</span>
+    <span style="font-size:0.75em;">_Note that the plugin will honor `INF` values if they are present for completed missions in the player journal. However, if no `INF` value is reported and the faction is in Elections, non-violent mission types are counted and reported. Similarly if no `INF` value is reported and the faction is at War or Civil War, violent mission types are counted and reported. Gathering a full list of mission types that count towards victory is still a work in progress. Note this may all be obsolete since Odyssey patch 7, as it now apparently reports `INF` in all circumstances (yet to be fully confirmed)._</span>
 * **INF Sec** The secondary Influence you have accumulated for this faction through missions. "Secondary" means this was usually influence gained because this was the target (destination) faction for the mission.
 
     <span style="font-size:0.75em;">_Note that secondary `INF` can be excluded from reports if you wish (see the [Discord](#discord) section below)._</span>
@@ -77,8 +77,8 @@ If you have set up a Discord webhook in the settings, you will see two buttons a
 
 The _Copy to Clipboard_ button does just that - copies the contents of the Discord report field into your clipboard so you can then paste it manually into a channel.
 
-The _Post to Discord_ button automatically posts your activity to the Discord channel associated with the webhook in the settings.
+The _Post to Discord_ button automatically posts your activity to the Discord channel associated with the webhook in the settings. This button will not appear if you have not set up the webhook. [More information on setting up the Discord webhook is available here &rarr;](Discord-Server-Setup). 
 
 [[/images/basic-use/7.png| width=500px | alt=Discord Post]]
 
-If you have already posted in the same session, your previous Discord message will be automatically updated to reflect your latest BGS work.
+If you have already posted in the same session, your previous Discord message will be automatically updated to reflect your latest BGS work, and Discord will show the message as _edited_.
