@@ -77,7 +77,7 @@ If you have set up a Discord webhook in the settings, you will see two buttons a
 
 The _Copy to Clipboard_ button does just that - copies the contents of the Discord report field into your clipboard so you can then paste it manually into a channel.
 
-The _Post to Discord_ button automatically posts your activity to the Discord channel associated with the webhook in the settings.
+The _Post to Discord_ button automatically posts your activity to the Discord channel associated with the webhook in the settings. This button will not appear if you have not set up the webhook. [More information on setting up the Discord webhook is available here &rarr;](Discord-Server-Setup). 
 
 [[/images/basic-use/7.png| width=500px | alt=Discord Post]]
 
