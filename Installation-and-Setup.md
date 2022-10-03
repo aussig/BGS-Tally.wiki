@@ -44,7 +44,15 @@ Click the _Open_ button which will open a Windows File Browser where all your ED
 
 Move the `BGS-Tally` folder you extracted from the zip earlier into the plugins folder opened in the previous step.
 
-### Step 9 - Quit and Restart EDMC
+### Step 9 - OPTIONALLY Install the EDMCOverlay Plugin
+
+If you want BGS-Tally to display useful in-game information, overlaid directly on your cockpit while flying, you can optionally [install the EDMCOverlay plugin from here](https://github.com/inorton/EDMCOverlay/releases/latest).
+
+Note that if you are using another plugin (such as [ED Recon](https://github.com/lekeno/edr)) that has EDMCOverlay built in then you don't need to install EDMCOverlay separately - the BGS-Tally overlay should just work.
+
+Also note that the game must be running in either "Windowed" or "Bordless Fullscreen" modes for the overlay to show.
+
+### Step 10 - Quit and Restart EDMC
 
 Quit EDMC and restart it, you should now see a new panel in your main EDMC window.
 

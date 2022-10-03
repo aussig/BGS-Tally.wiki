@@ -19,6 +19,16 @@ At the top of the window are a set of tabs, one for each system you have visited
 
 [[/images/basic-use/3.png| width=500px | alt=BGS Tally Activity Window Tabs]]
 
+The tabs have indicators alongside the system title:
+
+* [[/images/basic-use/tab_active_disabled.png| width=13px | alt=Tab Active Disabled]] - You have logged BGS activity in the system but are not reporting it
+* [[/images/basic-use/tab_active_enabled.png| width=13px | alt=Tab Active Enabled]] - You have logged BGS activity in the system and are reporting it
+* [[/images/basic-use/tab_active_part_enabled.png| width=13px | alt=Tab Active Partly Enabled]] - You have logged BGS activity in the system but are only reporting some of it
+* [[/images/basic-use/tab_inactive_disabled.png| width=13px | alt=Tab Inactive Disabled]] - You have not logged any BGS activity in the system and reporting is off
+* [[/images/basic-use/tab_inactive_enabled.png| width=13px | alt=Tab Inactive Enabled]] - You have not logged any BGS activity in the system and reporting is on
+* [[/images/basic-use/tab_inactive_part_enabled.png| width=13px | alt=Tab Inactive Partle Enabled]] - You have not logged any BGS activity in the system and reporting is partly on
+
+
 #### Factions
 
 The factions in the selected system are listed below in a table, with the following columns:
@@ -77,8 +87,10 @@ If you have set up a Discord webhook in the settings, you will see two buttons a
 
 The _Copy to Clipboard_ button does just that - copies the contents of the Discord report field into your clipboard so you can then paste it manually into a channel.
 
-The _Post to Discord_ button automatically posts your activity to the Discord channel associated with the webhook in the settings. This button will not appear if you have not set up the webhook. [More information on setting up the Discord webhook is available here &rarr;](Discord-Server-Setup). 
+The _Post to Discord_ button automatically posts your activity to the Discord channel associated with the webhook in the settings. This button will not appear if you have not set up the webhook. [More information on setting up the Discord webhook is available here &rarr;](Discord-Server-Setup).
 
 [[/images/basic-use/7.png| width=500px | alt=Discord Post]]
 
 If you have already posted in the same session, your previous Discord message will be automatically updated to reflect your latest BGS work, and Discord will show the message as _edited_.
+
+[Next: The In-game Overlay &rarr;](Overlay)

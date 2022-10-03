@@ -28,10 +28,14 @@ Also, it allows you to ***manually*** tally up the following activities:
 
 These can't currently be tracked automatically because the game doesn't let the plugin know when a win has happened.
 
-## It Reports BGS Activity
+## It Reports BGS Activity To Discord
 
 The plugin allows you to report your activity to a Discord server of your choice at the click of a button.
 
 If you prefer to do this manually, there is also a quick copy-to-clipboard button for the activity report.
+
+## It Optionally Provides Information In-Game, Overlaid in your Cockpit
+
+If you install the EDMCOverlay plugin, BGS-Tally provides an in-game overlay displaying the current tick time and alerting you when the next tick is due within an hour.
 
 [Next: Installation and Setup &rarr;](Installation-and-Setup)
