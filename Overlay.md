@@ -16,3 +16,5 @@ If the predicted time of the next tick is within 1 hour, then a warning will fla
 
 
 Note that the in-game overlay is purely informational and optional - BGS-Tally will work fine if you choose not to use the overlay.
+
+If you find that the overlay is not showing up, try launching EDMC **after** launching the game.

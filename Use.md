@@ -1,10 +1,10 @@
 ## Reviewing your BGS Activity
 
-Your activity is separated into the current session (activity since the last tick) and previous session (activity the last time you played before the current tick).
+Your activity is separated into the current session (activity since the last tick) and previous sessions.
 
 Each of these is shown in its own window - access them both from the main EDMC window:
 
-[[/images/basic-use/1.png| width=500px | alt=BGS Tally Main Buttons]]
+[[/images/basic-use/1.png| width=340px | alt=BGS Tally Main Buttons]]
 
 The panel also shows whether the plugin is currently active, and also when the last tick was.
 
