@@ -4,6 +4,10 @@
 
 If the in-game overlay doesn't appear, ensure you've installed the [EDMCOverlay plugin from here](https://github.com/inorton/EDMCOverlay/releases/latest) and restarted EDMC.
 
+Also ensure you have enabled the overlay in the BGS-Tally settings panel:
+
+[[/images/overlay/settings.png| width=500px | alt=Overlay Settings Panel]]
+
 If it still doesn't show up, try restarting EDMC **with the game already running**. This is especially important if you run multiple accounts and switch between the Steam, Frontier and Epic versions of the game - EDMCOverlay can get very confused by this.
 
 ### Tick Isn't Detected
