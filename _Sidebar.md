@@ -5,5 +5,6 @@
 ***
 * [[Upgrade]]
 * [[Discord Server Setup]]
+* [[Troubleshooting]]
 ***
 * [[Advanced]]
