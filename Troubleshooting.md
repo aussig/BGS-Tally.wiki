@@ -1,5 +1,13 @@
 ## Troubleshooting
 
+### Nothing Appearing in Activity Window
+
+Firstly, ensure that BGSTally is active:  In _File_ &rarr; _Settings_ &rarr; _BGS-Tally_, ensure _BGS Tally Active_ is ticked.
+
+Secondly, note that the activity window **doesn't update while it's open**.  You need to close it and reopen to see your latest activity.
+
+Finally, ensure you have actually done activity that counts for the BGS - for example, handing in BVs for a faction that isn't present in the system doesn't count for anything.
+
 ### In-game Overlay Doesn't Appear
 
 If the in-game overlay doesn't appear, ensure you've installed the [EDMCOverlay plugin from here](https://github.com/inorton/EDMCOverlay/releases/latest) and restarted EDMC.
@@ -15,3 +23,15 @@ If it still doesn't show up, try restarting EDMC **with the game already running
 Firstly check there _actually has been_ a tick - tick times can sometimes vary wildly so the tick may not have happened when you think it should. The easiest way to check is to hit [this page on EliteBGS](https://elitebgs.app/tick) and check the last column in the top row: _Last Updated At (UTC)_ - this gives the latest tick date and time using in-game time, so compare this time with the in-game clock.
 
 If there has definitely been a tick, and you are running v1 of BGS-Tally, you need to jump to another system before it will be detected.  If you are running v2 or later, it should check every minute, but because of caching please leave up to 5 minutes before reporting this as a bug.
+
+### Cartography Data isn't Tallied
+
+This is a known game bug, where it sometimes simply doesn't log your Carto sales. Unfortunately there's nothing we can do about this, you'll have to keep track of it manually when this happens.
+
+### Reporting a Bug
+
+If you've tried the solutions above and still think you have found a bug, I'm available for chat on the EDCD Community Developers and Elite Kode Discord servers (user `Aussi`), but if you prefer you can raise a bug here on GitHub in the [Issues](https://github.com/aussig/BGS-Tally/issues) area - please attach the following files to help with diagnosing the problem:
+
+1. `%LOCALAPPDATA%\Temp\EDMarketConnector.log`
+2. `%LOCALAPPDATA%\Temp\EDMarketConnector\EDMarketConnector-debug.log`
+`%USERPROFILE%\Saved Games\Frontier Developments\Elite Dangerous\Journal.[latest date/time].log`
