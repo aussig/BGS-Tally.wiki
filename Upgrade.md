@@ -17,13 +17,23 @@ It will ask you where to extract the contents, just click _Extract_, which will 
 
 ### Step 3 - Keeping your Current Data
 
-The plugin writes your activity to three files in the `BGS-Tally` folder, so if you want it to keep your progress, after quitting EDMC copy these three files across from your old `BGS-Tally` folder to the new one you extracted in Step 2:
+The plugin saves some data to the `BGS-Tally` folder, so if you want to keep your progress you'll need to make sure this data is copied across to the new version. If you don't know where your old `BGS-Tally` folder is, you can find it in the Plugin Settings panel in EDMC: See [Steps 5-7 in the Installation instructions page](Installation-and-Setup#step-5---open-the-edmc-settings-screen) for info on how to do this.
+
+#### Upgrading from v1.x
+
+Before v2, the plugin used to write your activity to three files in the `BGS-Tally` folder, so to keep your progress, after quitting EDMC copy these three files across from your old `BGS-Tally` folder to the new one you extracted in Step 2:
 
 * `Today.txt`
 * `Yesterday.txt`
 * `MissionLog.txt`
 
-If you don't know where your old `BGS-Tally` folder is, you can find it in the Plugin Settings panel in EDMC: See [Steps 5-7 in the Installation instructions page](Installation-and-Setup#step-5---open-the-edmc-settings-screen) for info on how to do this.
+#### Upgrading from v2.0 Onwards
+
+The plugin writes your activity to the `MissionLog.txt` file in the `BGS-Tally` folder, and also to individual files, one per tick, in the `activitydata` folder.  So to keep your progress, after quitting EDMC copy the following file and folder across from your old `BGS-Tally` folder to the new one you extracted in Step 2:
+
+* `MissionLog.txt`
+* `activitydata\`
+
 
 ### Step 4 - Replace the Old with the New
 

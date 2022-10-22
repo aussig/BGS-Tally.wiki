@@ -20,13 +20,13 @@ It will ask you where to extract the contents, just click _Extract_, which will 
 
 Launch EDMC and you should see the main window. It may look slightly different to this, depending on which other EDMC plugins you have installed:
 
-[[/images/installation/1.png| width=500px | alt=EDMC Main Window]]
+[[/images/installation/1.png| width=246px | alt=EDMC Main Window]]
 
 ### Step 5 - Open the EDMC Settings Screen
 
 Open the EDMC settings screen:
 
-[[/images/installation/2.png| width=500px | alt=EDMC Settings Menu]]
+[[/images/installation/2.png| width=288px | alt=EDMC Settings Menu]]
 
 ### Step 6 - Open the Plugins Settings Panel
 
@@ -44,11 +44,19 @@ Click the _Open_ button which will open a Windows File Browser where all your ED
 
 Move the `BGS-Tally` folder you extracted from the zip earlier into the plugins folder opened in the previous step.
 
-### Step 9 - Quit and Restart EDMC
+### Step 9 - OPTIONALLY Install the EDMCOverlay Plugin
+
+If you want BGS-Tally to display useful in-game information, overlaid directly on your cockpit while flying, you can optionally [install the EDMCOverlay plugin from here](https://github.com/inorton/EDMCOverlay/releases/latest).
+
+Note that if you are using another plugin (such as [ED Recon](https://github.com/lekeno/edr)) that has EDMCOverlay built in then you don't need to install EDMCOverlay separately - the BGS-Tally overlay should just work.
+
+Also note that the game must be running in either "Windowed" or "Bordless Fullscreen" modes for the overlay to show.
+
+### Step 10 - Quit and Restart EDMC
 
 Quit EDMC and restart it, you should now see a new panel in your main EDMC window.
 
-[[/images/installation/5.png| width=500px | alt=EDMC With BGS Tally]]
+[[/images/installation/5.png| width=468px | alt=EDMC With BGS Tally]]
 
 If you can see the panel, everything is installed and working.
 
@@ -59,7 +67,7 @@ If you can see the panel, everything is installed and working.
 
 Open the EDMC settings screen again:
 
-[[/images/setup/1.png| width=500px | alt=EDMC Settings Menu]]
+[[/images/setup/1.png| width=356px | alt=EDMC Settings Menu]]
 
 ### Step 2 - Open the BGS Tally Settings Panel
 
