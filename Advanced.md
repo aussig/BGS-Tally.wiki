@@ -10,4 +10,4 @@ Only do this if you **know for certain** that a tick has happened, but [elitebgs
 
 The function is available in the BGS-Tally settings panel:
 
-[[/images/advanced/force-tick.png| width=867px | alt=Force Tick Button]]
+[[/images/advanced/force-tick.png| width=500px | alt=Force Tick Button]]

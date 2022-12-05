@@ -2,7 +2,7 @@
 
 This is a plugin to track and report on your personal Background Simulation (BGS) activity in Elite Dangerous. It generates Discord-ready text, summarising your activity for various factions, that can either be copied-and-pasted or automatically posted to Discord at the click of a button.
 
-[[/images/basic-use/7.png | alt=Discord Post]]
+[[/images/basic-use/6.png| width=769px | alt=Discord Post]]
 
 ## It Tracks BGS Activity
 

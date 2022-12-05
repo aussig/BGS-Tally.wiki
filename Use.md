@@ -17,7 +17,7 @@ The current and previous activity windows work in exactly the same way.
 
 At the top of the window are a set of tabs, one for each system you have visited during the session. Flip between systems by clicking the tabs.
 
-[[/images/basic-use/3.png| width=500px | alt=BGS Tally Activity Window Tabs]]
+[[/images/basic-use/2.png| width=500px | alt=BGS Tally Activity Window Tabs]]
 
 The tabs have indicators alongside the system title:
 
@@ -68,29 +68,58 @@ Some of the above have manual controls for adjusting your count. In the case of 
 
 #### Discord
 
-[[/images/basic-use/4.png| width=500px | alt=BGS Tally Discord Report]]
+[[/images/basic-use/3.png| width=500px | alt=BGS Tally Discord Report]]
 
 The Discord report builds up in this panel as you accumulate activity. The Discord text includes formatting that means the message is coloured when shown in Discord.
 
-There are two settings for adjusting the report:
+There are three settings for adjusting the report:
 
-[[/images/basic-use/5.png| width=500px | alt=BGS Tally Discord Report]]
+[[/images/basic-use/4.png| width=500px | alt=BGS Tally Discord Report]]
 
-The first abbreviates all faction names to their initials, while the second allows you to exclude all secondary `INF` from the report if you wish.
+* The _Post Format_ option switches between _Legacy_ post formatting, which just uses coloured text, and _Modern_ post formatting which uses a Discord formatted embed and a neater layout.
+* The _Abbreviate Faction Names_ option, when enabled abbreviates all faction names to their initials.
+* The _Include Secondary INF_ option, when enabled excludes all secondary `INF` from the report if you wish (secondary INF is influence gathered by the destination faction of missions, as opposed to the originating faction).
 
 
-## Reporting your BGS Activity
+#### Reporting your BGS Activity
 
 If you have set up a Discord webhook in the settings, you will see two buttons at the bottom of the activity windows:
 
-[[/images/basic-use/6.png| width=500px | alt=BGS Tally Discord Buttons]]
+[[/images/basic-use/5.png| width=500px | alt=BGS Tally Discord Buttons]]
 
-The _Copy to Clipboard_ button does just that - copies the contents of the Discord report field into your clipboard so you can then paste it manually into a channel.
+The _Copy to Clipboard_ button does just that - copies the contents of the Discord report field into your clipboard so you can then paste it manually into a channel. Note that this uses the legacy 'text only' post format.
 
 The _Post to Discord_ button automatically posts your activity to the Discord channel associated with the webhook in the settings. This button will not appear if you have not set up the webhook. [More information on setting up the Discord webhook is available here &rarr;](Discord-Server-Setup).
 
-[[/images/basic-use/7.png| width=500px | alt=Discord Post]]
+[[/images/basic-use/6.png| width=500px | alt=Discord Post]]
 
 If you have already posted in the same session, your previous Discord message will be automatically updated to reflect your latest BGS work, and Discord will show the message as _edited_.
+
+
+## Reviewing Targeted Commanders
+
+CMDRs you target are tracked in a separate window - access this from the main EDMC window:
+
+[[/images/basic-use/7.png| width=347px | alt=Targeted CMDR Button]]
+
+### Commander List Window
+
+The list of CMDRs are presented in a list:
+
+[[/images/basic-use/8.png| width=500px | alt=Targeted CMDR List Window]]
+
+#### Commander Details
+
+When you select a CMDR, some further information is shown at the bottom:
+
+[[/images/basic-use/9.png| width=500px | alt=CMDR Info]]
+
+Some of this information is automatically gathered from [Inara](https://inara.cz/elite). If the CMDR has an Inara profile, a link is shown which will take you straight there. If the CMDR is in a squadron that has an Inara profile, another link is shown which will take you there.
+
+#### Posting CMDR Information to Discord
+
+[[/images/basic-use/10.png| width=500px | alt=Discord Post]]
+
+With a CMDR selected, the _Post to Discord_ button automatically posts information about that CMDR to the Discord channel associated with the webhook in the settings. This button will not appear if you have not set up the webhook. [More information on setting up the Discord webhook is available here &rarr;](Discord-Server-Setup).
 
 [Next: The In-game Overlay &rarr;](Overlay)
