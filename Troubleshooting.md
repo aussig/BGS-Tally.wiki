@@ -1,5 +1,3 @@
-## Troubleshooting
-
 ### Nothing Appearing in Activity Window
 
 Firstly, ensure that BGSTally is active:  In _File_ &rarr; _Settings_ &rarr; _BGS-Tally_, ensure _BGS Tally Active_ is ticked.
@@ -15,6 +13,8 @@ If the in-game overlay doesn't appear, ensure you've installed the [EDMCOverlay 
 Also ensure you have enabled the overlay in the BGS-Tally settings panel:
 
 [[/images/overlay/settings.png| width=500px | alt=Overlay Settings Panel]]
+
+The Overlay requires Elite Dangerous to be running in either "Windowed" or "Bordless Fullscreen" modes.
 
 If it still doesn't show up, try restarting EDMC **with the game already running**. This is especially important if you run multiple accounts and switch between the Steam, Frontier and Epic versions of the game - EDMCOverlay can get very confused by this.
 
@@ -34,4 +34,4 @@ If you've tried the solutions above and still think you have found a bug, I'm av
 
 1. `%LOCALAPPDATA%\Temp\EDMarketConnector.log`
 2. `%LOCALAPPDATA%\Temp\EDMarketConnector\EDMarketConnector-debug.log`
-`%USERPROFILE%\Saved Games\Frontier Developments\Elite Dangerous\Journal.[latest date/time].log`
+3. `%USERPROFILE%\Saved Games\Frontier Developments\Elite Dangerous\Journal.[latest date/time].log`

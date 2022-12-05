@@ -34,6 +34,12 @@ The plugin writes your activity to the `MissionLog.txt` file in the `BGS-Tally` 
 * `MissionLog.txt`
 * `activitydata\`
 
+#### Upgrading from v2.1 Onwards
+
+The plugin writes your activity to files in the `activitydata` and `otherdata` folders.  So to keep your progress, after quitting EDMC copy the following folders across from your old `BGS-Tally` folder to the new one you extracted in Step 2:
+
+* `activitydata\`
+* `otherdata\`
 
 ### Step 4 - Replace the Old with the New
 

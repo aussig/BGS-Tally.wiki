@@ -56,7 +56,7 @@ Also note that the game must be running in either "Windowed" or "Bordless Fullsc
 
 Quit EDMC and restart it, you should now see a new panel in your main EDMC window.
 
-[[/images/installation/5.png| width=468px | alt=EDMC With BGS Tally]]
+[[/images/installation/5.png| width=454px | alt=EDMC With BGS Tally]]
 
 If you can see the panel, everything is installed and working.
 
@@ -67,7 +67,7 @@ If you can see the panel, everything is installed and working.
 
 Open the EDMC settings screen again:
 
-[[/images/setup/1.png| width=356px | alt=EDMC Settings Menu]]
+[[/images/setup/1.png| width=373px | alt=EDMC Settings Menu]]
 
 ### Step 2 - Open the BGS Tally Settings Panel
 
