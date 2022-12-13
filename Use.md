@@ -1,4 +1,4 @@
-## Reviewing your BGS Activity
+## Reviewing your BGS and Thargoid War Activity
 
 Your activity is separated into the current session (activity since the last tick) and previous sessions.
 
@@ -72,16 +72,17 @@ Some of the above have manual controls for adjusting your count. In the case of 
 
 The Discord report builds up in this panel as you accumulate activity. The Discord text includes formatting that means the message is coloured when shown in Discord.
 
-There are three settings for adjusting the report:
+There are four settings for adjusting the report:
 
 [[/images/basic-use/4.png| width=500px | alt=BGS Tally Discord Report]]
 
 * The _Post Format_ option switches between _Legacy_ post formatting, which just uses coloured text, and _Modern_ post formatting which uses a Discord formatted embed and a neater layout.
+* The _Activity to Include_ option allows you to report just BGS activity, just Thargoid War activity, or a combination of the two.
 * The _Abbreviate Faction Names_ option, when enabled abbreviates all faction names to their initials.
 * The _Include Secondary INF_ option, when enabled excludes all secondary `INF` from the report if you wish (secondary INF is influence gathered by the destination faction of missions, as opposed to the originating faction).
 
 
-#### Reporting your BGS Activity
+#### Reporting your BGS and Thargoid War Activity
 
 If you have set up a Discord webhook in the settings, you will see two buttons at the bottom of the activity windows:
 

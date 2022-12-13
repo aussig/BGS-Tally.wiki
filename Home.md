@@ -28,6 +28,14 @@ Also, it allows you to ***manually*** tally up the following activities:
 
 These can't currently be tracked automatically because the game doesn't let the plugin know when a win has happened.
 
+## It Tracks Thargoid War Mission Activity
+
+The plugin ***automatically*** tracks the following activities for the Thargoid War effort, for each damaged station, as you play the game:
+
+1. Number of rescue missions completed
+1. Number of passengers rescued
+1. Number of escape pods rescued
+
 ## It Reports BGS Activity To Discord
 
 The plugin allows you to report your activity to a Discord server of your choice at the click of a button.
