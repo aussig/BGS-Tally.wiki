@@ -60,6 +60,7 @@ Quit EDMC and restart it, you should now see a new panel in your main EDMC windo
 
 If you can see the panel, everything is installed and working.
 
+Once BGS-Tally is successfully installed and working, then log into the game. We always recommended logging into the game **after** running EDMC.
 
 ## Setup
 
