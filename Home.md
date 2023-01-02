@@ -1,8 +1,8 @@
 # BGS Tally Plugin
 
-This is a plugin to track and report on your personal Background Simulation (BGS) activity in Elite Dangerous. It generates Discord-ready text, summarising your activity for various factions, that can either be copied-and-pasted or automatically posted to Discord at the click of a button.
+This is a plugin to track and report on your personal Background Simulation (BGS) and Thargoid War (TW) activity in Elite Dangerous. It generates Discord-ready text, summarising your activity for various factions, that can either be copied-and-pasted or automatically posted to Discord at the click of a button.
 
-[[/images/basic-use/6.png| width=769px | alt=Discord Post]]
+[[/images/basic-use/report.png| width=769px | alt=Discord Post]]
 
 ## It Tracks BGS Activity
 
@@ -19,7 +19,7 @@ The plugin ***automatically*** tracks the following activities, for each faction
 1. Combat Bonds claimed
 1. Missions Failed
 1. Ships murdered
-1. On-foot Conflict Zones, and names of settlements fought at
+1. On-foot Conflict Zones ⚔️, and names of settlements fought at
 
 Also, it allows you to ***manually*** tally up the following activities:
 
@@ -28,11 +28,21 @@ Also, it allows you to ***manually*** tally up the following activities:
 
 These can't currently be tracked automatically because the game doesn't let the plugin know when a win has happened.
 
+## It Tracks Thargoid War Mission Activity
+
+The plugin ***automatically*** tracks the following activities for the 🍀 Thargoid War effort, for each damaged station, as you play the game:
+
+1. 🧍 Passenger missions
+1. 📦 Cargo missions
+1. ⚕️ Injured evacuation missions
+1. ❕ Wounded evacuation missions
+1. ❗ Critically wounded evacuation missions
+
 ## It Reports BGS Activity To Discord
 
-The plugin allows you to report your activity to a Discord server of your choice at the click of a button.
+The plugin allows you to report your activity to a Discord server of your choice at the click of a button, with separate channels (and servers) for BGS and TW if you need.
 
-If you prefer to do this manually, there is also a quick copy-to-clipboard button for the activity report.
+If you prefer to post your activity manually, there is also a quick copy-to-clipboard button for the activity report.
 
 ## It Optionally Provides Information In-Game, Overlaid in your Cockpit
 

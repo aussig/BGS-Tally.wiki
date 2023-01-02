@@ -1,4 +1,4 @@
-## Reviewing your BGS Activity
+## Reviewing your BGS and Thargoid War Activity
 
 Your activity is separated into the current session (activity since the last tick) and previous sessions.
 
@@ -70,18 +70,21 @@ Some of the above have manual controls for adjusting your count. In the case of 
 
 [[/images/basic-use/3.png| width=500px | alt=BGS Tally Discord Report]]
 
-The Discord report builds up in this panel as you accumulate activity. The Discord text includes formatting that means the message is coloured when shown in Discord.
+The Discord report builds up in this panel as you accumulate activity. The Discord text includes formatting that means the message is coloured when shown in Discord. There is also a 'notes' field for your own comments and text, which will be included in the Discord report:
 
-There are three settings for adjusting the report:
+[[/images/basic-use/4.png| width=500px | alt=BGS Tally Notes Field]]
 
-[[/images/basic-use/4.png| width=500px | alt=BGS Tally Discord Report]]
+There are four settings for adjusting the report:
+
+[[/images/basic-use/5.png| width=500px | alt=BGS Tally Discord Settings]]
 
 * The _Post Format_ option switches between _Legacy_ post formatting, which just uses coloured text, and _Modern_ post formatting which uses a Discord formatted embed and a neater layout.
+* The _Activity to Include_ option allows you to report just BGS activity, just Thargoid War activity, or a combination of the two.
 * The _Abbreviate Faction Names_ option, when enabled abbreviates all faction names to their initials.
 * The _Include Secondary INF_ option, when enabled excludes all secondary `INF` from the report if you wish (secondary INF is influence gathered by the destination faction of missions, as opposed to the originating faction).
 
 
-#### Reporting your BGS Activity
+#### Reporting your BGS and Thargoid War Activity
 
 If you have set up a Discord webhook in the settings, you will see two buttons at the bottom of the activity windows:
 
@@ -91,7 +94,7 @@ The _Copy to Clipboard_ button does just that - copies the contents of the Disco
 
 The _Post to Discord_ button automatically posts your activity to the Discord channel associated with the webhook in the settings. This button will not appear if you have not set up the webhook. [More information on setting up the Discord webhook is available here &rarr;](Discord-Server-Setup).
 
-[[/images/basic-use/6.png| width=500px | alt=Discord Post]]
+[[/images/basic-use/report.png| width=500px | alt=Discord Post]]
 
 If you have already posted in the same session, your previous Discord message will be automatically updated to reflect your latest BGS work, and Discord will show the message as _edited_.
 

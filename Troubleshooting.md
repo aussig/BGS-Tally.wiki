@@ -1,8 +1,10 @@
 ### Nothing Appearing in Activity Window
 
-Firstly, ensure that BGSTally is active:  In _File_ &rarr; _Settings_ &rarr; _BGS-Tally_, ensure _BGS Tally Active_ is ticked.
+Ensure that BGSTally is active:  In _File_ &rarr; _Settings_ &rarr; _BGS-Tally_, ensure _BGS Tally Active_ is ticked.
 
-Secondly, note that the activity window **doesn't update while it's open**.  You need to close it and reopen to see your latest activity.
+Please note that the activity window **doesn't update while it's open**.  You need to close it and reopen to see your latest activity.
+
+We always recommend you **run EDMC first, then log into the game**. If you forget and load EDMC later, you don't need to completely quit the game - just exit to the game main menu and back in.
 
 Finally, ensure you have actually done activity that counts for the BGS - for example, handing in BVs for a faction that isn't present in the system doesn't count for anything.
 

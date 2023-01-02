@@ -60,6 +60,7 @@ Quit EDMC and restart it, you should now see a new panel in your main EDMC windo
 
 If you can see the panel, everything is installed and working.
 
+Once BGS-Tally is successfully installed and working, then log into the game. We always recommended logging into the game **after** running EDMC.
 
 ## Setup
 
@@ -83,15 +84,15 @@ Ensure the _BGS Tally Active_ checkbox is ticked:
 
 ### Step 4 - Enable Discord Integration
 
-If you want to be able to post to Discord with a single click, paste in your Discord Webhook. You can get this from your Discord server administrator:
+If you want to be able to post to Discord with a single click, there are two fields to copy-and-paste Discord Webhook URLs into - one for BGS reports and one for Thargoid War reports (the second is optional, and only needed if you want to report BGS and TW separately). You can get Discord Webhook URLs from your Discord server administrator:
 
-[[/images/setup/4.png| width=500px | alt=Discord Webhook]]
+[[/images/setup/4.png| width=500px | alt=Discord Webhooks]]
 
 If you manage your own Discord server, **[instructions for setting up the webhook within Discord are here](https://github.com/aussig/BGS-Tally/wiki/Discord-Server-Setup)**.
 
 ### Step 5 - Set Discord Username
 
-If you have enabled posting to Discord, set your Discord username here so that the post will be labelled with your username (otherwise it will just show as a 'Bot' post):
+If you have enabled posting to Discord, set your Discord username here so that the posts will be labelled with your username (otherwise it will just show as a 'Bot' post):
 
 [[/images/setup/5.png| width=500px | alt=Discord Username]]
 
