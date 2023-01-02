@@ -70,11 +70,13 @@ Some of the above have manual controls for adjusting your count. In the case of 
 
 [[/images/basic-use/3.png| width=500px | alt=BGS Tally Discord Report]]
 
-The Discord report builds up in this panel as you accumulate activity. The Discord text includes formatting that means the message is coloured when shown in Discord.
+The Discord report builds up in this panel as you accumulate activity. The Discord text includes formatting that means the message is coloured when shown in Discord. There is also a 'notes' field for your own comments and text, which will be included in the Discord report:
+
+[[/images/basic-use/4.png| width=500px | alt=BGS Tally Notes Field]]
 
 There are four settings for adjusting the report:
 
-[[/images/basic-use/4.png| width=500px | alt=BGS Tally Discord Report]]
+[[/images/basic-use/5.png| width=500px | alt=BGS Tally Discord Settings]]
 
 * The _Post Format_ option switches between _Legacy_ post formatting, which just uses coloured text, and _Modern_ post formatting which uses a Discord formatted embed and a neater layout.
 * The _Activity to Include_ option allows you to report just BGS activity, just Thargoid War activity, or a combination of the two.
@@ -92,7 +94,7 @@ The _Copy to Clipboard_ button does just that - copies the contents of the Disco
 
 The _Post to Discord_ button automatically posts your activity to the Discord channel associated with the webhook in the settings. This button will not appear if you have not set up the webhook. [More information on setting up the Discord webhook is available here &rarr;](Discord-Server-Setup).
 
-[[/images/basic-use/6.png| width=500px | alt=Discord Post]]
+[[/images/basic-use/report.png| width=500px | alt=Discord Post]]
 
 If you have already posted in the same session, your previous Discord message will be automatically updated to reflect your latest BGS work, and Discord will show the message as _edited_.
 
