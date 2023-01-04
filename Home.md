@@ -37,10 +37,11 @@ The plugin ***automatically*** tracks the following activities for the 🍀 Thar
 1. ⚕️ Injured evacuation missions
 1. ❕ Wounded evacuation missions
 1. ❗ Critically wounded evacuation missions
+1. Thargoid Massacre Missions for each vessel type (S, C, B, M, H, O)
 
-## It Reports BGS Activity To Discord
+## It Reports Activity To Discord
 
-The plugin allows you to report your activity to a Discord server of your choice at the click of a button, with separate channels (and servers) for BGS and TW if you need.
+The plugin allows you to report your activity to a Discord server or servers of your choice at the click of a button, with separate channels for BGS and TW if you need.
 
 If you prefer to post your activity manually, there is also a quick copy-to-clipboard button for the activity report.
 
