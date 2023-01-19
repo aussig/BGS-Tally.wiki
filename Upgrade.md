@@ -1,6 +1,6 @@
 ## Upgrading from a Previous Version
 
-> **⚠ WARNING: If you are installing BGS-Tally for the first time, these are **NOT** the instructions for you.  [Take a look here instead &rarr;](Installation-and-Setup).**
+> **⚠ If you are installing BGS-Tally for the first time, these are **NOT** the instructions for you.  [Take a look here instead &rarr;](Installation-and-Setup).**
 >
 > **If you are upgrading from a previous version, carry on!**
 

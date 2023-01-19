@@ -32,7 +32,7 @@ This is a known game bug, where it sometimes simply doesn't log your Carto sales
 
 ### Reporting a Bug
 
-If you've tried the solutions above and still think you have found a bug, I'm available for chat on the EDCD Community Developers and Elite Kode Discord servers (user `Aussi`), but if you prefer you can raise a bug here on GitHub in the [Issues](https://github.com/aussig/BGS-Tally/issues) area - please attach the following files to help with diagnosing the problem:
+If you've tried the solutions above and still think you have found a bug, I'm available for chat on [my Discord server](https://discord.gg/YDNVtjPnnm) or the EDCD Community Developers and Elite Kode Discord servers (user `Aussi`), or you can raise a bug here on GitHub in the [Issues](https://github.com/aussig/BGS-Tally/issues) area - please attach the following files to help with diagnosing the problem:
 
 1. `%LOCALAPPDATA%\Temp\EDMarketConnector.log`
 2. `%LOCALAPPDATA%\Temp\EDMarketConnector\EDMarketConnector-debug.log`

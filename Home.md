@@ -1,4 +1,4 @@
-# BGS Tally Plugin
+# BGS Tally
 
 This is a plugin to track and report on your personal Background Simulation (BGS) and Thargoid War (TW) activity in Elite Dangerous. It generates Discord-ready text, summarising your activity for various factions, that can either be copied-and-pasted or automatically posted to Discord at the click of a button.
 
