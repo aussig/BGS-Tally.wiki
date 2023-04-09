@@ -30,6 +30,18 @@ If there has definitely been a tick, and you are running v1 of BGS-Tally, you ne
 
 This is a known game bug, where it sometimes simply doesn't log your Carto sales. Unfortunately there's nothing we can do about this, you'll have to keep track of it manually when this happens.
 
+### Fleet Carrier Button is Greyed Out
+
+For Fleet Carrier tracking functionality to work, you need to do the following:
+
+1. You must be running EDMC 5.8.0 or higher.
+2. You must authenticate EDMC with your Frontier account, which happens automatically when you launch EDMC if you're not already authenticated (a web browser opens, asking you to log in).
+3. In the EDMC settings -> Configuration tab, you must ensure 'Enable Fleetcarrier CAPI Queries' is ticked.
+4. You must own a Fleet Carrier (!).
+5. You must visit your Fleet Carrier management screen in-game.
+
+Also, please note that EDMC enforces a 15 minute gap between requests to fetch your Carrier Data, so it will not refresh any quicker than that.
+
 ### Reporting a Bug
 
 If you've tried the solutions above and still think you have found a bug, I'm available for chat on [my Discord server](https://discord.gg/YDNVtjPnnm) or the EDCD Community Developers and Elite Kode Discord servers (user `Aussi`), or you can raise a bug here on GitHub in the [Issues](https://github.com/aussig/BGS-Tally/issues) area - please attach the following files to help with diagnosing the problem:
