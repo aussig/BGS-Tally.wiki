@@ -1,4 +1,4 @@
-# BGS Tally Plugin
+# BGS Tally
 
 This is a plugin to track and report on your personal Background Simulation (BGS) and Thargoid War (TW) activity in Elite Dangerous. It generates Discord-ready text, summarising your activity for various factions, that can either be copied-and-pasted or automatically posted to Discord at the click of a button.
 
@@ -11,7 +11,7 @@ The plugin ***automatically*** tracks the following activities, for each faction
 1. Mission INF +++
 1. Election / War / CivilWar mission count
 1. Total trade purchases
-1. Total trade profit, and negative trade loss
+1. Total trade profit, and negative trade loss, split by demand level at the market
 1. Black Market trade profit, and negative trade loss
 1. Cartographic data sold
 1. Exobiology data sold
@@ -48,5 +48,11 @@ If you prefer to post your activity manually, there is also a quick copy-to-clip
 ## It Optionally Provides Information In-Game, Overlaid in your Cockpit
 
 If you install the EDMCOverlay plugin, BGS-Tally provides an in-game overlay displaying the current tick time and alerting you when the next tick is due within an hour.
+
+## It has Other Useful Featues
+
+1. Every time you target another commander, it stores the details for you to review. If the commander has an Inara profile, and if they are in a squadron and their squadron has an Inara page, links are displayed to take you to those pages on Inara.
+1. If you own a Fleet Carrier, it allows you to automatically announce your materials buy and sell orders, with quantities and prices.
+1. It can send your data to a server, for example to aggregate data from all CMDRs in a squadron, or to collate Thargoid War activity across many CMDRs.
 
 [Next: Installation and Setup &rarr;](Installation-and-Setup)

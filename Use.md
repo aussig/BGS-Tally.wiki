@@ -40,8 +40,8 @@ The factions in the selected system are listed below in a table, with the follow
 * **INF Sec** The secondary Influence you have accumulated for this faction through missions. "Secondary" means this was usually influence gained because this was the target (destination) faction for the mission.
 
     <span style="font-size:0.75em;">_Note that secondary `INF` can be excluded from reports if you wish (see the [Discord](#discord) section below)._</span>
-* **Trade Purch** The value of commodities purchased - this is accumulated for the controlling faction of the station where the goods were bought.
-* **Trade Prof** The +ve or -ve trade profit for this faction - this is accumulated for the controlling faction of the station where the goods were sold.
+* **Trade Purch** The value of commodities purchased - this is accumulated for the controlling faction of the station where the goods were bought, and tracked and reported against the levels of demand: 🅻 / 🅷.
+* **Trade Prof** The +ve or -ve trade profit for this faction - this is accumulated for the controlling faction of the station where the goods were sold, and tracked and reported against the levels of demand: 🆉 / 🅻 / 🅷 (🆉 is zero demand, i.e. when you sell cargo that the market doesn't list).
 * **Trade BM Prof** The +ve or -ve Black Market trade profit for this faction - this is accumulated for the controlling faction of the station where the goods were sold.
 * **BVs** Accumulated Bounty Vouchers handed in for the faction.
 * **Expl** Exploration data sold - this is accumulated for the controlling faction of the station where the data was sold.
@@ -50,7 +50,7 @@ The factions in the selected system are listed below in a table, with the follow
     <span style="font-size:0.75em;">_Note that Exo data is not currently thought to have any impact on the BGS, but it's here for reference and future-proofing._</span>
 * **CBs** Combat Bonds handed in for the faction.
 * **Fails** Missions failed for the faction.
-* **Murders** Faction ships killed.
+* **Murders** On-foot and ship murders for the faction.
 * **Scens** Megaship and Space Installation scenarios won for the faction.
 
     <span style="font-size:0.75em;">_Note that these must be tallied manually by you, because they are not included in Elite's Player Journal, so there is no way of automatically working out whether they have been fought at._</span>
@@ -124,5 +124,19 @@ Some of this information is automatically gathered from [Inara](https://inara.cz
 [[/images/basic-use/10.png| width=500px | alt=Discord Post]]
 
 With a CMDR selected, the _Post to Discord_ button automatically posts information about that CMDR to the Discord channel associated with the webhook in the settings. This button will not appear if you have not set up the webhook. [More information on setting up the Discord webhook is available here &rarr;](Discord-Server-Setup).
+
+
+## Reviewing Fleet Carrier Buy and Sell Orders
+
+If you own a Fleet Carrier, BGS-Tally can automatically track your bartender buy and sell orders. These are tracked in a separate window - access this from the main EDMC window. To enable this button, ensure 'Enable Fleetcarrier CAPI Queries' is ticked in the 'Configuration' tab of the EDMC Settings panel, ensure you have authenticated EDMC with your Frontier account, and visit your Fleet Carrier management screen in-game.
+
+### Fleet Carrier Window
+
+Your fleet carrier buy and sell orders are shown, as well as the location of your Fleet Carrier and the docking permission set:
+
+[[/images/basic-use/12.png| width=500px | alt=Fleet Carrier Info]]
+
+The _Post to Discord_ button automatically posts this information to the Discord channel associated with the Fleet Carrier webhook in the settings. This button will not appear if you have not set up the webhook. [More information on setting up the Discord webhook is available here &rarr;](Discord-Server-Setup).
+
 
 [Next: The In-game Overlay &rarr;](Overlay)

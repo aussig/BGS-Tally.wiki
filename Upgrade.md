@@ -1,8 +1,14 @@
 ## Upgrading from a Previous Version
 
-> **⚠ WARNING: If you are installing BGS-Tally for the first time, these are **NOT** the instructions for you.  [Take a look here instead &rarr;](Installation-and-Setup).**
+> **⚠ If you are installing BGS-Tally for the first time, these are **NOT** the instructions for you.  [Take a look here instead &rarr;](Installation-and-Setup).**
 >
 > **If you are upgrading from a previous version, carry on!**
+
+If you are running v3 or later of BGS-Tally, it should automatically update itself whenever a new version is released. Only follow the instructions below if:
+
+1. You are running a version earlier than v3 - i.e. v1.x or v2.x
+2. The automatic updating is for some reason not working for you
+3. You want to install a pre-release version of the plugin - either alpha or beta versions.
 
 
 ### Step 1 - Download the BGS Tally Plugin
