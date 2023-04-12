@@ -15,3 +15,11 @@ The steps are as follows:
 Once the connection is configured, a new button will appear on the BGS Tally windows titled _Post to Discord_. This will automatically send your report to your Discord server via the Webhook you have configured.
 
 If you post again within the same tick, the plugin will **update** your previous post, rather than creating a second post.
+
+### Threads
+
+Discord supports threads within channels, and you can configure BGS-Tally to post to a thread if you prefer. To do this, follow the above steps to generate the webhook first, but then as a final step you will need to add the Thread ID to the webhook URL. The easiest way to do this is:
+
+1. Switch 'Developer Mode' on in Discord User settings &rarr; Advanced
+2. Right-click the thread name, and select 'Copy Thread ID'
+3. Append `?thread_id=xxxxx` to the webhook URL in the BGS-Tally settings, replacing `xxxxx` with the Thread ID you copied in the previous step.
