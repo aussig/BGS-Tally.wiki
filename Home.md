@@ -38,6 +38,8 @@ The plugin ***automatically*** tracks the following activities for the 🍀 Thar
 1. ❕ Wounded evacuation missions
 1. ❗ Critically wounded evacuation missions
 1. Thargoid Massacre Missions for each vessel type (S, C, B, M, H, O)
+1. Thargoid vessel kills for each vessel type (S, C, B, M, H, O)
+1. Thargoid Search and Rescue collection and hand-in tracking for occupied and damaged escape pods ⚰️, black boxes ⬛ and tissue samples 🌱
 
 ## It Reports Activity To Discord
 
@@ -49,10 +51,12 @@ If you prefer to post your activity manually, there is also a quick copy-to-clip
 
 If you install the EDMCOverlay plugin, BGS-Tally provides an in-game overlay displaying the current tick time and alerting you when the next tick is due within an hour.
 
-## It has Other Useful Featues
+## It has Other Useful Features
 
-1. Every time you target another commander, it stores the details for you to review. If the commander has an Inara profile, and if they are in a squadron and their squadron has an Inara page, links are displayed to take you to those pages on Inara.
-1. If you own a Fleet Carrier, it allows you to automatically announce your materials buy and sell orders, with quantities and prices.
+1. Every time you target another commander or receive a friend request, it stores the details for you to review. If the commander has an Inara profile, and if they are in a squadron and their squadron has an Inara page, links are displayed to take you to those pages on Inara.
+1. If you own a Fleet Carrier:
+    1. It allows you to automatically announce your materials buy and sell orders, with quantities and prices.
+    1. It can automatically report your carrier jumps (and cancelled jumps) to a Discord channel of your choice.
 1. It can send your data to a server, for example to aggregate data from all CMDRs in a squadron, or to collate Thargoid War activity across many CMDRs.
 
 [Next: Installation and Setup &rarr;](Installation-and-Setup)

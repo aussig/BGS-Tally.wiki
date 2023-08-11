@@ -70,7 +70,13 @@ Some of the above have manual controls for adjusting your count. In the case of 
 
 [[/images/basic-use/3.png| width=500px | alt=BGS Tally Discord Report]]
 
-The Discord report builds up in this panel as you accumulate activity. The Discord text includes formatting that means the message is coloured when shown in Discord. There is also a 'notes' field for your own comments and text, which will be included in the Discord report:
+The Discord report builds up in this panel as you accumulate activity. The Discord text includes formatting that means the message is coloured when shown in Discord, and this colouring is simulated in the preview panel.
+
+Each faction in the table has a check-box alongside, which can be used to omit this faction from the Discord report. If all factions are switched off, the whole system is omitted.
+
+**IMPORTANT NOTE:** The above checkboxes only exclude the factions from the **Discord report**. If you have [set up an API connection](API) then all data is sent via the API, irrespective of the checkboxes.
+
+There is also a 'notes' field for your own comments and text, which will be included in the Discord report:
 
 [[/images/basic-use/4.png| width=500px | alt=BGS Tally Notes Field]]
 
@@ -88,7 +94,7 @@ There are four settings for adjusting the report:
 
 If you have set up a Discord webhook in the settings, you will see two buttons at the bottom of the activity windows:
 
-[[/images/basic-use/5.png| width=500px | alt=BGS Tally Discord Buttons]]
+[[/images/basic-use/6.png| width=500px | alt=BGS Tally Discord Buttons]]
 
 The _Copy to Clipboard_ button does just that - copies the contents of the Discord report field into your clipboard so you can then paste it manually into a channel. Note that this uses the legacy 'text only' post format.
 
@@ -128,7 +134,11 @@ With a CMDR selected, the _Post to Discord_ button automatically posts informati
 
 ## Reviewing Fleet Carrier Buy and Sell Orders
 
-If you own a Fleet Carrier, BGS-Tally can automatically track your bartender buy and sell orders. These are tracked in a separate window - access this from the main EDMC window. To enable this button, ensure 'Enable Fleetcarrier CAPI Queries' is ticked in the 'Configuration' tab of the EDMC Settings panel, ensure you have authenticated EDMC with your Frontier account, and visit your Fleet Carrier management screen in-game.
+If you own a Fleet Carrier, BGS-Tally can automatically track your bartender buy and sell orders. These are tracked in a separate window - access this from the main EDMC window:
+
+[[/images/basic-use/11.png| width=500px | alt=Fleet Carrier Button]]
+
+To enable this button, ensure 'Enable Fleetcarrier CAPI Queries' is ticked in the 'Configuration' tab of the EDMC Settings panel, ensure you have authenticated EDMC with your Frontier account, and visit your Fleet Carrier management screen in-game.
 
 ### Fleet Carrier Window
 
