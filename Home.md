@@ -37,8 +37,8 @@ The plugin ***automatically*** tracks the following activities for the 🍀 Thar
 1. ⚕️ Injured evacuation missions
 1. ❕ Wounded evacuation missions
 1. ❗ Critically wounded evacuation missions
-1. Thargoid Massacre Missions for each vessel type (S, C, B, M, H, O)
-1. Thargoid vessel kills for each vessel type (S, C, B, M, H, O)
+1. Thargoid Massacre Missions for each vessel type (R, S, C, B, M, H, O)
+1. Thargoid vessel kills for each vessel type (R, S, S/G, C, B, M, H, O)
 1. Thargoid Search and Rescue collection and hand-in tracking for occupied and damaged escape pods ⚰️, black boxes ⬛ and tissue samples 🌱
 
 ## It Reports Activity To Discord
