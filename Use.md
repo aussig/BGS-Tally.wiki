@@ -36,7 +36,7 @@ The factions in the selected system are listed below in a table, with the follow
 * **State** The state the faction is currently experiencing
 * **INF Pri** The primary Influence you have accumulated for this faction through missions. "Primary" means the mission originated for this faction.
 
-    <span style="font-size:0.75em;">_Note that the plugin will honor `INF` values if they are present for completed missions in the player journal. However, if no `INF` value is reported and the faction is in Elections, non-violent mission types are counted and reported. Similarly if no `INF` value is reported and the faction is at War or Civil War, violent mission types are counted and reported. Gathering a full list of mission types that count towards victory is still a work in progress. Note this may all be obsolete since Odyssey patch 7, as it now apparently reports `INF` in all circumstances (yet to be fully confirmed)._</span>
+    <span style="font-size:0.75em;">_Note that the plugin will honor `INF` values if they are present for completed missions in the player journal. However, if no `INF` value is reported and the faction is in Elections, non-violent mission types are counted and reported. Similarly if no `INF` value is reported and the faction is at War or Civil War, violent mission types are counted and reported._</span>
 * **INF Sec** The secondary Influence you have accumulated for this faction through missions. "Secondary" means this was usually influence gained because this was the target (destination) faction for the mission.
 
     <span style="font-size:0.75em;">_Note that secondary `INF` can be excluded from reports if you wish (see the [Discord](#discord) section below)._</span>
