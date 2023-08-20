@@ -56,14 +56,14 @@ The factions in the selected system are listed below in a table, with the follow
     <span style="font-size:0.75em;">_Note that these must be tallied manually by you, because they are not included in Elite's Player Journal, so there is no way of automatically working out whether they have been fought at._</span>
 * **Space CZs** Low, Medium and High in-space Conflict Zones completed for the faction.
 
-    <span style="font-size:0.75em;">_Note that these must be tallied manually by you, because they are not included in Elite's Player Journal, so there is no way of automatically working out whether they have been fought at._</span>
+    <span style="font-size:0.75em;">_Note that the plugin will attempt to automatically determine the type of in-space CZs and count them. However, there is no way of knowing whether you have won a CZ, so we assume you'll win and count the CZ if you fight there._</span>
 * **On-foot CZs** Low, Medium and High on-foot Conflict Zones completed for the faction.
 
     <span style="font-size:0.75em;">_Note that the plugin will attempt to automatically determine the type of on-foot CZs and count them. However, there is no way of knowing whether you have won a CZ, so we assume you'll win and count the CZ if you fight there._</span>
 
 If you have fought at on-foot CZs, the settlement names are listed below the faction.
 
-Some of the above have manual controls for adjusting your count. In the case of in-space CZs and in-space scenarios, manual is currently the only way to tally them. In the case of `INF`, the game can be inaccurate when calculating it (for example, none is logged when doing missions for NPCs standing in stations) so this allows you to tweak the tally.
+Some of the above have manual controls for adjusting your count. In the case of in-space scenarios, manual is currently the only way to tally them. In the case of `INF`, the game can be inaccurate when calculating it (for example, none is logged when doing missions for NPCs standing in stations) so this allows you to tweak the tally.
 
 
 #### Discord
