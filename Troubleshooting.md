@@ -30,6 +30,10 @@ If there has definitely been a tick, and you are running v1 of BGS-Tally, you ne
 
 This is a known game bug, where it sometimes simply doesn't log your Carto sales. Unfortunately there's nothing we can do about this, you'll have to keep track of it manually when this happens.
 
+### Scenario Wins aren't Tallied
+
+Unfortunately the game does not log provide enough information for tracking space scenarios (installations and megaships) automatically, so you will need to tally these manually.
+
 ### Fleet Carrier Button is Greyed Out
 
 For Fleet Carrier tracking functionality to work, you need to do the following:
