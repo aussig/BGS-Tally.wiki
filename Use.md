@@ -72,17 +72,19 @@ Some of the above have manual controls for adjusting your count. In the case of 
 
 The Discord report builds up in this panel as you accumulate activity. The Discord text includes formatting that means the message is coloured when shown in Discord, and this colouring is simulated in the preview panel.
 
+[[/images/basic-use/4.png| width=500px | alt=BGS Tally Checkboxes]]
+
 Each faction in the table has a check-box alongside, which can be used to omit this faction from the Discord report. If all factions are switched off, the whole system is omitted.
 
 **IMPORTANT NOTE:** The above checkboxes only exclude the factions from the **Discord report**. If you have [set up an API connection](API) then all data is sent via the API, irrespective of the checkboxes.
 
 There is also a 'notes' field for your own comments and text, which will be included in the Discord report:
 
-[[/images/basic-use/4.png| width=500px | alt=BGS Tally Notes Field]]
+[[/images/basic-use/5.png| width=500px | alt=BGS Tally Notes Field]]
 
 There are four settings for adjusting the report:
 
-[[/images/basic-use/5.png| width=500px | alt=BGS Tally Discord Settings]]
+[[/images/basic-use/6.png| width=500px | alt=BGS Tally Discord Settings]]
 
 * The _Post Format_ option switches between _Legacy_ post formatting, which just uses coloured text, and _Modern_ post formatting which uses a Discord formatted embed and a neater layout.
 * The _Activity to Include_ option allows you to report just BGS activity, just Thargoid War activity, or a combination of the two.
@@ -94,7 +96,7 @@ There are four settings for adjusting the report:
 
 If you have set up a Discord webhook in the settings, you will see two buttons at the bottom of the activity windows:
 
-[[/images/basic-use/6.png| width=500px | alt=BGS Tally Discord Buttons]]
+[[/images/basic-use/7.png| width=500px | alt=BGS Tally Discord Buttons]]
 
 The _Copy to Clipboard_ button does just that - copies the contents of the Discord report field into your clipboard so you can then paste it manually into a channel. Note that this uses the legacy 'text only' post format.
 
@@ -109,25 +111,25 @@ If you have already posted in the same session, your previous Discord message wi
 
 CMDRs you target are tracked in a separate window - access this from the main EDMC window:
 
-[[/images/basic-use/7.png| width=347px | alt=Targeted CMDR Button]]
+[[/images/basic-use/8.png| width=347px | alt=Targeted CMDR Button]]
 
 ### Commander List Window
 
 The list of CMDRs are presented in a list:
 
-[[/images/basic-use/8.png| width=500px | alt=Targeted CMDR List Window]]
+[[/images/basic-use/9.png| width=500px | alt=Targeted CMDR List Window]]
 
 #### Commander Details
 
 When you select a CMDR, some further information is shown at the bottom:
 
-[[/images/basic-use/9.png| width=500px | alt=CMDR Info]]
+[[/images/basic-use/10.png| width=500px | alt=CMDR Info]]
 
 Some of this information is automatically gathered from [Inara](https://inara.cz/elite). If the CMDR has an Inara profile, a link is shown which will take you straight there. If the CMDR is in a squadron that has an Inara profile, another link is shown which will take you there.
 
 #### Posting CMDR Information to Discord
 
-[[/images/basic-use/10.png| width=500px | alt=Discord Post]]
+[[/images/basic-use/11.png| width=500px | alt=Discord Post]]
 
 With a CMDR selected, the _Post to Discord_ button automatically posts information about that CMDR to the Discord channel associated with the webhook in the settings. This button will not appear if you have not set up the webhook. [More information on setting up the Discord webhook is available here &rarr;](Discord-Server-Setup).
 
@@ -136,7 +138,7 @@ With a CMDR selected, the _Post to Discord_ button automatically posts informati
 
 If you own a Fleet Carrier, BGS-Tally can automatically track your bartender buy and sell orders. These are tracked in a separate window - access this from the main EDMC window:
 
-[[/images/basic-use/11.png| width=500px | alt=Fleet Carrier Button]]
+[[/images/basic-use/12.png| width=500px | alt=Fleet Carrier Button]]
 
 To enable this button, ensure 'Enable Fleetcarrier CAPI Queries' is ticked in the 'Configuration' tab of the EDMC Settings panel, ensure you have authenticated EDMC with your Frontier account, and visit your Fleet Carrier management screen in-game.
 
@@ -144,7 +146,7 @@ To enable this button, ensure 'Enable Fleetcarrier CAPI Queries' is ticked in th
 
 Your fleet carrier buy and sell orders are shown, as well as the location of your Fleet Carrier and the docking permission set:
 
-[[/images/basic-use/12.png| width=500px | alt=Fleet Carrier Info]]
+[[/images/basic-use/13.png| width=500px | alt=Fleet Carrier Info]]
 
 The _Post to Discord_ button automatically posts this information to the Discord channel associated with the Fleet Carrier webhook in the settings. This button will not appear if you have not set up the webhook. [More information on setting up the Discord webhook is available here &rarr;](Discord-Server-Setup).
 
