@@ -40,8 +40,8 @@ The factions in the selected system are listed below in a table, with the follow
 * **INF Sec** The secondary Influence you have accumulated for this faction through missions. "Secondary" means this was usually influence gained because this was the target (destination) faction for the mission.
 
     <span style="font-size:0.75em;">_Note that secondary `INF` can be excluded from reports if you wish (see the [Discord](#discord) section below)._</span>
-* **Trade Purch** The value of commodities purchased - this is accumulated for the controlling faction of the station where the goods were bought, and tracked and reported against the levels of demand: 🅻 / 🅷.
-* **Trade Prof** The +ve or -ve trade profit for this faction - this is accumulated for the controlling faction of the station where the goods were sold, and tracked and reported against the levels of demand: 🆉 / 🅻 / 🅷 (🆉 is zero demand, i.e. when you sell cargo that the market doesn't list).
+* **Trade Purch** The value of commodities purchased - this is accumulated for the controlling faction of the station where the goods were bought, and tracked and reported against the levels of demand: 🅻 / 🅼 / 🅷.
+* **Trade Prof** The +ve or -ve trade profit for this faction - this is accumulated for the controlling faction of the station where the goods were sold, and tracked and reported against the levels of demand: 🆉 / 🅻 / 🅼 / 🅷 (🆉 is zero demand, i.e. when you sell cargo that the market doesn't list).
 * **Trade BM Prof** The +ve or -ve Black Market trade profit for this faction - this is accumulated for the controlling faction of the station where the goods were sold.
 * **BVs** Accumulated Bounty Vouchers handed in for the faction.
 * **Expl** Exploration data sold - this is accumulated for the controlling faction of the station where the data was sold.
@@ -53,7 +53,7 @@ The factions in the selected system are listed below in a table, with the follow
 * **Murders** On-foot and ship murders for the faction.
 * **Scens** Megaship and Space Installation scenarios won for the faction.
 
-    <span style="font-size:0.75em;">_Note that these must be tallied manually by you, because they are not included in Elite's Player Journal, so there is no way of automatically working out whether they have been fought at._</span>
+    <span style="font-size:0.75em;">_Note that the plugin will attempt to automatically determine megaship scenarios and count them. However, there is no way of knowing whether you have won a scenario, so we assume you'll win and count the megaship scenario if you fight there. Space installation scenarios must be tallied manually by you because they are not included in Elite's Player Journal, so there is no way of automatically working out whether they have been fought at._</span>
 * **Space CZs** Low, Medium and High in-space Conflict Zones completed for the faction.
 
     <span style="font-size:0.75em;">_Note that the plugin will attempt to automatically determine the type of in-space CZs and count them. However, there is no way of knowing whether you have won a CZ, so we assume you'll win and count the CZ if you fight there._</span>
@@ -63,7 +63,7 @@ The factions in the selected system are listed below in a table, with the follow
 
 If you have fought at on-foot CZs, the settlement names are listed below the faction.
 
-Some of the above have manual controls for adjusting your count. In the case of in-space scenarios, manual is currently the only way to tally them. In the case of `INF`, the game can be inaccurate when calculating it (for example, none is logged when doing missions for NPCs standing in stations) so this allows you to tweak the tally.
+Some of the above have manual controls for adjusting your count. In the case of in-space installation scenarios, manual is currently the only way to tally them. In the case of `INF`, the game can be inaccurate when calculating it (for example, none is logged when doing missions for NPCs standing in stations, and -ve INF is sometimes not associated with a faction for some mission types) so this allows you to tweak the tally.
 
 
 #### Discord
@@ -90,7 +90,7 @@ There are four settings for adjusting the report:
 * The _Activity to Include_ option allows you to report just BGS activity, just Thargoid War activity, or a combination of the two.
 * The _Abbreviate Faction Names_ option, when enabled abbreviates all faction names to their initials.
 * The _Include Secondary INF_ option, when enabled excludes all secondary `INF` from the report if you wish (secondary INF is influence gathered by the destination faction of missions, as opposed to the originating faction).
-
+* The _Report Newly Visited System Activity By Default_ option, when enabled will always report all activity in all systems you visit, but when disabled will initially switch off reporting in any new systems you visit (your work is not lost - reporting can later be manually switched back on for those systems if you wish)
 
 #### Reporting your BGS and Thargoid War Activity
 
