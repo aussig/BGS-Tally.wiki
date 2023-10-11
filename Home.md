@@ -66,4 +66,4 @@ If you install the EDMCOverlay plugin, BGS-Tally provides an in-game overlay dis
     1. It can automatically report your carrier jumps (and cancelled jumps) to a Discord channel of your choice.
 1. It can send your data to a server, for example to aggregate data from all CMDRs in a squadron, or to collate Thargoid War activity across many CMDRs.
 
-[Next: Installation and Setup &rarr;](Installation-and-Setup)
+[Next: Installation &rarr;](Installation)

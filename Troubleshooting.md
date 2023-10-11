@@ -16,9 +16,9 @@ Also ensure you have enabled the overlay in the BGS-Tally settings panel:
 
 [[/images/overlay/settings.png| width=500px | alt=Overlay Settings Panel]]
 
-The Overlay requires Elite Dangerous to be running in either "Windowed" or "Bordless Fullscreen" modes.
+The Overlay requires Elite Dangerous to be running in either "Windowed" or "Borderless Fullscreen" modes.
 
-If it still doesn't show up, try restarting EDMC **with the game already running**. This is especially important if you run multiple accounts and switch between the Steam, Frontier and Epic versions of the game - EDMCOverlay can get very confused by this.
+If it still doesn't show up, try restarting EDMC **with the game already running and at the main menu**. This is especially important if you run multiple accounts and switch between the Steam, Frontier and Epic versions of the game - EDMCOverlay can get very confused by this.
 
 ### Tick Isn't Detected
 

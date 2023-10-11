@@ -1,6 +1,6 @@
 ## Upgrading from a Previous Version
 
-> **⚠ If you are installing BGS-Tally for the first time, these are **NOT** the instructions for you.  [Take a look here instead &rarr;](Installation-and-Setup).**
+> **⚠ If you are installing BGS-Tally for the first time, these are **NOT** the instructions for you.  [Take a look here instead &rarr;](Installation).**
 >
 > **If you are upgrading from a previous version, carry on!**
 
@@ -23,7 +23,7 @@ It will ask you where to extract the contents, just click _Extract_, which will 
 
 ### Step 3 - Keeping your Current Data
 
-The plugin saves some data to the `BGS-Tally` folder, so if you want to keep your progress you'll need to make sure this data is copied across to the new version. If you don't know where your old `BGS-Tally` folder is, you can find it in the Plugin Settings panel in EDMC: See [Steps 5-7 in the Installation instructions page](Installation-and-Setup#step-5---open-the-edmc-settings-screen) for info on how to do this.
+The plugin saves some data to the `BGS-Tally` folder, so if you want to keep your progress you'll need to make sure this data is copied across to the new version. If you don't know where your old `BGS-Tally` folder is, you can find it in the Plugin Settings panel in EDMC: See [Steps 5-7 in the Installation instructions page](Installation#step-5---open-the-edmc-settings-screen) for info on how to do this.
 
 #### Files and Folders to Keep
 

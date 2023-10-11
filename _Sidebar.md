@@ -1,10 +1,12 @@
 * [[Home]]
-* [[Installation and Setup]]
+* [[Installation]]
+* [[Basic Setup]]
+    * [[Discord Server Setup]]
+    * [[API Setup]]
 * [[Use]]
 * [[Overlay]]
 ***
 * [[Upgrade]]
-* [[Discord Server Setup]]
 * [[Troubleshooting]]
 ***
 * [[Advanced]]

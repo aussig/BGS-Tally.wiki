@@ -1,4 +1,4 @@
-## Initial Installation
+## Installation
 
 > **⚠ If you are upgrading from a previous version, [follow these instructions instead &rarr;](Upgrade).**
 
@@ -62,55 +62,5 @@ If you can see the panel, everything is installed and working.
 
 Once BGS-Tally is successfully installed and working, then log into the game. We always recommended logging into the game **after** running EDMC.
 
-## Setup
 
-### Step 1 - Open the EDMC Settings Screen (again)
-
-Open the EDMC settings screen again:
-
-[[/images/setup/1.png| width=373px | alt=EDMC Settings Menu]]
-
-### Step 2 - Open the BGS Tally Settings Panel
-
-This time, open the BGS Tally settings tab:
-
-[[/images/setup/2.png| width=500px | alt=BGS Tally Settings]]
-
-### Step 3 - Switch the Plugin On
-
-Ensure the _BGS Tally Active_ checkbox is ticked:
-
-[[/images/setup/3.png| width=500px | alt=BGS Tally Active Checkbox]]
-
-### Step 4 - Enable Discord Integration
-
-If you want to be able to post to Discord with a single click, there are five fields to copy-and-paste Discord Webhook URLs into, for:
-* BGS reports
-* Thargoid War reports (if left empty, TW report will go to the BGS reports webhook)
-* Fleet carrier materials
-* Fleet carrier operations (jumps and cancelled jumps)
-* Targeted CMDR information
-
-You can get Discord Webhook URLs from your Discord server administrator:
-
-[[/images/setup/4.png| width=500px | alt=Discord Webhooks]]
-
-If you manage your own Discord server, **[instructions for setting up the webhook within Discord are here](https://github.com/aussig/BGS-Tally/wiki/Discord-Server-Setup)**.
-
-### Step 5 - Set Discord Username
-
-If you have enabled posting to Discord, set your Discord username here so that the posts will be labelled with your username (otherwise it will just show as a 'Bot' post):
-
-[[/images/setup/5.png| width=500px | alt=Discord Username]]
-
-### Step 6 - OPTIONALLY Enable Fleet Carrier Data
-
-If you own a fleet carrier and would like to be able to post your bartender materials buy and sell orders, you will need to enable an EDMC setting. In the 'Configuration' tab of the EDMC Settings panel, ensure 'Enable Fleetcarrier CAPI Queries' is ticked. You will also need to ensure EDMC is authenticated with your Frontier account (it automatically asks this when you launch it, if you haven't previously authenticated).
-
-[[/images/setup/6.png| width=500px | alt=Fleet Carrier CAPI Setting]]
-
-### Step 7 - Close the Settings
-
-Close the settings panel by clicking _OK_. The plugin is now all set up and ready to go.
-
-[Next: Using the Plugin &rarr;](Use)
+[Next: Setting up the Plugin &rarr;](Setup-Basic)
