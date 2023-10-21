@@ -4,11 +4,11 @@ If you have enabled the in-game overlay ([see here for instructions](Installatio
 
 Note that the in-game overlay is purely informational and optional - BGS-Tally will work fine if you choose not to use the overlay.
 
-If you find that the overlay is not showing up, try launching EDMC **after** launching the game.
+If you find that the overlay is not showing up, try launching EDMC **after** launching the game but **before** selecting an option from the game main menu.
 
 ### Enabling the Overlay
 
-The overlay functionality can be enabled and disabled in the BGS-Tally settings panel:
+The overlay functionality can be enabled / disabled in the BGS-Tally settings panel, and individual panels can be enabled / disabled:
 
 [[/images/overlay/settings.png| width=500px | alt=Overlay Settings Panel]]
 
@@ -35,3 +35,16 @@ If the predicted time of the next tick is passed by more than an hour, a warning
 When a new tick is detected, this will show in green below the current tick time:
 
 [[/images/overlay/detected-tick.png| width=384px | alt=Detected Tick Overlay]]
+
+### Activity Log Indicator
+
+This indicator will flash briefly on screen whenever you complete any BGS or TW work.
+
+### System Activity Panel
+
+This panel shows for 30 seconds whenever you complete any BGS or TW work. It will display a summary of work for the system affected (not necessarily the system you are currently in).
+
+### Thargoid War Progress Panel
+
+This panel displays whenever you are in a system where progress is being tracked towards a TW objective. It shows a simple progress bar towards completion.
+

@@ -10,8 +10,8 @@ The plugin ***automatically*** tracks the following activities, for each faction
 
 1. Mission INF +++
 1. Election / War / CivilWar mission count
-1. Total trade purchases, split by demand level at the market 🅻 / 🅷
-1. Total trade profit, and negative trade loss, split by demand level at the market 🆉 / 🅻 / 🅷
+1. Total trade purchases, split by demand level at the market 🅻 / 🅼 / 🅷
+1. Total trade profit, and negative trade loss, split by demand level at the market 🆉 / 🅻 / 🅼 / 🅷
 1. Black Market trade profit, and negative trade loss
 1. Cartographic data sold
 1. Exobiology data sold
@@ -20,23 +20,25 @@ The plugin ***automatically*** tracks the following activities, for each faction
 1. Missions Failed
 1. Ships murdered
 1. On-foot Conflict Zones ⚔️, and names of settlements fought at
+1. In-space Conflict Zones fought at
+1. Megaship Scenarios
 
 Also, it allows you to ***manually*** tally up the following activities:
 
-1. In-space Conflict Zone wins
-1. Megaship / Space Installation Scenario wins
+1. Space Installation Scenarios
 
-These can't currently be tracked automatically because the game doesn't let the plugin know when a win has happened.
+These can't currently be tracked automatically because the game doesn't provide enough information when entering a Space Installation.
 
 ## It Tracks Thargoid War Mission Activity
 
-The plugin ***automatically*** tracks the following activities for the 🍀 Thargoid War effort, for each damaged station, as you play the game:
+The plugin ***automatically*** tracks the following activities for the 🍀 Thargoid War effort, for each system and station, as you play the game:
 
 1. 🧍 Passenger missions
 1. 📦 Cargo missions
 1. ⚕️ Injured evacuation missions
 1. ❕ Wounded evacuation missions
 1. ❗ Critically wounded evacuation missions
+1. 🛠️ Reactivation missions
 1. Thargoid Massacre Missions for each vessel type (S, C, B, M, H, O)
 1. Thargoid vessel kills for each vessel type (R, S, S/G, C, B, M, H, O)
 1. Thargoid Search and Rescue collection and hand-in tracking for occupied and damaged escape pods ⚰️, black boxes ⬛ and tissue samples 🌱
@@ -49,7 +51,12 @@ If you prefer to post your activity manually, there is also a quick copy-to-clip
 
 ## It Optionally Provides Information In-Game, Overlaid in your Cockpit
 
-If you install the EDMCOverlay plugin, BGS-Tally provides an in-game overlay displaying the current tick time and alerting you when the next tick is due within an hour.
+If you install the EDMCOverlay plugin, BGS-Tally provides an in-game overlay displaying:
+
+1. The current tick time and alerting you when the next tick is due within an hour
+1. A summary of activity for the affected system when doing BGS or TW work
+1. An activity indicator which flashes up briefly when you do any BGS or TW work
+1. A Thargoid War progress bar for systems under attack
 
 ## It has Other Useful Features
 
@@ -59,4 +66,4 @@ If you install the EDMCOverlay plugin, BGS-Tally provides an in-game overlay dis
     1. It can automatically report your carrier jumps (and cancelled jumps) to a Discord channel of your choice.
 1. It can send your data to a server, for example to aggregate data from all CMDRs in a squadron, or to collate Thargoid War activity across many CMDRs.
 
-[Next: Installation and Setup &rarr;](Installation-and-Setup)
+[Next: Installation &rarr;](Installation)
