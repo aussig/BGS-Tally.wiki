@@ -12,7 +12,7 @@ Open the EDMC settings screen again:
 
 ### Step 2 - Open the BGS Tally Settings Panel
 
-This time, open the BGS Tally settings tab:
+Open the BGS Tally settings tab:
 
 [[/images/basic-setup/2.png| width=500px | alt=BGS Tally Settings]]
 
@@ -35,6 +35,10 @@ Enter the four required items, ask your group's administrator for this informati
 
 [[/images/api-setup/2.png| width=500px | alt=API Server Settings]]
 
+If you are connecting to [Comguard](https://comguard.app/), click the COMGUARD button for fast setup - this automatically sets the URL, _Enable Activities_ and _Enable Events_ checkboxes, so you only need to enter your _API key_ which is found in your 'Profile' page in the Comguard system:
+
+[[/images/api-setup/comguard.png| width=500px | alt=API Server Settings, Comguard highlighted]]
+
 
 ### Step 5 - Establish Connection
 
@@ -42,11 +46,15 @@ Click _Establish Connection_ and BGS-Tally will try to connect to the server. If
 
 Review this information to ensure you are happy sending it to the server. If you want to find out more about each game journal event and what it contains, [documentation is provided here](https://elite-journal.readthedocs.io/en/latest/).
 
+[[/images/api-setup/3.png| width=500px | alt=Connection established, awaiting approval]]
+
 
 ### Step 6 - Approve the Connection
 
 If you are happy, click the _I Approve_ button and BGS-Tally will start sending information to your server.
 
+[[/images/api-setup/4.png| width=500px | alt=Connection approved]]
+
 If at any time you want to stop sending data, return to this screen, click the _Establish Connection_ button and then click _I Do Not Approve_.
 
-Note that if the server is later changed so it starts requesting different data, a warning is shown in the main BGS-Tally window, the connection is immediately stopped and you will need to re-approve it before any data is sent.
+Note that if the server is later changed so it starts requesting different data, a warning is shown in the main BGS-Tally window, the connection is immediately stopped and you will need to re-approve it before any data is sent. This is to protect you from a server requesting different data from you, which you didn't review and approve.
