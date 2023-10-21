@@ -16,9 +16,9 @@ Also ensure you have enabled the overlay in the BGS-Tally settings panel:
 
 [[/images/overlay/settings.png| width=500px | alt=Overlay Settings Panel]]
 
-The Overlay requires Elite Dangerous to be running in either "Windowed" or "Bordless Fullscreen" modes.
+The Overlay requires Elite Dangerous to be running in either "Windowed" or "Borderless Fullscreen" modes.
 
-If it still doesn't show up, try restarting EDMC **with the game already running**. This is especially important if you run multiple accounts and switch between the Steam, Frontier and Epic versions of the game - EDMCOverlay can get very confused by this.
+If it still doesn't show up, try restarting EDMC **with the game already running and at the main menu**. This is especially important if you run multiple accounts and switch between the Steam, Frontier and Epic versions of the game - EDMCOverlay can get very confused by this.
 
 ### Tick Isn't Detected
 
@@ -29,6 +29,10 @@ If there has definitely been a tick, and you are running v1 of BGS-Tally, you ne
 ### Cartography Data isn't Tallied
 
 This is a known game bug, where it sometimes simply doesn't log your Carto sales. Unfortunately there's nothing we can do about this, you'll have to keep track of it manually when this happens.
+
+### Installation Scenario Wins aren't Tallied
+
+Unfortunately the game does not log provide enough information for tracking installation scenarios automatically, so you will need to tally these manually. Megaship scenarios should be tracked automatically.
 
 ### Fleet Carrier Button is Greyed Out
 
@@ -41,6 +45,16 @@ For Fleet Carrier tracking functionality to work, you need to do the following:
 5. You must visit your Fleet Carrier management screen in-game.
 
 Also, please note that EDMC enforces a 15 minute gap between requests to fetch your Carrier Data, so it will not refresh any quicker than that.
+
+### BGS / TW Activity Not Tallied in a System
+
+If you quit EDMC, jump to a new system, then relaunch EDMC, BGS-Tally realises that you are in a new system but it isn't able to get hold of faction or conflict information in this situation. If you haven't visited the system already in the current tick, this can mean BGS and TW activity is not logged correctly.
+
+If you plan to work in the new system, you should jump to another system and back, or re-log to the main menu and back, either of which will properly load up the factions and conflicts.
+
+### Negative INF for Some Mission Types not Tallied
+
+For certain mission types, for example illegal black box collection, the negative INF component of the mission is sometimes not tallied. Unfortunately this is due to an intermittent game bug where it fails to log the target faction. Nothing can be done about this, so the only solution is to tally this -ve INF manually.
 
 ### Reporting a Bug
 

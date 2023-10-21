@@ -36,12 +36,12 @@ The factions in the selected system are listed below in a table, with the follow
 * **State** The state the faction is currently experiencing
 * **INF Pri** The primary Influence you have accumulated for this faction through missions. "Primary" means the mission originated for this faction.
 
-    <span style="font-size:0.75em;">_Note that the plugin will honor `INF` values if they are present for completed missions in the player journal. However, if no `INF` value is reported and the faction is in Elections, non-violent mission types are counted and reported. Similarly if no `INF` value is reported and the faction is at War or Civil War, violent mission types are counted and reported. Gathering a full list of mission types that count towards victory is still a work in progress. Note this may all be obsolete since Odyssey patch 7, as it now apparently reports `INF` in all circumstances (yet to be fully confirmed)._</span>
+    <span style="font-size:0.75em;">_Note that the plugin will honor `INF` values if they are present for completed missions in the player journal. However, if no `INF` value is reported and the faction is in Elections, non-violent mission types are counted and reported. Similarly if no `INF` value is reported and the faction is at War or Civil War, violent mission types are counted and reported._</span>
 * **INF Sec** The secondary Influence you have accumulated for this faction through missions. "Secondary" means this was usually influence gained because this was the target (destination) faction for the mission.
 
     <span style="font-size:0.75em;">_Note that secondary `INF` can be excluded from reports if you wish (see the [Discord](#discord) section below)._</span>
-* **Trade Purch** The value of commodities purchased - this is accumulated for the controlling faction of the station where the goods were bought, and tracked and reported against the levels of demand: 🅻 / 🅷.
-* **Trade Prof** The +ve or -ve trade profit for this faction - this is accumulated for the controlling faction of the station where the goods were sold, and tracked and reported against the levels of demand: 🆉 / 🅻 / 🅷 (🆉 is zero demand, i.e. when you sell cargo that the market doesn't list).
+* **Trade Purch** The value of commodities purchased - this is accumulated for the controlling faction of the station where the goods were bought, and tracked and reported against the levels of demand: 🅻 / 🅼 / 🅷.
+* **Trade Prof** The +ve or -ve trade profit for this faction - this is accumulated for the controlling faction of the station where the goods were sold, and tracked and reported against the levels of demand: 🆉 / 🅻 / 🅼 / 🅷 (🆉 is zero demand, i.e. when you sell cargo that the market doesn't list).
 * **Trade BM Prof** The +ve or -ve Black Market trade profit for this faction - this is accumulated for the controlling faction of the station where the goods were sold.
 * **BVs** Accumulated Bounty Vouchers handed in for the faction.
 * **Expl** Exploration data sold - this is accumulated for the controlling faction of the station where the data was sold.
@@ -53,17 +53,17 @@ The factions in the selected system are listed below in a table, with the follow
 * **Murders** On-foot and ship murders for the faction.
 * **Scens** Megaship and Space Installation scenarios won for the faction.
 
-    <span style="font-size:0.75em;">_Note that these must be tallied manually by you, because they are not included in Elite's Player Journal, so there is no way of automatically working out whether they have been fought at._</span>
+    <span style="font-size:0.75em;">_Note that the plugin will attempt to automatically determine megaship scenarios and count them. However, there is no way of knowing whether you have won a scenario, so we assume you'll win and count the megaship scenario if you fight there. Space installation scenarios must be tallied manually by you because they are not included in Elite's Player Journal, so there is no way of automatically working out whether they have been fought at._</span>
 * **Space CZs** Low, Medium and High in-space Conflict Zones completed for the faction.
 
-    <span style="font-size:0.75em;">_Note that these must be tallied manually by you, because they are not included in Elite's Player Journal, so there is no way of automatically working out whether they have been fought at._</span>
+    <span style="font-size:0.75em;">_Note that the plugin will attempt to automatically determine the type of in-space CZs and count them. However, there is no way of knowing whether you have won a CZ, so we assume you'll win and count the CZ if you fight there._</span>
 * **On-foot CZs** Low, Medium and High on-foot Conflict Zones completed for the faction.
 
     <span style="font-size:0.75em;">_Note that the plugin will attempt to automatically determine the type of on-foot CZs and count them. However, there is no way of knowing whether you have won a CZ, so we assume you'll win and count the CZ if you fight there._</span>
 
 If you have fought at on-foot CZs, the settlement names are listed below the faction.
 
-Some of the above have manual controls for adjusting your count. In the case of in-space CZs and in-space scenarios, manual is currently the only way to tally them. In the case of `INF`, the game can be inaccurate when calculating it (for example, none is logged when doing missions for NPCs standing in stations) so this allows you to tweak the tally.
+Some of the above have manual controls for adjusting your count. In the case of in-space installation scenarios, manual is currently the only way to tally them. In the case of `INF`, the game can be inaccurate when calculating it (for example, none is logged when doing missions for NPCs standing in stations, and -ve INF is sometimes not associated with a faction for some mission types) so this allows you to tweak the tally.
 
 
 #### Discord
@@ -72,29 +72,31 @@ Some of the above have manual controls for adjusting your count. In the case of 
 
 The Discord report builds up in this panel as you accumulate activity. The Discord text includes formatting that means the message is coloured when shown in Discord, and this colouring is simulated in the preview panel.
 
+[[/images/basic-use/4.png| width=500px | alt=BGS Tally Checkboxes]]
+
 Each faction in the table has a check-box alongside, which can be used to omit this faction from the Discord report. If all factions are switched off, the whole system is omitted.
 
 **IMPORTANT NOTE:** The above checkboxes only exclude the factions from the **Discord report**. If you have [set up an API connection](API) then all data is sent via the API, irrespective of the checkboxes.
 
 There is also a 'notes' field for your own comments and text, which will be included in the Discord report:
 
-[[/images/basic-use/4.png| width=500px | alt=BGS Tally Notes Field]]
+[[/images/basic-use/5.png| width=500px | alt=BGS Tally Notes Field]]
 
 There are four settings for adjusting the report:
 
-[[/images/basic-use/5.png| width=500px | alt=BGS Tally Discord Settings]]
+[[/images/basic-use/6.png| width=500px | alt=BGS Tally Discord Settings]]
 
 * The _Post Format_ option switches between _Legacy_ post formatting, which just uses coloured text, and _Modern_ post formatting which uses a Discord formatted embed and a neater layout.
 * The _Activity to Include_ option allows you to report just BGS activity, just Thargoid War activity, or a combination of the two.
 * The _Abbreviate Faction Names_ option, when enabled abbreviates all faction names to their initials.
 * The _Include Secondary INF_ option, when enabled excludes all secondary `INF` from the report if you wish (secondary INF is influence gathered by the destination faction of missions, as opposed to the originating faction).
-
+* The _Report Newly Visited System Activity By Default_ option, when enabled will always report all activity in all systems you visit, but when disabled will initially switch off reporting in any new systems you visit (your work is not lost - reporting can later be manually switched back on for those systems if you wish)
 
 #### Reporting your BGS and Thargoid War Activity
 
 If you have set up a Discord webhook in the settings, you will see two buttons at the bottom of the activity windows:
 
-[[/images/basic-use/6.png| width=500px | alt=BGS Tally Discord Buttons]]
+[[/images/basic-use/7.png| width=500px | alt=BGS Tally Discord Buttons]]
 
 The _Copy to Clipboard_ button does just that - copies the contents of the Discord report field into your clipboard so you can then paste it manually into a channel. Note that this uses the legacy 'text only' post format.
 
@@ -109,25 +111,25 @@ If you have already posted in the same session, your previous Discord message wi
 
 CMDRs you target are tracked in a separate window - access this from the main EDMC window:
 
-[[/images/basic-use/7.png| width=347px | alt=Targeted CMDR Button]]
+[[/images/basic-use/8.png| width=347px | alt=Targeted CMDR Button]]
 
 ### Commander List Window
 
 The list of CMDRs are presented in a list:
 
-[[/images/basic-use/8.png| width=500px | alt=Targeted CMDR List Window]]
+[[/images/basic-use/9.png| width=500px | alt=Targeted CMDR List Window]]
 
 #### Commander Details
 
 When you select a CMDR, some further information is shown at the bottom:
 
-[[/images/basic-use/9.png| width=500px | alt=CMDR Info]]
+[[/images/basic-use/10.png| width=500px | alt=CMDR Info]]
 
 Some of this information is automatically gathered from [Inara](https://inara.cz/elite). If the CMDR has an Inara profile, a link is shown which will take you straight there. If the CMDR is in a squadron that has an Inara profile, another link is shown which will take you there.
 
 #### Posting CMDR Information to Discord
 
-[[/images/basic-use/10.png| width=500px | alt=Discord Post]]
+[[/images/basic-use/11.png| width=500px | alt=Discord Post]]
 
 With a CMDR selected, the _Post to Discord_ button automatically posts information about that CMDR to the Discord channel associated with the webhook in the settings. This button will not appear if you have not set up the webhook. [More information on setting up the Discord webhook is available here &rarr;](Discord-Server-Setup).
 
@@ -136,7 +138,7 @@ With a CMDR selected, the _Post to Discord_ button automatically posts informati
 
 If you own a Fleet Carrier, BGS-Tally can automatically track your bartender buy and sell orders. These are tracked in a separate window - access this from the main EDMC window:
 
-[[/images/basic-use/11.png| width=500px | alt=Fleet Carrier Button]]
+[[/images/basic-use/12.png| width=500px | alt=Fleet Carrier Button]]
 
 To enable this button, ensure 'Enable Fleetcarrier CAPI Queries' is ticked in the 'Configuration' tab of the EDMC Settings panel, ensure you have authenticated EDMC with your Frontier account, and visit your Fleet Carrier management screen in-game.
 
@@ -144,7 +146,7 @@ To enable this button, ensure 'Enable Fleetcarrier CAPI Queries' is ticked in th
 
 Your fleet carrier buy and sell orders are shown, as well as the location of your Fleet Carrier and the docking permission set:
 
-[[/images/basic-use/12.png| width=500px | alt=Fleet Carrier Info]]
+[[/images/basic-use/13.png| width=500px | alt=Fleet Carrier Info]]
 
 The _Post to Discord_ button automatically posts this information to the Discord channel associated with the Fleet Carrier webhook in the settings. This button will not appear if you have not set up the webhook. [More information on setting up the Discord webhook is available here &rarr;](Discord-Server-Setup).
 
