@@ -109,13 +109,22 @@ If you have already posted in the same session, your previous Discord message wi
 
 ## Reviewing Targeted Commanders
 
-CMDRs you target are tracked in a separate window - access this from the main EDMC window:
+BGS-Tally tracks interactions with other CMDRs in game, when one of the following happens:
+
+* You target another commander (whether in their own ship or a taxi / dropship)
+* You receive a friend request
+* You are interdicted by a commander
+* You receive a message from a commander in local chat
+* You are invited to a team
+* You are killed by a team
+
+Access the list of tracked commanders from the main EDMC window:
 
 [[/images/basic-use/8.png| width=347px | alt=Targeted CMDR Button]]
 
 ### Commander List Window
 
-The list of CMDRs are presented in a list:
+The CMDRs are presented in a list:
 
 [[/images/basic-use/9.png| width=500px | alt=Targeted CMDR List Window]]
 
@@ -131,7 +140,7 @@ Some of this information is automatically gathered from [Inara](https://inara.cz
 
 [[/images/basic-use/11.png| width=500px | alt=Discord Post]]
 
-With a CMDR selected, the _Post to Discord_ button automatically posts information about that CMDR to the Discord channel associated with the webhook in the settings. This button will not appear if you have not set up the webhook. [More information on setting up the Discord webhook is available here &rarr;](Discord-Server-Setup).
+With a CMDR selected, the _Post to Discord_ button automatically posts information about them to the Discord channel associated with the webhook in the settings. This button will not appear if you have not set up the webhook. [More information on setting up the Discord webhook is available here &rarr;](Discord-Server-Setup).
 
 
 ## Reviewing Fleet Carrier Buy and Sell Orders
