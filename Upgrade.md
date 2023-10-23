@@ -1,8 +1,9 @@
 ## Upgrading from a Previous Version
 
-> **⚠ If you are installing BGS-Tally for the first time, these are **NOT** the instructions for you.  [Take a look here instead &rarr;](Installation).**
+> [!WARNING]
+> If you are installing BGS-Tally for the first time, these are **NOT** the instructions for you.  [Take a look here instead &rarr;](Installation).
 >
-> **If you are upgrading from a previous version, carry on!**
+> If you are upgrading from a previous version, carry on!
 
 If you are running v3 or later of BGS-Tally, it should automatically update itself whenever a new version is released. Only follow the instructions below if:
 
