@@ -1,6 +1,6 @@
 ## API Setup
 
-If your squadron or group has a central server that is used to track BGS and/or Thargoid War activity across CMDRs, and the central server is integrated with BGS-Tally, then you will need to configure BGS-Tally to connect to it.
+If your squadron or group has a central server that is used to track BGS and/or Thargoid War activity across CMDRs, and the central server is integrated with BGS-Tally, then you can configure BGS-Tally to connect to it.
 
 
 ### Step 1 - Open the EDMC Settings Screen (again)
@@ -44,7 +44,10 @@ If you are connecting to [Comguard](https://comguard.app/), click the COMGUARD b
 
 Click _Establish Connection_ and BGS-Tally will try to connect to the server. If this succeeds, information will be shown in the bottom panel describing the remote server and listing any game events this server is requesting.
 
-Review this information to ensure you are happy sending it to the server. If you want to find out more about each game journal event and what it contains, [documentation is provided here](https://elite-journal.readthedocs.io/en/latest/).
+> [!WARNING]
+> **Review this information to ensure you are happy sending it to the server**. **Specifically note that activity sent via the API is not affected by the same filters applied to Discord posts. i.e. Even if you disable a particular system from posting to Discord, work you do in that system will still be sent over the API.**
+>
+> Also If you want to find out more about each game journal event and what it contains, [documentation is provided here](https://elite-journal.readthedocs.io/en/latest/).
 
 [[/images/api-setup/3.png| width=500px | alt=Connection established, awaiting approval]]
 
@@ -57,4 +60,5 @@ If you are happy, click the _I Approve_ button and BGS-Tally will start sending 
 
 If at any time you want to stop sending data, return to this screen, click the _Establish Connection_ button and then click _I Do Not Approve_.
 
-Note that if the server is later changed so it starts requesting different data, a warning is shown in the main BGS-Tally window, the connection is immediately stopped and you will need to re-approve it before any data is sent. This is to protect you from a server requesting different data from you, which you didn't review and approve.
+> [!NOTE]
+> If the server is later changed so it starts requesting different data, a warning is shown in the main BGS-Tally window, the connection is immediately stopped and you will need to re-approve it before any data is sent. This is to protect you from a server requesting different data from you, which you didn't review and approve.
