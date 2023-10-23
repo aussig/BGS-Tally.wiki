@@ -61,4 +61,4 @@ If you are happy, click the _I Approve_ button and BGS-Tally will start sending 
 If at any time you want to stop sending data, return to this screen, click the _Establish Connection_ button and then click _I Do Not Approve_.
 
 > [!NOTE]
-> If the server is later changed so it starts requesting different data, a warning is shown in the main BGS-Tally window, the connection is immediately stopped and you will need to re-approve it before any data is sent. This is to protect you from a server requesting different data from you, which you didn't review and approve.
+> If the server is later changed so it starts requesting different data, a warning is shown in the main BGS-Tally window, the connection is immediately stopped and you will need to re-approve it before any data is sent. This is to protect you from a server changing the data is is asking you to send, which you didn't initially review and approve.
