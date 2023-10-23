@@ -20,16 +20,16 @@ Ensure the _BGS Tally Active_ checkbox is ticked:
 
 ### Step 4 - Enable Discord Integration
 
-If you want to be able to post to Discord with a single click, there are five fields to copy-and-paste Discord Webhook URLs into, for:
+If you want to be able to post to Discord with a single click, there are five fields you can copy-and-paste Discord Webhook URLs into, for:
 * BGS reports
 * Thargoid War reports (if left empty, TW report will go to the BGS reports webhook)
 * Fleet carrier materials
 * Fleet carrier operations (jumps and cancelled jumps)
-* Targeted CMDR information
-
-You can get Discord Webhook URLs from your Discord server administrator:
+* Targeted CMDR information (if left empty, CMDR reports will go to the BGS reports webhook)
 
 [[/images/basic-setup/4.png| width=500px | alt=Discord Webhooks]]
+
+You can get Discord Webhook URLs from your Discord server administrator.
 
 If you manage your own Discord server, **[instructions for setting up the webhook within Discord are here](https://github.com/aussig/BGS-Tally/wiki/Discord-Server-Setup)**.
 
