@@ -44,7 +44,10 @@ This indicator will flash briefly on screen whenever you complete any BGS or TW 
 
 This panel shows for 30 seconds whenever you complete any BGS or TW work. It will display a summary of work for the system affected (not necessarily the system you are currently in).
 
+[[/images/overlay/system-activity.png| width=384px | alt=System Activity Overlay]]
+
 ### Thargoid War Progress Panel
 
-This panel displays whenever you are in a system where progress is being tracked towards a TW objective. It shows a simple progress bar towards completion.
+This panel displays whenever you are in a system where progress is being tracked towards a TW objective. It shows a simple progress bar with the purple bar representing progress.
 
+[[/images/overlay/tw-progress.png| width=384px | alt=Thargoid War Progress Overlay]]
