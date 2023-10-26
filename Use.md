@@ -76,7 +76,7 @@ The Discord report builds up in this panel as you accumulate activity. The Disco
 
 Each faction in the table has a check-box alongside, which can be used to omit this faction from the Discord report. If all factions are switched off, the whole system is omitted.
 
-**IMPORTANT NOTE:** The above checkboxes only exclude the factions from the **Discord report**. If you have [set up an API connection](API) then all data is sent via the API, irrespective of the checkboxes.
+**IMPORTANT NOTE:** The above checkboxes only exclude the factions from the **Discord report**. If you have [set up an API connection](API-Setup) then all data is sent via the API, irrespective of the checkboxes.
 
 There is also a 'notes' field for your own comments and text, which will be included in the Discord report:
 
