@@ -1,6 +1,6 @@
 ## In-game Overlay
 
-If you have enabled the in-game overlay ([see here for instructions](Installation-and-Setup#step-9---optionally-install-the-edmcoverlay-plugin)), then BGS-Tally will display some useful information overlaid on your cockpit display.
+If you have enabled the in-game overlay ([see here for instructions](Installation#step-9---optionally-install-the-edmcoverlay-plugin)), then BGS-Tally will display some useful information overlaid on your cockpit display.
 
 Note that the in-game overlay is purely informational and optional - BGS-Tally will work fine if you choose not to use the overlay.
 
