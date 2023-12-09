@@ -116,6 +116,7 @@ BGS-Tally tracks interactions with other CMDRs in game, when one of the followin
 * You are interdicted by a commander
 * You receive a message from a commander in local chat
 * You are invited to a team
+* You are killed by a CMDR
 * You are killed by a team
 
 Access the list of tracked commanders from the main EDMC window:

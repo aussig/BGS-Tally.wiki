@@ -60,7 +60,7 @@ If you install the EDMCOverlay plugin, BGS-Tally provides an in-game overlay dis
 
 ## It has Other Useful Features
 
-1. Every time you target another commander (whether in their own ship or a taxi / dropship), receive a friend request, are interdicted by a commander, receive a message from a commander in local chat, are invited to a team or are killed by a team, it stores the details for you to review. If the commander has an Inara profile, and if they are in a squadron and their squadron has an Inara page, links are displayed to take you to those pages on Inara.
+1. Every time you target another commander (whether in their own ship or a taxi / dropship), receive a friend request, are interdicted by a commander, receive a message from a commander in local chat, are invited to a team, are killed by a CMDR or are killed by a team, it stores the details for you to review. If the commander has an Inara profile, and if they are in a squadron and their squadron has an Inara page, links are displayed to take you to those pages on Inara.
 1. If you own a Fleet Carrier:
     1. It allows you to automatically announce your materials buy and sell orders, with quantities and prices.
     1. It can automatically report your carrier jumps (and cancelled jumps) to a Discord channel of your choice.
