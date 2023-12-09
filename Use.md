@@ -125,7 +125,7 @@ Access the list of tracked commanders from the main EDMC window:
 
 ### Commander List Window
 
-The CMDRs are presented in a list:
+The CMDRs are presented in a list, showing some information about the CMDR as well as where, how and when you interacted with them:
 
 [[/images/basic-use/9.png| width=500px | alt=Targeted CMDR List Window]]
 
@@ -137,11 +137,14 @@ When you select a CMDR, some further information is shown at the bottom:
 
 Some of this information is automatically gathered from [Inara](https://inara.cz/elite). If the CMDR has an Inara profile, a link is shown which will take you straight there. If the CMDR is in a squadron that has an Inara profile, another link is shown which will take you there.
 
-#### Posting CMDR Information to Discord
+#### Actions Available for a Commander
 
-[[/images/basic-use/11.png| width=500px | alt=Discord Post]]
+[[/images/basic-use/11.png| width=500px | alt=CMDR action buttons]]
 
-With a CMDR selected, the _Post to Discord_ button automatically posts information about them to the Discord channel associated with the webhook in the settings. This button will not appear if you have not set up the webhook. [More information on setting up the Discord webhook is available here &rarr;](Discord-Server-Setup).
+With a CMDR selected, two buttons become available at the bottom of the window:
+
+* The _Delete_ button allows you to remove this record, if you are not interested in a specific CMDR. Note that any CMDR interactions older than 90 days are automatically removed.
+* The _Post to Discord_ button automatically posts information about them to the Discord channel associated with the webhook in the settings. This button will not appear if you have not set up the webhook. [More information on setting up the Discord webhook is available here &rarr;](Discord-Server-Setup).
 
 
 ## Reviewing Fleet Carrier Buy and Sell Orders
