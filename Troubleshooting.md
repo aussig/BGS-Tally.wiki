@@ -1,12 +1,16 @@
 ### Nothing Appearing in Activity Window
 
-Ensure that BGSTally is active:  In _File_ &rarr; _Settings_ &rarr; _BGS-Tally_, ensure _BGS Tally Active_ is ticked.
+1. **Ensure that BGSTally is active**:  In _File_ &rarr; _Settings_ &rarr; _BGS-Tally_, ensure _BGS Tally Active_ is ticked.
 
-Please note that the activity window **doesn't update while it's open**.  You need to close it and reopen to see your latest activity.
+2. **EDMC and BGSTally must be running while you're playing the game**. i.e. if you forget and launch EDMC later, it won't 'catch up' on your previous activity in-game.
 
-We always recommend you **run EDMC first, then log into the game**. If you forget and load EDMC later, you don't need to completely quit the game - just exit to the game main menu and back in.
+3. Please note that the _Latest Activity_ window **doesn't update while it's open**. You need to close it and reopen to see your latest activity.
 
-Finally, ensure you have actually done activity that counts for the BGS - for example, handing in BVs for a faction that isn't present in the system doesn't count for anything.
+4. We always recommend you **run EDMC first, then log into the game**. If you forget and load EDMC later, you don't need to completely quit the game - just exit to the game main menu and back in.
+
+5. Ensure you have actually **done activity that counts for the BGS**. For example, handing in BVs for a faction that isn't present in the system doesn't count for anything.
+
+6. Ensure that **EDMC is picking up Elite's journal file location correctly**: Go to _File_ &rarr; _Settings_ &rarr; _Configuration_ and check the _E:D journal file location_ is pointing to your active game journal.
 
 ### In-game Overlay Doesn't Appear
 
@@ -60,6 +64,5 @@ For certain mission types, for example illegal black box collection, the negativ
 
 If you've tried the solutions above and still think you have found a bug, I'm available for chat on [my Discord server](https://discord.gg/YDNVtjPnnm) or the EDCD Community Developers and Elite Kode Discord servers (user `Aussi`), or you can raise a bug here on GitHub in the [Issues](https://github.com/aussig/BGS-Tally/issues) area - please attach the following files to help with diagnosing the problem:
 
-1. `%LOCALAPPDATA%\Temp\EDMarketConnector.log`
-2. `%LOCALAPPDATA%\Temp\EDMarketConnector\EDMarketConnector-debug.log`
-3. `%USERPROFILE%\Saved Games\Frontier Developments\Elite Dangerous\Journal.[latest date/time].log`
+1. `%LOCALAPPDATA%\Temp\EDMarketConnector\EDMarketConnector-debug.log` - The folder containing this file can be found quickly by going to _Help_ &rarr; _Open Log Folder_ in EDMC.
+2. `%USERPROFILE%\Saved Games\Frontier Developments\Elite Dangerous\Journal.[latest date/time].log` - The folder containing this file can be found quickly by going to _File_ &rarr; _Settings_ &rarr; _Configuration_ in EDMC and looking at the file path shown in the _E:D journal file location_ box.
