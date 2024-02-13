@@ -18,14 +18,14 @@ Ensure the _BGS Tally Active_ checkbox is ticked:
 
 [[/images/basic-setup/3.png| width=500px | alt=BGS Tally Active Checkbox]]
 
-### Step 4 - Enable Discord Integration
+### Step 4 - OPTIONALLY Enable Discord Integration
 
-If you want to be able to post to Discord with a single click, there are five fields you can copy-and-paste Discord Webhook URLs into, for:
-* BGS reports
-* Thargoid War reports (if left empty, TW report will go to the BGS reports webhook)
-* Fleet carrier materials
-* Fleet carrier operations (jumps and cancelled jumps)
-* Targeted CMDR information (if left empty, CMDR reports will go to the BGS reports webhook)
+If you want to be able to post to Discord with a single click, you can set up Discord webhooks. Each webhook will post to a Discord server channel of your choice and you can use the check boxes to set which information goes to which channels. The same information can go to multiple channels if you wish. The five types of information are:
+* `BGS`: BGS reports
+* `TW`: Thargoid War reports
+* `FC Mats`: Fleet carrier bartender materials for purchase / sale
+* `FC Ops`: Fleet carrier operations (jumps and cancelled jumps)
+* `CMDR`: Information about commanders you have interacted with
 
 [[/images/basic-setup/4.png| width=500px | alt=Discord Webhooks]]
 
@@ -41,7 +41,7 @@ If you have enabled posting to Discord, set your Discord username here so that t
 
 ### Step 6 - OPTIONALLY Enable Fleet Carrier Data
 
-If you own a fleet carrier and would like to be able to post your bartender materials buy and sell orders, you will need to enable an EDMC setting. In the 'Configuration' tab of the EDMC Settings panel, ensure 'Enable Fleetcarrier CAPI Queries' is ticked. You will also need to ensure EDMC is authenticated with your Frontier account (it automatically asks this when you launch it, if you haven't previously authenticated).
+If you own a fleet carrier and would like to be able to post your bartender materials buy and sell orders, and post accurate information about your carrier jumps, you will need to enable an EDMC setting. In the 'Configuration' tab of the EDMC Settings panel, ensure 'Enable Fleetcarrier CAPI Queries' is ticked. You will also need to ensure EDMC is authenticated with your Frontier account (it automatically asks this when you launch it, if you haven't previously authenticated).
 
 [[/images/basic-setup/6.png| width=500px | alt=Fleet Carrier CAPI Setting]]
 
