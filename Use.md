@@ -87,10 +87,11 @@ There are four settings for adjusting the report:
 [[/images/basic-use/6.png| width=500px | alt=BGS Tally Discord Settings]]
 
 * The _Post Format_ option switches between _Legacy_ post formatting, which just uses coloured text, and _Modern_ post formatting which uses a Discord formatted embed and a neater layout.
-* The _Activity to Include_ option allows you to report just BGS activity, just Thargoid War activity, or a combination of the two.
 * The _Abbreviate Faction Names_ option, when enabled abbreviates all faction names to their initials.
-* The _Include Secondary INF_ option, when enabled excludes all secondary `INF` from the report if you wish (secondary INF is influence gathered by the destination faction of missions, as opposed to the originating faction).
-* The _Report Newly Visited System Activity By Default_ option, when enabled will always report all activity in all systems you visit, but when disabled will initially switch off reporting in any new systems you visit (your work is not lost - reporting can later be manually switched back on for those systems if you wish)
+* The _Show Detailed INF_ option, when enabled adds a detailed breakdown into your INF reports, split by each mission reward level ➊, ➋, ➌, ➍, ➎.
+* The _Include Secondary INF_ option, when enabled includes secondary INF in the report and adds 🅟 and 🅢 markers to your primary and secondary INF (secondary INF is influence gathered by the destination faction of missions, as opposed to the originating faction).
+* The _Show Detailed Trade_ option, when enabled adds a detailed breakdown of your trade purchases and profit, split by supply / demand level at the market 🆉 / 🅻 / 🅼 / 🅷 (zero, low, medium, high).
+* The _Report Newly Visited System Activity By Default_ option, when enabled will always report all activity in all systems you visit, but when disabled will initially switch off reporting in any new systems you visit (your work is not lost - reporting can later be manually switched back on for those systems if you wish).
 
 #### Reporting your BGS and Thargoid War Activity
 
