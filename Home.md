@@ -8,10 +8,10 @@ This is a plugin to track and report on your personal Background Simulation (BGS
 
 The plugin ***automatically*** tracks the following activities, for each faction in each system, as you play the game:
 
-1. Mission INF +++
+1. Mission INF, split by each mission reward level ➊, ➋, ➌, ➍, ➎ and into primary 🅟 and secondary 🅢 if you choose
 1. Election / War / CivilWar mission count
-1. Total trade purchases, split by demand level at the market 🅻 / 🅼 / 🅷
-1. Total trade profit, and negative trade loss, split by demand level at the market 🆉 / 🅻 / 🅼 / 🅷
+1. Total trade purchases, split by demand level at the market 🅻 / 🅼 / 🅷 if you choose
+1. Total trade profit, and negative trade loss, split by demand level at the market 🆉 / 🅻 / 🅼 / 🅷 if you choose
 1. Black Market trade profit, and negative trade loss
 1. Cartographic data sold
 1. Exobiology data sold
@@ -60,7 +60,7 @@ If you install the EDMCOverlay plugin, BGS-Tally provides an in-game overlay dis
 
 ## It has Other Useful Features
 
-1. Every time you target another commander (whether in their own ship or a taxi / dropship), receive a friend request, are interdicted by a commander, receive a message from a commander in local chat, are invited to a team, are killed by a CMDR or are killed by a team, it stores the details for you to review. If the commander has an Inara profile, and if they are in a squadron and their squadron has an Inara page, links are displayed to take you to those pages on Inara.
+1. Every time you target another commander (whether in their own ship or a taxi / dropship), receive a friend request, add a friend, are interdicted by a commander, receive a message from a commander in local chat, are invited to a team, are killed by a CMDR or are killed by a team, it stores the details for you to review. If the commander has an Inara profile, and if they are in a squadron and their squadron has an Inara page, links are displayed to take you to those pages on Inara. You can post this information to a Discord channel of your choice.
 1. If you own a Fleet Carrier:
     1. It allows you to automatically announce your materials buy and sell orders, with quantities and prices.
     1. It can automatically report your carrier jumps (and cancelled jumps) to a Discord channel of your choice.

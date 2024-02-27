@@ -113,6 +113,7 @@ BGS-Tally tracks interactions with other CMDRs in game, when one of the followin
 
 * You target another commander (whether in their own ship or a taxi / dropship)
 * You receive a friend request
+* You add a friend
 * You are interdicted by a commander
 * You receive a message from a commander in local chat
 * You are invited to a team
@@ -141,11 +142,11 @@ Some of this information is automatically gathered from [Inara](https://inara.cz
 
 [[/images/basic-use/11.png| width=500px | alt=CMDR action buttons]]
 
-With a CMDR selected, two buttons become available at the bottom of the window:
+With a CMDR or multiple CMDRs selected, two buttons become available at the bottom of the window:
 
 * The _Delete_ button allows you to remove this record, if you are not interested in a specific CMDR. Note that any CMDR interactions older than 90 days are automatically removed.
-* The _Post to Discord_ button automatically posts information about them to the Discord channel associated with the webhook in the settings. This button will not appear if you have not set up the webhook. [More information on setting up the Discord webhook is available here &rarr;](Discord-Server-Setup).
-
+* With a single CMDR selected, the _Post CMDR to Discord_ button automatically posts full information about them to the Discord channel associated with the webhook in the settings. This button will not appear if you have not set up the webhook. [More information on setting up the Discord webhook is available here &rarr;](Discord-Server-Setup).
+* With multiple CMDRs selected, the _Post CMDR List to Discord_ button posts a concise list containing abbreviated information for all selected CMDRs.
 
 ## Reviewing Fleet Carrier Buy and Sell Orders
 

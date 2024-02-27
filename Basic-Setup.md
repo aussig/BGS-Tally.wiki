@@ -20,7 +20,8 @@ Ensure the _BGS Tally Active_ checkbox is ticked:
 
 ### Step 4 - OPTIONALLY Enable Discord Integration
 
-If you want to be able to post to Discord with a single click, you can set up Discord webhooks. Each webhook will post to a Discord server channel of your choice and you can use the check boxes to set which information goes to which channels. The same information can go to multiple channels if you wish. The five types of information are:
+If you want to be able to post to Discord with a single click, you can set up Discord webhooks. Each webhook will post to a Discord server channel of your choice and you can use the check boxes to set which information goes to which channels. The same information can go to multiple channels and you can set up as many webhooks as you like. The five types of information are:
+
 * `BGS`: BGS reports
 * `TW`: Thargoid War reports
 * `FC Mats`: Fleet carrier bartender materials for purchase / sale
