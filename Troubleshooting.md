@@ -46,7 +46,7 @@ For Fleet Carrier tracking functionality to work, you need to do the following:
 
 2. You must authenticate EDMC with your Frontier account, which happens automatically when you launch EDMC if you're not already authenticated (a web browser opens, asking you to log in).
 
-3. In the EDMC settings -> Configuration tab, you must ensure 'Enable Fleetcarrier CAPI Queries' is ticked.
+3. In the _EDMC settings_ &rarr; _Configuration_ tab, you must ensure _Enable Fleetcarrier CAPI Queries_ is ticked.
 
 4. You must own a Fleet Carrier (!).
 

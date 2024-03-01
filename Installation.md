@@ -37,7 +37,7 @@ Open the Plugins panel within the settings screen:
 
 ### Step 7 - Open the Plugins Folder
 
-Click the _Open_ button which will open a Windows File Browser where all your EDMC plugins are installed.
+Click the _Open_ button which will open a Windows / Linux File Browser where all your EDMC plugins are installed.
 
 [[/images/installation/4.png| width=500px | alt=EDMC Open Plugin File Browser]]
 

@@ -14,7 +14,6 @@ The plugin ***automatically*** tracks the following activities, for each faction
 1. Total trade profit, and negative trade loss, split by demand level at the market 🆉 / 🅻 / 🅼 / 🅷 if you choose
 1. Black Market trade profit, and negative trade loss
 1. Cartographic data sold
-1. Exobiology data sold
 1. Bounty Vouchers claimed
 1. Combat Bonds claimed
 1. Missions Failed
@@ -62,7 +61,7 @@ If you install the EDMCOverlay plugin, BGS-Tally provides an in-game overlay dis
 
 1. Every time you target another commander (whether in their own ship or a taxi / dropship), receive a friend request, add a friend, are interdicted by a commander, receive a message from a commander in local chat, are invited to a team, are killed by a CMDR or are killed by a team, it stores the details for you to review. If the commander has an Inara profile, and if they are in a squadron and their squadron has an Inara page, links are displayed to take you to those pages on Inara. You can post this information to a Discord channel of your choice.
 1. If you own a Fleet Carrier:
-    1. It allows you to automatically announce your materials buy and sell orders, with quantities and prices.
+    1. It allows you to automatically announce your commodities and materials buy and sell orders, with quantities and prices, to a Discord channel of your choice.
     1. It can automatically report your carrier jumps (and cancelled jumps) to a Discord channel of your choice.
 1. It can send your data to a server, for example to aggregate data from all CMDRs in a squadron, or to collate Thargoid War activity across many CMDRs.
 
