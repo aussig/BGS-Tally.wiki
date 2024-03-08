@@ -58,9 +58,13 @@ Also, please note that EDMC enforces a 15 minute gap between requests to fetch y
 
 If your buy or sell orders are not correct, this is most likely because your connection to your Frontier account has expired. You'll need to re-authenticate using Frontier auth, which should pop up in a web browser window when you launch EDMC.
 
+Otherwise, follow the troubleshooting steps in [Fleet Carrier Button is Greyed Out](#fleet-carrier-button-is-greyed-out) above.
+
 ### Fleet Carrier Jumps Show 'Unknown' Jumping From System
 
 If the 'From' system is showing as 'Unknown' then this is most likely because your connection to your Frontier account has expired. You'll need to re-authenticate using Frontier auth, which should pop up in a web browser window when you launch EDMC.
+
+Otherwise, follow the troubleshooting steps in [Fleet Carrier Button is Greyed Out](#fleet-carrier-button-is-greyed-out) above.
 
 ### BGS / TW Activity Not Tallied in a System
 
