@@ -149,7 +149,7 @@ With a CMDR or multiple CMDRs selected, two buttons become available at the bott
 
 ## Reviewing Fleet Carrier Buy and Sell Orders
 
-If you own a Fleet Carrier, BGS-Tally can automatically track your commodity buy and sell order and you bartender materials buy and sell orders. These are tracked in a separate window - access this from the main EDMC window:
+If you own a Fleet Carrier, BGS-Tally can automatically track your commodity buy and sell orders and your bartender materials buy and sell orders. These are tracked in a separate window - access this from the main EDMC window:
 
 [[/images/basic-use/12.png| width=500px | alt=Fleet Carrier Button]]
 

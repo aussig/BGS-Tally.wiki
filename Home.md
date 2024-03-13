@@ -40,7 +40,11 @@ The plugin ***automatically*** tracks the following activities for the 🍀 Thar
 1. 🛠️ Reactivation missions
 1. Thargoid Massacre Missions for each vessel type (S, C, B, M, H, O)
 1. Thargoid vessel kills for each vessel type (R, S, Ba, S/G, C, B, M, H, O)
-1. Thargoid Search and Rescue collection and hand-in tracking for occupied and damaged escape pods ⚰️, black boxes ⬛ and tissue samples 🌱
+1. Thargoid Search and Rescue collection and hand-in tracking for:
+    1. ⚰️ Occupied and damaged escape pods
+    1. 🏮 Bio pods
+    1. ⬛ Black boxes
+    1. 🌱 Tissue samples
 
 ## It Reports Activity To Discord
 
@@ -56,6 +60,7 @@ If you install the EDMCOverlay plugin, BGS-Tally provides an in-game overlay dis
 1. A summary of activity for the affected system when doing BGS or TW work
 1. An activity indicator which flashes up briefly when you do any BGS or TW work
 1. A Thargoid War progress bar for systems under attack
+1. A warning while in space Conflict Zones when you target a friendly vessel.
 
 ## It has Other Useful Features
 
