@@ -55,3 +55,5 @@ This panel displays whenever you are in a system where progress is being tracked
 ### Conflict Zone Mis-targeting Warning Panel
 
 This panel displays when you are fighting in a space conflict zone and accidentally target a friendly ship. BGS-Tally determines the enemy faction by the first kill you make in the CZ so this warning will not show until you have killed at least one ship.
+
+[[/images/overlay/warning-cz-target.png| width=384px | alt=CZ Mis-Target Warning]]
