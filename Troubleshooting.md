@@ -46,7 +46,7 @@ For Fleet Carrier tracking functionality to work, you need to do the following:
 
 2. You must authenticate EDMC with your Frontier account, which happens automatically when you launch EDMC if you're not already authenticated (a web browser opens, asking you to log in).
 
-3. In the EDMC settings -> Configuration tab, you must ensure 'Enable Fleetcarrier CAPI Queries' is ticked.
+3. In the _EDMC settings_ &rarr; _Configuration_ tab, you must ensure _Enable Fleetcarrier CAPI Queries_ is ticked.
 
 4. You must own a Fleet Carrier (!).
 
@@ -58,9 +58,13 @@ Also, please note that EDMC enforces a 15 minute gap between requests to fetch y
 
 If your buy or sell orders are not correct, this is most likely because your connection to your Frontier account has expired. You'll need to re-authenticate using Frontier auth, which should pop up in a web browser window when you launch EDMC.
 
+Otherwise, follow the troubleshooting steps in [Fleet Carrier Button is Greyed Out](#fleet-carrier-button-is-greyed-out) above.
+
 ### Fleet Carrier Jumps Show 'Unknown' Jumping From System
 
 If the 'From' system is showing as 'Unknown' then this is most likely because your connection to your Frontier account has expired. You'll need to re-authenticate using Frontier auth, which should pop up in a web browser window when you launch EDMC.
+
+Otherwise, follow the troubleshooting steps in [Fleet Carrier Button is Greyed Out](#fleet-carrier-button-is-greyed-out) above.
 
 ### BGS / TW Activity Not Tallied in a System
 

@@ -14,7 +14,6 @@ The plugin ***automatically*** tracks the following activities, for each faction
 1. Total trade profit, and negative trade loss, split by demand level at the market 🆉 / 🅻 / 🅼 / 🅷 if you choose
 1. Black Market trade profit, and negative trade loss
 1. Cartographic data sold
-1. Exobiology data sold
 1. Bounty Vouchers claimed
 1. Combat Bonds claimed
 1. Missions Failed
@@ -41,7 +40,11 @@ The plugin ***automatically*** tracks the following activities for the 🍀 Thar
 1. 🛠️ Reactivation missions
 1. Thargoid Massacre Missions for each vessel type (S, C, B, M, H, O)
 1. Thargoid vessel kills for each vessel type (R, S, Ba, S/G, C, B, M, H, O)
-1. Thargoid Search and Rescue collection and hand-in tracking for occupied and damaged escape pods ⚰️, black boxes ⬛ and tissue samples 🌱
+1. Thargoid Search and Rescue collection and hand-in tracking for:
+    1. ⚰️ Occupied and damaged escape pods
+    1. 🏮 Bio pods
+    1. ⬛ Black boxes
+    1. 🌱 Tissue samples
 
 ## It Reports Activity To Discord
 
@@ -57,12 +60,13 @@ If you install the EDMCOverlay plugin, BGS-Tally provides an in-game overlay dis
 1. A summary of activity for the affected system when doing BGS or TW work
 1. An activity indicator which flashes up briefly when you do any BGS or TW work
 1. A Thargoid War progress bar for systems under attack
+1. A warning while in space Conflict Zones when you target a friendly vessel.
 
 ## It has Other Useful Features
 
 1. Every time you target another commander (whether in their own ship or a taxi / dropship), receive a friend request, add a friend, are interdicted by a commander, receive a message from a commander in local chat, are invited to a team, are killed by a CMDR or are killed by a team, it stores the details for you to review. If the commander has an Inara profile, and if they are in a squadron and their squadron has an Inara page, links are displayed to take you to those pages on Inara. You can post this information to a Discord channel of your choice.
 1. If you own a Fleet Carrier:
-    1. It allows you to automatically announce your materials buy and sell orders, with quantities and prices.
+    1. It allows you to automatically announce your commodities and materials buy and sell orders, with quantities and prices, to a Discord channel of your choice.
     1. It can automatically report your carrier jumps (and cancelled jumps) to a Discord channel of your choice.
 1. It can send your data to a server, for example to aggregate data from all CMDRs in a squadron, or to collate Thargoid War activity across many CMDRs.
 

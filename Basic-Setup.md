@@ -24,7 +24,7 @@ If you want to be able to post to Discord with a single click, you can set up Di
 
 * `BGS`: BGS reports
 * `TW`: Thargoid War reports
-* `FC Mats`: Fleet carrier bartender materials for purchase / sale
+* `FC C/M`: Fleet carrier commodities and materials for purchase / sale
 * `FC Ops`: Fleet carrier operations (jumps and cancelled jumps)
 * `CMDR`: Information about commanders you have interacted with
 
@@ -42,7 +42,7 @@ If you have enabled posting to Discord, set your Discord username here so that t
 
 ### Step 6 - OPTIONALLY Enable Fleet Carrier Data
 
-If you own a fleet carrier and would like to be able to post your bartender materials buy and sell orders, and post accurate information about your carrier jumps, you will need to enable an EDMC setting. In the 'Configuration' tab of the EDMC Settings panel, ensure 'Enable Fleetcarrier CAPI Queries' is ticked. You will also need to ensure EDMC is authenticated with your Frontier account (it automatically asks this when you launch it, if you haven't previously authenticated).
+If you own a fleet carrier and would like to be able to post your commodity buy and sell orders and bartender materials buy and sell orders, or post accurate information about your carrier jumps, you will need to enable an EDMC setting. In the 'Configuration' tab of the EDMC Settings panel, ensure 'Enable Fleetcarrier CAPI Queries' is ticked. You will also need to ensure EDMC is authenticated with your Frontier account (it automatically asks this when you launch it, if you haven't previously authenticated).
 
 [[/images/basic-setup/6.png| width=500px | alt=Fleet Carrier CAPI Setting]]
 

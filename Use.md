@@ -13,7 +13,7 @@ The panel also shows whether the plugin is currently active, and also when the l
 
 The current and previous activity windows work in exactly the same way.
 
-#### Tabs
+#### Tabs and Title
 
 At the top of the window are a set of tabs, one for each system you have visited during the session. Flip between systems by clicking the tabs.
 
@@ -28,6 +28,7 @@ The tabs have indicators alongside the system title:
 * [[/images/basic-use/tab_inactive_enabled.png| width=13px | alt=Tab Inactive Enabled]] - You have not logged any BGS activity in the system and reporting is on
 * [[/images/basic-use/tab_inactive_part_enabled.png| width=13px | alt=Tab Inactive Partle Enabled]] - You have not logged any BGS activity in the system and reporting is partly on
 
+Below the tabs are the currently selected system title with a link to view the Inara page for that system. On the right-hand side is a checkbox that allows you to permanently pin this system to the in-game overlay so your work is always displayed in-game (providing you have installed the EDMCOverlay Plugin - [instructions are here](Overlay)).
 
 #### Factions
 
@@ -45,9 +46,6 @@ The factions in the selected system are listed below in a table, with the follow
 * **Trade BM Prof** The +ve or -ve Black Market trade profit for this faction - this is accumulated for the controlling faction of the station where the goods were sold.
 * **BVs** Accumulated Bounty Vouchers handed in for the faction.
 * **Expl** Exploration data sold - this is accumulated for the controlling faction of the station where the data was sold.
-* **Exo** Exobiology data sold - this is accumulated for the controlling faction of the station where the data was sold.
-
-    <span style="font-size:0.75em;">_Note that Exo data is not currently thought to have any impact on the BGS, but it's here for reference and future-proofing._</span>
 * **CBs** Combat Bonds handed in for the faction.
 * **Fails** Missions failed for the faction.
 * **Murders** On-foot and ship murders for the faction.
@@ -151,7 +149,7 @@ With a CMDR or multiple CMDRs selected, two buttons become available at the bott
 
 ## Reviewing Fleet Carrier Buy and Sell Orders
 
-If you own a Fleet Carrier, BGS-Tally can automatically track your bartender buy and sell orders. These are tracked in a separate window - access this from the main EDMC window:
+If you own a Fleet Carrier, BGS-Tally can automatically track your commodity buy and sell orders and your bartender materials buy and sell orders. These are tracked in a separate window - access this from the main EDMC window:
 
 [[/images/basic-use/12.png| width=500px | alt=Fleet Carrier Button]]
 
