@@ -1,3 +1,5 @@
+<img align="right" width="100" height="100" src="images/logo-square.png">
+
 ## Reviewing your BGS and Thargoid War Activity
 
 Your activity is separated into the current session (activity since the last tick) and previous sessions.
