@@ -38,6 +38,14 @@ This is a known game bug, where it sometimes simply doesn't log your Carto sales
 
 Unfortunately the game does not log provide enough information for tracking installation scenarios automatically, so you will need to tally these manually. Megaship scenarios should be tracked automatically.
 
+### 'Post to Discord' Button is Greyed Out
+
+To be able to post to Discord, you must:
+
+1. Set up at least one Discord webhook in your BGS-Tally settings. Instructions are [here &rarr;](Basic-Setup#step-4---optionally-enable-discord-integration).
+2. Set a Discord username in your BGS-Tally settings. Instructions are [here &rarr;](Basic-Setup#step-5---set-discord-username).
+
+
 ### Fleet Carrier Button is Greyed Out
 
 For Fleet Carrier tracking functionality to work, you need to do the following:
@@ -78,7 +86,7 @@ For certain mission types, for example illegal black box collection, the negativ
 
 ### Reporting a Bug
 
-If you've tried the solutions above and still think you have found a bug, I'm available for chat on [my Discord server](https://discord.gg/YDNVtjPnnm) or the EDCD Community Developers and Elite Kode Discord servers (user `Aussi`), or you can raise a bug here on GitHub in the [Issues](https://github.com/aussig/BGS-Tally/issues) area - please attach the following files to help with diagnosing the problem:
+If you've tried the solutions above and still think you have found a bug, I'm available for chat on [the BGS-Tally Discord server](https://discord.gg/YDNVtjPnnm) or the EDCD Community Developers and Elite Kode Discord servers (user `Aussi`), or you can raise a bug here on GitHub in the [Issues](https://github.com/aussig/BGS-Tally/issues) area - please attach the following files to help with diagnosing the problem:
 
 1. `%LOCALAPPDATA%\Temp\EDMarketConnector\EDMarketConnector-debug.log` - The folder containing this file can be found quickly by going to _Help_ &rarr; _Open Log Folder_ in EDMC.
 2. `%USERPROFILE%\Saved Games\Frontier Developments\Elite Dangerous\Journal.[latest date/time].log` - The folder containing this file can be found quickly by going to _File_ &rarr; _Settings_ &rarr; _Configuration_ in EDMC and looking at the file path shown in the _E:D journal file location_ box.

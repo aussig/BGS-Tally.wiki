@@ -6,6 +6,8 @@ This is a plugin to track and report on your personal Background Simulation (BGS
 
 [[/images/basic-use/report.png| width=769px | alt=Discord Post]]
 
+BGS-Tally is translated into a number of languages. It will automatically pick up on the language you have set EDMC to run in, if a BGS-Tally translation is available for that language.
+
 ## It Tracks BGS Activity
 
 The plugin ***automatically*** tracks the following activities, for each faction in each system, as you play the game:
@@ -21,8 +23,19 @@ The plugin ***automatically*** tracks the following activities, for each faction
 1. Missions Failed
 1. Ships murdered
 1. On-foot Conflict Zones ⚔️, and names of settlements fought at
-1. In-space Conflict Zones fought at
+1. In-space Conflict Zones fought at, as well as side objectives, with some caveats:
+    * Capital ship defeats 👑 should be 100% reliable
+    * Spec ops wing kills 🔠 are tallied as soon as BGS-Tally finds the **first detectable kill** in the spec ops wing. This may not be the first spec ops kill you make because the order of events logged by the game is not predictable, so we need to tally as soon as we spot a kill. Just make sure you finish off those spec ops wings CMDRs!
+    * Enemy captain kills 👨‍✈️ will sometimes be tallied and sometimes not, for the same reason.
+    * Enemy propagandist wing kills ✒️ are also tallied as soon as BGS-Tally spots the **first detectable kill** in the propagandist wing, for the same reason.
 1. Megaship Scenarios
+1. Search and Rescue hand-in tracking, aggregated across:
+    1. Occupied and damaged escape pods
+    1. Black boxes
+    1. Wreckage components
+    1. Personal effects
+    1. Political prisoners
+    1. Hostages
 
 Also, it allows you to ***manually*** tally up the following activities:
 

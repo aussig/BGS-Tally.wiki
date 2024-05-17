@@ -74,17 +74,17 @@ The Discord report builds up in this panel as you accumulate activity. The Disco
 
 Each faction in the table has a check-box alongside, which can be used to omit this faction from the Discord report. If all factions are switched off, the whole system is omitted.
 
-**IMPORTANT NOTE:** The above checkboxes only exclude the factions from the **Discord report**. If you have [set up an API connection](API-Setup) then all data is sent via the API, irrespective of the checkboxes.
+> [!WARNING]
+> The above checkboxes only exclude the factions from the **Discord report**. If you have [set up an API connection](API-Setup) then all data is sent via the API, irrespective of the checkboxes.
 
 There is also a 'notes' field for your own comments and text, which will be included in the Discord report:
 
 [[/images/basic-use/5.png| width=500px | alt=BGS Tally Notes Field]]
 
-There are four settings for adjusting the report:
+There are five settings for adjusting the report:
 
 [[/images/basic-use/6.png| width=500px | alt=BGS Tally Discord Settings]]
 
-* The _Post Format_ option switches between _Legacy_ post formatting, which just uses coloured text, and _Modern_ post formatting which uses a Discord formatted embed and a neater layout.
 * The _Abbreviate Faction Names_ option, when enabled abbreviates all faction names to their initials.
 * The _Show Detailed INF_ option, when enabled adds a detailed breakdown into your INF reports, split by each mission reward level ➊, ➋, ➌, ➍, ➎.
 * The _Include Secondary INF_ option, when enabled includes secondary INF in the report and adds 🅟 and 🅢 markers to your primary and secondary INF (secondary INF is influence gathered by the destination faction of missions, as opposed to the originating faction).
@@ -99,7 +99,9 @@ If you have set up a Discord webhook in the settings, you will see two buttons a
 
 The _Copy to Clipboard_ button does just that - copies the contents of the Discord report field into your clipboard so you can then paste it manually into a channel. Note that this uses the legacy 'text only' post format.
 
-The _Post to Discord_ button automatically posts your activity to the Discord channel associated with the webhook in the settings. This button will not appear if you have not set up the webhook. [More information on setting up the Discord webhook is available here &rarr;](Discord-Server-Setup).
+The _Post to Discord_ button automatically posts your activity to the BGS and TW Discord channels associated with the webhook(s) in the settings. This button will not appear if you have not set up any webhooks. [More information on setting up Discord webhooks is available here &rarr;](Discord-Server-Setup).
+
+Alongside the _Post to Discord_ button there is a drop-down allowing you to choose whether to post only BGS, only TW or all activity.
 
 [[/images/basic-use/report.png| width=500px | alt=Discord Post]]
 
@@ -110,7 +112,7 @@ If you have already posted in the same session, your previous Discord message wi
 
 BGS-Tally tracks interactions with other CMDRs in game, when one of the following happens:
 
-* You target another commander (whether in their own ship or a taxi / dropship)
+* You target another commander (only in their own ship, not a taxi / dropship)
 * You receive a friend request
 * You add a friend
 * You are interdicted by a commander
@@ -141,11 +143,12 @@ Some of this information is automatically gathered from [Inara](https://inara.cz
 
 [[/images/basic-use/11.png| width=500px | alt=CMDR action buttons]]
 
-With a CMDR or multiple CMDRs selected, two buttons become available at the bottom of the window:
+With a CMDR or multiple CMDRs selected, three buttons become available at the bottom of the window:
 
 * The _Delete_ button allows you to remove this record, if you are not interested in a specific CMDR. Note that any CMDR interactions older than 90 days are automatically removed.
 * With a single CMDR selected, the _Post CMDR to Discord_ button automatically posts full information about them to the Discord channel associated with the webhook in the settings. This button will not appear if you have not set up the webhook. [More information on setting up the Discord webhook is available here &rarr;](Discord-Server-Setup).
 * With multiple CMDRs selected, the _Post CMDR List to Discord_ button posts a concise list containing abbreviated information for all selected CMDRs.
+* The _Copy to Clipboard_ button copies the selected CMDR information to the clipboard.
 
 ## Reviewing Fleet Carrier Buy and Sell Orders
 
@@ -162,6 +165,8 @@ Your fleet carrier buy and sell orders are shown, as well as the location of you
 [[/images/basic-use/13.png| width=500px | alt=Fleet Carrier Info]]
 
 The _Post to Discord_ button automatically posts this information to the Discord channel associated with the Fleet Carrier webhook in the settings. This button will not appear if you have not set up the webhook. [More information on setting up the Discord webhook is available here &rarr;](Discord-Server-Setup).
+
+The _Copy to Clipboard_ button copies your fleet carrier information and buy and sell orders to the clipboard.
 
 
 [Next: The In-game Overlay &rarr;](Overlay)
