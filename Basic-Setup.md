@@ -46,7 +46,13 @@ If you have enabled posting to Discord, set your Discord username here so that t
 
 If your Discord server has a different preferred language to the language you run EDMC and BGS-Tally in, you can override the language for Discord posts here:
 
-[[/images/basic-setup/6.png| width=500px | alt=Discord Language]]
+[[/images/basic-setup/7.png| width=500px | alt=Discord Language]]
+
+#### 4.4 - Set Discord Post Format
+
+There are currently two choices of formatting for your Discord posts - Default, which creates multi-panel Discord posts using Discord 'embeds', or a text only format. This is extensible, so more post formats may be developed in future.
+
+[[/images/basic-setup/8.png| width=500px | alt=Discord Language]]
 
 ### Step 5 - OPTIONALLY Enable Fleet Carrier Data
 
