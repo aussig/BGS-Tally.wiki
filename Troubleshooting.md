@@ -81,4 +81,5 @@ For certain mission types, for example illegal black box collection, the negativ
 If you've tried the solutions above and still think you have found a bug, I'm available for chat on [my Discord server](https://discord.gg/YDNVtjPnnm) or the EDCD Community Developers and Elite Kode Discord servers (user `Aussi`), or you can raise a bug here on GitHub in the [Issues](https://github.com/aussig/BGS-Tally/issues) area - please attach the following files to help with diagnosing the problem:
 
 1. `%LOCALAPPDATA%\Temp\EDMarketConnector\EDMarketConnector-debug.log` - The folder containing this file can be found quickly by going to _Help_ &rarr; _Open Log Folder_ in EDMC.
-2. `%USERPROFILE%\Saved Games\Frontier Developments\Elite Dangerous\Journal.[latest date/time].log` - The folder containing this file can be found quickly by going to _File_ &rarr; _Settings_ &rarr; _Configuration_ in EDMC and looking at the file path shown in the _E:D journal file location_ box.
+2. `%LOCALAPPDATA%\Temp\EDMarketConnector.log` - This is in the parent folder to the file above. 
+3. `%USERPROFILE%\Saved Games\Frontier Developments\Elite Dangerous\Journal.[latest date/time].log` - The folder containing this file can be found quickly by going to _File_ &rarr; _Settings_ &rarr; _Configuration_ in EDMC and looking at the file path shown in the _E:D journal file location_ box.
