@@ -14,7 +14,7 @@ The overlay functionality can be enabled / disabled in the BGS-Tally settings pa
 
 ### Current Tick
 
-[[/images/overlay/current-tick.png| width=384px | alt=Current Tick Overlay]]
+[[/images/overlay/current-tick.png| width=422px | alt=Current Tick Overlay]]
 
 The current tick time is continuously displayed in the top-right corner of the window, in white text.
 
@@ -22,19 +22,19 @@ The current tick time is continuously displayed in the top-right corner of the w
 
 If the predicted time of the next tick is within the next hour, then a warning will flash in yellow below the current tick time:
 
-[[/images/overlay/upcoming-tick.png| width=384px | alt=Upcoming Tick Overlay]]
+[[/images/overlay/upcoming-tick.png| width=422px | alt=Upcoming Tick Overlay]]
 
 If the predicted time of the next tick is passed and within the last hour, a warning will flash in orange below the current tick time:
 
-[[/images/overlay/overdue-tick.png| width=384px | alt=Overdue Tick Overlay]]
+[[/images/overlay/overdue-tick.png| width=422px | alt=Overdue Tick Overlay]]
 
 If the predicted time of the next tick is passed by more than an hour, a warning will flash in red below the current tick time:
 
-[[/images/overlay/very-overdue-tick.png| width=384px | alt=Very Overdue Tick Overlay]]
+[[/images/overlay/very-overdue-tick.png| width=422px | alt=Very Overdue Tick Overlay]]
 
 When a new tick is detected, this will show in green below the current tick time:
 
-[[/images/overlay/detected-tick.png| width=384px | alt=Detected Tick Overlay]]
+[[/images/overlay/detected-tick.png| width=422px | alt=Detected Tick Overlay]]
 
 ### Activity Log Indicator
 
