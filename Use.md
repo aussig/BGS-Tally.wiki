@@ -154,7 +154,7 @@ With a CMDR or multiple CMDRs selected, three buttons become available at the bo
 
 If you own a Fleet Carrier, BGS-Tally can automatically track your commodity buy and sell orders and your bartender materials buy and sell orders. These are tracked in a separate window - access this from the main EDMC window:
 
-[[/images/basic-use/12.png| width=500px | alt=Fleet Carrier Button]]
+[[/images/basic-use/12.png| width=347px | alt=Fleet Carrier Button]]
 
 To enable this button, ensure 'Enable Fleetcarrier CAPI Queries' is ticked in the 'Configuration' tab of the EDMC Settings panel, ensure you have authenticated EDMC with your Frontier account, and visit your Fleet Carrier management screen in-game.
 

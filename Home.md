@@ -75,7 +75,8 @@ If you install the EDMCOverlay plugin, BGS-Tally provides an in-game overlay dis
 1. A summary of activity for the affected system when doing BGS or TW work
 1. An activity indicator which flashes up briefly when you do any BGS or TW work
 1. A Thargoid War progress bar for systems under attack
-1. A warning while in space Conflict Zones when you target a friendly vessel.
+1. A warning while in space Conflict Zones when you target a friendly vessel
+1. Information when you target a CMDR
 
 ## It has Other Useful Features
 
