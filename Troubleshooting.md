@@ -24,6 +24,10 @@
 
 4. If it still doesn't show up, try restarting EDMC **with the game already running and at the main menu**. This is especially important if you run multiple accounts and switch between the Steam, Frontier and Epic versions of the game - EDMCOverlay can get very confused by this.
 
+### In-game Overlay Shows a Solid Red Block
+
+This is the urgent warning message, which should be black text on a red background, but due to a bug in EDMCOverlay, it doesn't always draw the text so ends up showing a solid red block. This is an intermittent error.
+
 ### Tick Isn't Detected
 
 Firstly check there _actually has been_ a tick - tick times can sometimes vary wildly so the tick may not have happened when you think it should. The easiest way to check is to hit [CMDR Zoy's Detector](http://tick.infomancer.uk/galtick.json) and check the _lastGalaxyTick_ value - this gives the latest tick date and time using in-game time, so compare this time with the in-game clock.
@@ -47,6 +51,8 @@ To be able to post to Discord, you must:
 
 
 ### Fleet Carrier Button is Greyed Out
+
+Firstly, please note there is a known issue when playing with multiple accounts / CMDRs. BGS-Tally's Fleet Carrier tracking can get confused between the accounts, this will be fixed in a future version.
 
 For Fleet Carrier tracking functionality to work, you need to do the following:
 
