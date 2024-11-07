@@ -22,7 +22,7 @@
 
 3. The Overlay requires Elite Dangerous to be running in either "Windowed" or "Borderless Fullscreen" modes.
 
-4. If it still doesn't show up, try restarting EDMC **with the game already running and at the main menu**. This is especially important if you run multiple accounts and switch between the Steam, Frontier and Epic versions of the game - EDMCOverlay can get very confused by this.
+4. If it still doesn't show up, try restarting EDMC **with the game already running and at the main menu**. This is especially important if you are running Windows 11 or if you run multiple accounts and switch between the Steam, Frontier and Epic versions of the game - EDMCOverlay can get very confused by this.
 
 ### In-game Overlay Shows a Solid Red Block
 
