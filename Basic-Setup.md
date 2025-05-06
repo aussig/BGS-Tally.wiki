@@ -38,7 +38,7 @@ If you manage your own Discord server, **[instructions for setting up the webhoo
 
 #### 4.2 - Set Discord Username
 
-If you have enabled posting to Discord, set your Discord username here so that the posts will be labelled with your username (otherwise it will just show as a 'Bot' post):
+If you have enabled posting to Discord, you must set your Discord username here so that the posts will be labelled with your username:
 
 [[/images/basic-setup/5.png| width=500px | alt=Discord Username]]
 
