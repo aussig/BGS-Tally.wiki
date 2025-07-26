@@ -87,4 +87,4 @@ What is displayed is configurable as follows.
 It should be noted that the commodity list is capped at 20 rows (no single build requires more than 19 different commodities) to avoid it becoming excessively long.
 ED:MC limits how often the Frontier CAPI can be queried and the API itself can return out of date information so the carrier cargo can get out of date especially if you have multiple commanders loading or unloading your carrier. Visiting your carrier commodity trading configuration may bring it up to date.
 
-[Next: Using the Plugin for CMDR tracking &rarr;](Usage---Commander-Tracking)
+[Next: Using the Plugin for CMDR tracking &rarr;](Usage-‐-Commander-Tracking)

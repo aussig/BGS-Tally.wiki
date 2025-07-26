@@ -40,4 +40,4 @@ With a CMDR or multiple CMDRs selected, three buttons become available at the bo
 * With multiple CMDRs selected, the _Post CMDR List to Discord_ button posts a concise list containing abbreviated information for all selected CMDRs.
 * The _Copy to Clipboard_ button copies the selected CMDR information to the clipboard.
 
-[Next: Using the Plugin for Fleet Carrier tracking &rarr;](Usage---Fleet-Carrier-Tracking)
+[Next: Using the Plugin for Fleet Carrier tracking &rarr;](Usage-‐-Fleet-Carrier-Tracking)
