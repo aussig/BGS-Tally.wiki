@@ -1,6 +1,6 @@
 ## Colonisation
 
-The Colonisation feature was inspired by [DaftMav's Colonisation spreadsheet](https://docs.google.com/spreadsheets/d/1jsZOzNJSnPIWlU88puOc9gQXvsw-MGp8meoQ6k-Yj-Y/copy?usp=sharing) and [Kajoj's Colonisation plugin](https://forums.frontier.co.uk/members/kajoj.311207/https://github.com/karolnowacki/edmc-colonisation-plugin/).
+The Colonisation feature was inspired by [DaftMav's Colonisation spreadsheet](https://docs.google.com/spreadsheets/d/1jsZOzNJSnPIWlU88puOc9gQXvsw-MGp8meoQ6k-Yj-Y/copy?usp=sharing) and [Kajoj's Colonisation plugin](https://github.com/karolnowacki/edmc-colonisation-plugin/).
 
 DaftMav's spreadsheet is excellent for planning and Kajoj's plugin is great for tracking commodity deliveries. BGS-Tally Colonisation brings both features together, and adds a few extras. It's built as part of BGS-Tally because that already tracks carrier cargo, market data, and provides a range of other utilities capabilities.
 
@@ -10,7 +10,7 @@ Its purpose is to enable the planning, and tracking, of Colonisation activities.
 
 #### Planning
 
-Accessed from a Colonization icon this creates a window that
+Accessed from a Colonization icon this creates a window that:
 
 * Has a tab for each system with a row for each base.
 * Tab icons indicate current progress and tracking state.
@@ -25,7 +25,7 @@ Accessed from a Colonization icon this creates a window that
 
 #### Progress
 
-Displayed in the ED:MC window only if builds are being tracked.
+Displayed in the ED:MC window only if builds are being tracked:
 
 * Lists required commodities sortable alphabetically or by category as station markets do.
 * Togglable between showing all commodities or just those still required.
@@ -46,7 +46,7 @@ Displayed in the ED:MC window only if builds are being tracked.
 ### Planning
 In the planning window you can plan out multiple system builds seeing their effects on the system as well as their requirements.
 
-![Planning](https://github.com/user-attachments/assets/323d2f9f-8912-4654-aa29-7dfde5fd505f)
+[[/images/use-colonisation/1.png| alt=Colonisation Planning Window]]
 
 #### Creating a plan
 1. The "+" icon let's you name and create a new plan, give it a name and optionally which system it is for.
@@ -68,7 +68,7 @@ In the planning window you can plan out multiple system builds seeing their effe
 
 Shows the commodity requirements and current progress in the main ED:MC window.
 
-![progress](https://github.com/user-attachments/assets/835c8412-73e5-498f-a6b5-9da0af2930a8)
+[[/images/use-colonisation/2.png| alt=Colonisation Progress Panel]]
 
 The commodity requirements for builds that in progress or that you choose to track will be displayed in the main ED:MC window.
 
