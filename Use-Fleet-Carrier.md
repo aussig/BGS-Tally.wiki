@@ -15,3 +15,5 @@ Your fleet carrier buy and sell orders, cargo and locker are shown, as well as t
 The _Post to Discord_ button automatically posts information to the Discord channel associated with the Fleet Carrier webhook in the settings. This button will not appear if you have not set up the webhook. [More information on setting up the Discord webhook is available here &rarr;](Discord-Server-Setup). Each panel has a checkbox alongside the title - this controls whether the contents of the panel are posted to Discord.
 
 The _Copy to Clipboard_ button copies your fleet carrier information to the clipboard.
+
+[Next: The In-game Overlay &rarr;](Overlay)

@@ -39,3 +39,5 @@ With a CMDR or multiple CMDRs selected, three buttons become available at the bo
 * With a single CMDR selected, the _Post CMDR to Discord_ button automatically posts full information about them to the Discord channel associated with the webhook in the settings. This button will not appear if you have not set up the webhook. [More information on setting up the Discord webhook is available here &rarr;](Discord-Server-Setup).
 * With multiple CMDRs selected, the _Post CMDR List to Discord_ button posts a concise list containing abbreviated information for all selected CMDRs.
 * The _Copy to Clipboard_ button copies the selected CMDR information to the clipboard.
+
+[Next: Using the Plugin for Fleet Carrier tracking &rarr;](Use-Fleet-Carrier)

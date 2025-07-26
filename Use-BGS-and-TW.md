@@ -107,4 +107,4 @@ Alongside the _Post to Discord_ button there is a drop-down allowing you to choo
 
 If you have already posted in the same session, your previous Discord message will be automatically updated to reflect your latest BGS work, and Discord will show the message as _edited_.
 
-[Next: The In-game Overlay &rarr;](Overlay)
+[Next: Using the Plugin for Colonisation tracking &rarr;](Use-Colonisation)

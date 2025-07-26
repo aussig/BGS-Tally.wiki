@@ -64,4 +64,4 @@ If you own a fleet carrier and would like to be able to post your commodity buy 
 
 Close the settings panel by clicking _OK_. The plugin is now all set up and ready to go.
 
-[Next: Using the Plugin &rarr;](Use)
+[Next: Using the Plugin for BGS and TW tracking &rarr;](Use-BGS-and-TW)
