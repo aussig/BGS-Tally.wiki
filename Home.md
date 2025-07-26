@@ -2,7 +2,7 @@
 
 # BGS Tally
 
-This is a plugin to track and report on your personal Background Simulation (BGS) and Thargoid War (TW) activity in Elite Dangerous. It generates Discord-ready text, summarising your activity for various factions, that can either be copied-and-pasted or automatically posted to Discord at the click of a button.
+This is a plugin to track and report on your personal Background Simulation (BGS), Colonisation and Thargoid War (TW) activity in Elite Dangerous. It generates Discord-ready text, summarising your activity for various factions, that can either be copied-and-pasted or automatically posted to Discord at the click of a button.
 
 [[/images/basic-use/report.png| width=769px | alt=Discord Post]]
 
@@ -42,6 +42,22 @@ Also, it allows you to ***manually*** tally up the following activities:
 1. Space Installation Scenarios
 
 These can't currently be tracked automatically because the game doesn't provide enough information when entering a Space Installation.
+
+## It Tracks Colonisation Activity
+
+The plugin provides a range of features to enable the management of your Colonisation activities, including:
+
+1. System colonisation planning
+    1. Systems and bases
+    1. System bodies with population, economy and security
+    1. Base types reference with costs, benefits and effects
+    1. Build tracking with tier point cost/reward, prerequisites, commodity cost, pad size
+
+1. Progress tracking
+    1. Commodities required (togglable to show all), sorted alphabetically or by category
+    1. Shows required and remaining quantities in tonnes, ship loads, or percentage
+    1. Shows carrier and ship cargo quantities sortable by tonnes, trips, or percentage
+    1. When docked, highlights commodities available at that station
 
 ## It Tracks Thargoid War Mission Activity
 

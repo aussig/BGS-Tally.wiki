@@ -3,10 +3,10 @@
 * [[Basic Setup]]
     * [[Discord Server Setup]]
     * [[API Setup]]
-* [[Use-BGS-and-TW|Usage - BGS and TW Tracking]]
-* [[Use-Colonisation|Usage - Colonisation Tracking]]
-* [[Use-Commanders|Usage - CMDR Tracking]]
-* [[Use-Fleet-Carrier|Usage - Fleet Carrier Tracking]]
+* [Usage - BGS and TW Tracking](Use-BGS-and-TW)
+* [Usage - Colonisation Tracking](Use-Colonisation)
+* [Usage - CMDR Tracking](Use-Commanders)
+* [Usage - Fleet Carrier Tracking](Use-Fleet-Carrier)
 * [[Overlay]]
 ***
 * [[Upgrade]]
