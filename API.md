@@ -1,10 +1,10 @@
 This page is for developers and describes BGS-Tally's API for sending data to web services.
 
-The API defines three endpoints:
+The API defines the following endpoints, but servers are only required to implement the `/discovery` endpoint:
 
 * `GET /discovery`: Requests information from the server about its requirements and configuration. This allows the server to declare which endpoints it supports, to declare which events it is interested in receiving, to further filter those events based on RegEx pattern matching, and to define general parameters such as how often it would like to receive data and the size of event batches.
 * `PUT /activities`: Sends aggregated and collated BGS and Thargoid War data for all activity by the user within the current tick.
-* `POST /events`: Sends journal events from the E:D game journal. Events are primarily raw data directly from the journal, but are slightly enhanced by BGS-Tally with some additional useful fields.
+* `POST /events`: Sends journal events from the E:D game journal. Events are primarily raw data directly from the journal, but are slightly enhanced by BGS-Tally with some additional useful fields. In addition, since API v1.6.0, BGS-Tally also generates a small number of synthetic events for in-game actions that do not have journal entries.
 * `GET /objectives`: Requests the current objectives (missions) from the server.
 
 The latest published version of the API is documented here:
