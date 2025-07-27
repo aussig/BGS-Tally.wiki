@@ -49,7 +49,6 @@ To be able to post to Discord, you must:
 1. Set up at least one Discord webhook in your BGS-Tally settings. Instructions are [here &rarr;](Basic-Setup#step-4---optionally-enable-discord-integration).
 2. Set a Discord username in your BGS-Tally settings. Instructions are [here &rarr;](Basic-Setup#step-5---set-discord-username).
 
-
 ### Fleet Carrier Button is Greyed Out
 
 Firstly, please note there is a known issue when playing with multiple accounts / CMDRs. BGS-Tally's Fleet Carrier tracking can get confused between the accounts, this will be fixed in a future version.
@@ -89,6 +88,10 @@ If you plan to work in the new system, you should jump to another system and bac
 ### Negative INF for Some Mission Types not Tallied
 
 For certain mission types, for example illegal black box collection, the negative INF component of the mission is sometimes not tallied. Unfortunately this is due to an intermittent game bug where it fails to log the target faction. Nothing can be done about this, so the only solution is to tally this -ve INF manually.
+
+### Objectives / Missions Button is Greyed Out
+
+Objectives are sent to BGS-Tally from a server, so this button is only available when you connect to a server that supports them. If you want to take advantage of this feature, you'll need to set up a server yourself that implements [BGS-Tally API v1.6.0](API) or above, or be part of a player group or squadron that runs a compatible server.
 
 ### Reporting a Bug
 
