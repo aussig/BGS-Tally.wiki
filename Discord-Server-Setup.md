@@ -10,9 +10,9 @@ The steps are as follows:
 4. In the _Name_ field, give your webhook a name, for example 'BGS Tally' would be sensible.
 5. Click _Copy Webhook URL_.
 6. In EDMC, go to _File_ &rarr; _Settings_ &rarr; _BGS Tally_ and paste the Webhook URL into the approriate _Webhook URL_ field in the _Discord Webhooks_ table. You can overwrite an existing entry, or create a new line for this webhook by right-clicking on one of the existing row numbers and selecting _Insert Rows_. The _Nickname_ field is for your own use, it would be sensible to use the name of the Discord server.
-7. Optionally, you can also set a username that the Discord post will appear as - type this into the _Post to Discord as_ field.  It would be sensible to type in your Discord username, but you can use anything you like.  You can also optionally set an avatar image to use alongside your Discord posts - just enter an image URL into the _Discord Avatar URL_ field.
-8. Use the checkboxes in the table to set which types of information go to each Discord server.
+7. Use the checkboxes in the table to set which types of information go to each Discord server.
 Once the connection is configured, a new button will appear on the BGS Tally windows titled _Post to Discord_. This will automatically send your report to your Discord server via the Webhook you have configured.
+8. Configure the rest of the Discord fields - see [Basic Setup &rarr;](Basic-Setup#41---set-up-discord-webhooks) for more details.
 
 If you post again within the same tick, the plugin will **update** your previous post, rather than creating a second post.
 
