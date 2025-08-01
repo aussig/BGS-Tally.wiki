@@ -42,13 +42,17 @@ If you have enabled posting to Discord, you must set your Discord username here 
 
 [[/images/basic-setup/5.png| width=500px | alt=Discord Username]]
 
-#### 4.3 - Set Discord Language
+#### 4.3 - OPTIONALLY Set Discord Avatar Image
+
+If you have enabled posting to Discord, you can also set a Discord avatar image which will appear alongside your username. Just enter a URL to an image available on the web (a square 128px x 128px image is ideal).
+
+#### 4.4 - Set Discord Language
 
 If your Discord server has a different preferred language to the language you run EDMC and BGS-Tally in, you can override the language for Discord posts here:
 
 [[/images/basic-setup/7.png| width=500px | alt=Discord Language]]
 
-#### 4.4 - Set Discord Post Format
+#### 4.5 - Set Discord Post Format
 
 There are currently two choices of formatting for your Discord posts - Default, which creates multi-panel Discord posts using Discord 'embeds', or a text only format. This is extensible, so more post formats may be developed in future.
 
