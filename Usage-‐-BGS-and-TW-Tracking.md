@@ -61,7 +61,7 @@ The factions in the selected system are listed below in a table, with the follow
 
 If you have fought at on-foot CZs, the settlement names are listed below the faction.
 
-Some of the above have manual controls for adjusting your count. In the case of in-space installation scenarios, manual is currently the only way to tally them. In the case of `INF`, the game can be inaccurate when calculating it (for example, none is logged when doing missions for NPCs standing in stations, and -ve INF is sometimes not associated with a faction for some mission types) so this allows you to tweak the tally.
+Some of the above have manual controls for adjusting your count. In the case of in-space installation scenarios, manual is currently the only way to tally them. In the case of `INF`, the game can be inaccurate when calculating it (for example, none is logged when doing missions for NPCs standing in stations, and -ve INF is sometimes not associated with a faction for some mission types), and in the case of `Expl`, the game sometimes simply doesn't log it, so this allows you to tweak the tally.
 
 
 #### Discord
@@ -81,7 +81,7 @@ There is also a 'notes' field for your own comments and text, which will be incl
 
 [[/images/basic-use/5.png| width=500px | alt=BGS Tally Notes Field]]
 
-There are five settings for adjusting the report:
+There are six settings for adjusting the report:
 
 [[/images/basic-use/6.png| width=500px | alt=BGS Tally Discord Settings]]
 
@@ -90,6 +90,7 @@ There are five settings for adjusting the report:
 * The _Include Secondary INF_ option, when enabled includes secondary INF in the report and adds 🅟 and 🅢 markers to your primary and secondary INF (secondary INF is influence gathered by the destination faction of missions, as opposed to the originating faction).
 * The _Show Detailed Trade_ option, when enabled adds a detailed breakdown of your trade purchases and profit, split by supply / demand level at the market 🆉 / 🅻 / 🅼 / 🅷 (zero, low, medium, high).
 * The _Report Newly Visited System Activity By Default_ option, when enabled will always report all activity in all systems you visit, but when disabled will initially switch off reporting in any new systems you visit (your work is not lost - reporting can later be manually switched back on for those systems if you wish).
+* The _Show Powerplay Merits Gained_ option, when enabled includes your Powerplay merits for this tick.
 
 #### Reporting your BGS and Thargoid War Activity
 

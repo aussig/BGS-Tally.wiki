@@ -42,7 +42,7 @@ This indicator will flash briefly on screen whenever you complete any BGS or TW 
 
 ### System Activity Panel
 
-This panel shows for 30 seconds whenever you complete any BGS or TW work. You can also 'pin' one or more systems to display all the time by choosing 'Pin system to overlay' in the activity window for that system. It will display a summary of work for the system affected (not necessarily the system you are currently in).
+This panel shows for 30 seconds whenever you complete any BGS, Thargoid War or Powerplay work. You can also 'pin' one or more systems to display all the time by choosing 'Pin system to overlay' in the activity window for that system. It will display a summary of work for the system affected (not necessarily the system you are currently in).
 
 [[/images/overlay/system-activity.png| width=384px | alt=System Activity Overlay]]
 

@@ -2,7 +2,7 @@
 
 # BGS Tally
 
-This is a plugin to track and report on your personal Background Simulation (BGS), Colonisation and Thargoid War (TW) activity in Elite Dangerous. It generates Discord-ready text, summarising your activity for various factions, that can either be copied-and-pasted or automatically posted to Discord at the click of a button.
+This is a plugin to track and report on your personal Background Simulation (BGS), Colonisation, Powerplay and Thargoid War (TW) activity in Elite Dangerous. It generates Discord-ready text, summarising your activity for various factions, that can either be copied-and-pasted or automatically posted to Discord at the click of a button.
 
 [[/images/basic-use/report.png| width=769px | alt=Discord Post]]
 
@@ -59,6 +59,10 @@ The plugin provides a range of features to enable the management of your Colonis
     1. Shows carrier and ship cargo quantities sortable by tonnes, trips, or percentage
     1. When docked, highlights commodities available at that station
 
+## It Tracks Powerplay Activity
+
+The plugin ***automatically*** tracks your Powerplay merits gained each BGS tick.
+
 ## It Tracks Thargoid War Mission Activity
 
 The plugin ***automatically*** tracks the following activities for the 🍀 Thargoid War effort, for each system and station, as you play the game:
@@ -87,12 +91,14 @@ If you prefer to post your activity manually, there is also a quick copy-to-clip
 
 If you install the EDMCOverlay plugin, BGS-Tally provides an in-game overlay displaying:
 
-1. The current tick time and alerting you when the next tick is due within an hour
-1. A summary of activity for the affected system when doing BGS or TW work
-1. An activity indicator which flashes up briefly when you do any BGS or TW work
+1. The current galaxy-wide tick time, and alerting you when the next tick is due within an hour
+1. The current system tick time for your current system
+1. A summary of activity for the affected system when doing BGS, TW or Powerplay work
+1. An activity indicator which flashes up briefly when you do any BGS, TW or Powerplay work
 1. A Thargoid War progress bar for systems under attack
 1. A warning while in space Conflict Zones when you target a friendly vessel
 1. Information when you target a CMDR
+1. A list of commodities required for your current colonisation build.
 
 ## It has Other Useful Features
 
