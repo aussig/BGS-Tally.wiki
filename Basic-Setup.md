@@ -20,7 +20,13 @@ Ensure the _BGS Tally Active_ checkbox is ticked:
 
 ### Step 4 - OPTIONALLY Enable Discord Integration
 
-#### 4.1 - Set up Discord Webhooks
+#### 4.1 - Set Discord Options
+
+The first 6 settings under `Discord Options` affect the content of your Discord posts. These are described in detail in the [Usage ‐ BGS and TW Tracking](Usage-‐-BGS-and-TW-Tracking) section.
+
+The 7th setting - `Automatically Post BGS and TW Activity` - when enabled will switch on fully automatic posting of your work to Discord. To avoid hitting rate limits, this is restricted to a maximum of one post every 5 minutes.
+
+#### 4.2 - Set up Discord Webhooks
 
 If you want to be able to post to Discord with a single click, you can set up Discord webhook - each webhook will post to a Discord server channel of your choice. To create a webhook, right-click in the _Discord Webhooks_ section of the BGS-Tally settings panel, and choose _Insert Row_. You can then enter a Nickname for the webhook (for your own reference), enter the Webhook URL, and use the check boxes to set which information goes to which channels. The same information can go to multiple channels and you can set up as many webhooks as you like. The five types of information are:
 
@@ -36,23 +42,23 @@ You can get Discord Webhook URLs from your Discord server administrator.
 
 If you manage your own Discord server, **[instructions for setting up the webhook within Discord are here](https://github.com/aussig/BGS-Tally/wiki/Discord-Server-Setup)**.
 
-#### 4.2 - Set Discord Username
+#### 4.3 - Set Discord Username
 
 If you have enabled posting to Discord, you must set your Discord username here so that the posts will be labelled with your username:
 
 [[/images/basic-setup/5.png| width=500px | alt=Discord Username]]
 
-#### 4.3 - OPTIONALLY Set Discord Avatar Image
+#### 4.4 - OPTIONALLY Set Discord Avatar Image
 
 If you have enabled posting to Discord, you can also set a Discord avatar image which will appear alongside your username. Just enter a URL to an image available on the web (a square 128px x 128px image is ideal).
 
-#### 4.4 - Set Discord Language
+#### 4.5 - Set Discord Language
 
 If your Discord server has a different preferred language to the language you run EDMC and BGS-Tally in, you can override the language for Discord posts here:
 
 [[/images/basic-setup/7.png| width=500px | alt=Discord Language]]
 
-#### 4.5 - Set Discord Post Format
+#### 4.6 - Set Discord Post Format
 
 There are currently two choices of formatting for your Discord posts - Default, which creates multi-panel Discord posts using Discord 'embeds', or a text only format. This is extensible, so more post formats may be developed in future.
 
