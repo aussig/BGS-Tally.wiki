@@ -47,7 +47,7 @@ Click _Establish Connection_ and BGS-Tally will try to connect to the server. If
 > [!WARNING]
 > **Review this information to ensure you are happy sending it to the server**. **Specifically note that activity sent via the API is not affected by the same filters applied to Discord posts. i.e. Even if you disable a particular system from posting to Discord, work you do in that system will still be sent over the API.**
 >
-> Also If you want to find out more about each game journal event and what it contains, [documentation is provided here](https://elite-journal.readthedocs.io/en/latest/).
+> Also If you want to find out more about each game journal event and what it contains, [documentation is provided here](https://jixxed.github.io/ed-journal-schemas/).
 
 [[/images/api-setup/3.png| width=500px | alt=Connection established, awaiting approval]]
 

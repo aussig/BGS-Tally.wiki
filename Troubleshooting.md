@@ -36,7 +36,7 @@ If there has definitely been a tick, and you are running v1 of BGS-Tally, you ne
 
 ### Cartography Data isn't Tallied
 
-This is a known game bug, where it sometimes simply doesn't log your Carto sales. Unfortunately there's nothing we can do about this, you'll have to keep track of it manually when this happens.
+This is a known game bug, where it sometimes simply doesn't log your Cartography sales. Unfortunately there's nothing we can do about this, but the cartography fields are manually editable in the activity windows so you can keep track of it manually when this happens.
 
 ### Installation Scenario Wins aren't Tallied
 

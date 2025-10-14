@@ -12,9 +12,9 @@ The function is available in the BGS-Tally settings panel:
 
 [[/images/advanced/force-tick.png| width=500px | alt=Force Tick Button]]
 
-### Configuring Overlay Panel Positions
+### Configuring Overlay
 
-The in-game overlay displays various panels of information as you play the game. If you would like to change the positions of these panels, if you don't like the positioning or if they overlap with other plugins, then follow these steps:
+The in-game overlay displays various panels of information as you play the game. You can override global settings for these panels, as well as individual panel positions, for example if you don't like the positioning or if they overlap with other plugins. To change these settings, follow these steps:
 
 1. Locate your BGS-Tally plugin folder. You can find it in the Plugin Settings panel in EDMC: See [Steps 5-7 in the Installation instructions page](Installation#step-5---open-the-edmc-settings-screen) for info on how to do this.
 2. Locate the `config` folder inside your BGS-Tally folder.
@@ -24,6 +24,16 @@ The in-game overlay displays various panels of information as you play the game.
 
 > [!WARNING]
 > **DO NOT EDIT** `config.ini`, `config.template.ini` or `userconfig.template.ini` as any changes you make will be wiped out on the next plugin update.
+
+The global settings that affect all panels are configured in the `[overlay]` section at the top of the file, which you usually don't need to change as the overlay code standardises the virtual window size to 1280x960 pixels to cover the entire game window. However, this standard size has been seen to change in certain unusual MS Windows configurations. The available settings are:
+
+* `width` (default `1280`) - The overall width in virtual pixels of the overlay window.
+* `height` (default `960`) - The overall height in virtual pixels of the overlay window.
+* `character_width_normal` (default `4`) - The width in virtual pixels of a character in standard font.
+* `character_width_large` (default `7`) - The width in virtual pixels of a character in large font.
+* `line_height_normal` (default `14`) - The line height in virtual pixels of a line in standard font.
+* `line_height_large` (default `20`) - The line height in virtual pixels of a line in large font.
+* `max_lines_per_panel` (default `30`) - The maximum number of lines to display in any panel. Text is truncated if it exceeds this number of lines.
 
 Each panel is configured in its own section of the file, with the section title in square brackets. For example the `[overlay.frame.cmdr_info]` section controls the panel showing information about CMDRs you interact with in-game.  The available panels are:
 
