@@ -1,4 +1,4 @@
-This page is for developers and describes BGS-Tally's API for sending data to web services.
+This page is for developers and describes BGS-Tally's API for sending data to and receiving data from web services.
 
 The API defines the following endpoints, but servers are only required to implement the `/discovery` endpoint:
 

@@ -87,6 +87,27 @@ The plugin allows you to report your activity to a Discord server or servers of 
 
 If you prefer to post your activity manually, there is also a quick copy-to-clipboard button for the activity report.
 
+## It Provides a Mission Objectives System
+
+If you run a squadron or group server that supports Objectives, you can set up shared missions that the group can work towards, with specific targets, both for individuals and for the group as a whole.
+
+Missions can include:
+
+* Reconnaissance mission (visit a system)
+* Win a war for a faction
+* Draw a war for a faction
+* Win an election for a faction
+* Draw an election for a faction
+* Boost the influence of a faction
+* Expand a faction from a system
+* Reduce the influence of a faction
+* Retreat a faction from a system
+* Equalise two factions
+
+Multiple missions can be active at any time, and missions can contain one or more targets. All missions are automatically sent to all players in the group and updated dynamically as players contribute.
+
+<span style="font-size:0.75em;">_Note that this feature requires connection to a server that supports Objectives via the BGS-Tally API._</span>
+
 ## It Optionally Provides Information In-Game, Overlaid in your Cockpit
 
 If you install the EDMCOverlay plugin, BGS-Tally provides an in-game overlay displaying:
@@ -99,6 +120,9 @@ If you install the EDMCOverlay plugin, BGS-Tally provides an in-game overlay dis
 1. A warning while in space Conflict Zones when you target a friendly vessel
 1. Information when you target a CMDR
 1. A list of commodities required for your current colonisation build.
+1. A list of your current mission objectives
+
+    <span style="font-size:0.75em;">_Note that this feature requires connection to a server that supports Objectives via the BGS-Tally API._</span>
 
 ## It has Other Useful Features
 

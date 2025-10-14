@@ -61,3 +61,7 @@ This panel displays when you are fighting in a space conflict zone and accidenta
 ### Colonisation Progress Panel
 
 This panel displays when you have a tracked colonisation build, and by default will show the commodities remaining to be hauled to complete the build. When docked at a market, it switches to show the commodities you need for the build that are also available at the docked market.
+
+### Mission Objectives Panel
+
+This panel displays a list of your currently active missions and targets, with progress towards each (both individual and group). This feature requires you to connect BGS-Tally to a central server that supports Objectives.
