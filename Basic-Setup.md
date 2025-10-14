@@ -22,7 +22,7 @@ Ensure the _BGS Tally Active_ checkbox is ticked:
 
 #### 4.1 - Set up Discord Webhooks
 
-If you want to be able to post to Discord with a single click, you can set up Discord webhooks. Each webhook will post to a Discord server channel of your choice and you can use the check boxes to set which information goes to which channels. The same information can go to multiple channels and you can set up as many webhooks as you like. The five types of information are:
+If you want to be able to post to Discord with a single click, you can set up Discord webhook - each webhook will post to a Discord server channel of your choice. To create a webhook, right-click in the _Discord Webhooks_ section of the BGS-Tally settings panel, and choose _Insert Row_. You can then enter a Nickname for the webhook (for your own reference), enter the Webhook URL, and use the check boxes to set which information goes to which channels. The same information can go to multiple channels and you can set up as many webhooks as you like. The five types of information are:
 
 * `BGS`: BGS reports
 * `TW`: Thargoid War reports
