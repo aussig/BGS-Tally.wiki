@@ -7,21 +7,21 @@ If your squadron or group has a central server that is used to track BGS and/or 
 
 Open the EDMC settings screen again:
 
-[[/images/basic-setup/1.png| width=373px | alt=EDMC Settings Menu]]
+[[/images/basic-setup/settings-menu.png| width=373px | alt=EDMC Settings Menu]]
 
 
 ### Step 2 - Open the BGS Tally Settings Panel
 
 Open the BGS Tally settings tab:
 
-[[/images/basic-setup/2.png| width=500px | alt=BGS Tally Settings]]
+[[/images/basic-setup/settings-tab.png| width=500px | alt=BGS Tally Settings]]
 
 
 ### Step 3 - Open the Remote Server Configuration Window
 
 Click _Configure Remote Server_ in the _Integrations_ section:
 
-[[/images/api-setup/1.png| width=500px | alt=BGS Tally Settings, Remote Server Highlighted]]
+[[/images/api-setup/api-config-button.png| width=500px | alt=BGS Tally Settings, Remote Server Highlighted]]
 
 
 ### Step 4 - Enter the Server Details
@@ -33,11 +33,11 @@ Enter the four required items, ask your group's administrator for this informati
 3. _Enable Activities_
 4. _Enable Events_
 
-[[/images/api-setup/2.png| width=500px | alt=API Server Settings]]
+[[/images/api-setup/configure-server.png| width=500px | alt=API Server Settings]]
 
-If you are connecting to [Comguard](https://comguard.app/), click the COMGUARD button for fast setup - this automatically sets the URL, _Enable Activities_ and _Enable Events_ checkboxes, so you only need to enter your _API key_ which is found in your 'Profile' page in the Comguard system:
+If you are connecting to [Comguard](https://comguard.app/), [EICo](https://eicgaming.com/) or [Spectrum](https://78os.space/), click the appropriate quick access button for fast setup - this automatically sets the URL, _Enable Activities_ and _Enable Events_ checkboxes, so you only need to enter your _API key_ which will be provided by the website you're connecting to:
 
-[[/images/api-setup/comguard.png| width=500px | alt=API Server Settings, Comguard highlighted]]
+[[/images/api-setup/quick-access.png| width=500px | alt=API Server Settings, quick access buttons]]
 
 
 ### Step 5 - Establish Connection
@@ -49,14 +49,14 @@ Click _Establish Connection_ and BGS-Tally will try to connect to the server. If
 >
 > Also If you want to find out more about each game journal event and what it contains, [documentation is provided here](https://jixxed.github.io/ed-journal-schemas/).
 
-[[/images/api-setup/3.png| width=500px | alt=Connection established, awaiting approval]]
+[[/images/api-setup/api-information.png| width=500px | alt=Connection established, awaiting approval]]
 
 
 ### Step 6 - Approve the Connection
 
 If you are happy, click the _I Approve_ button and BGS-Tally will start sending information to your server.
 
-[[/images/api-setup/4.png| width=500px | alt=Connection approved]]
+[[/images/api-setup/api-approved.png| width=500px | alt=Connection approved]]
 
 If at any time you want to stop sending data, return to this screen, click the _Establish Connection_ button and then click _I Do Not Approve_.
 

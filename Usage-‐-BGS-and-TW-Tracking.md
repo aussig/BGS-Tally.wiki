@@ -4,7 +4,7 @@ Your activity is separated into the current session (activity since the last tic
 
 Each of these is shown in its own window - access them both from the main EDMC window:
 
-[[/images/basic-use/1.png| width=340px | alt=BGS Tally Main Buttons]]
+[[/images/basic-use/activity-buttons.png| width=340px | alt=BGS Tally Main Buttons]]
 
 The panel also shows whether the plugin is currently active, and also when the last tick was.
 
@@ -17,7 +17,7 @@ The current and previous activity windows work in exactly the same way.
 
 At the top of the window are a set of tabs, one for each system you have visited during the session. Flip between systems by clicking the tabs.
 
-[[/images/basic-use/2.png| width=500px | alt=BGS Tally Activity Window Tabs]]
+[[/images/basic-use/system-tabs.png| width=500px | alt=BGS Tally Activity Window Tabs]]
 
 The tabs have indicators alongside the system title:
 
@@ -28,7 +28,11 @@ The tabs have indicators alongside the system title:
 * [[/images/basic-use/tab_inactive_enabled.png| width=13px | alt=Tab Inactive Enabled]] - You have not logged any BGS activity in the system and reporting is on
 * [[/images/basic-use/tab_inactive_part_enabled.png| width=13px | alt=Tab Inactive Partle Enabled]] - You have not logged any BGS activity in the system and reporting is partly on
 
-Below the tabs are the currently selected system title with a link to view the Inara page for that system. On the right-hand side is a checkbox that allows you to permanently pin this system to the in-game overlay so your work is always displayed in-game (providing you have installed the EDMCOverlay Plugin - [instructions are here](Overlay)).
+Below the tabs are the currently selected system title with links to view the system on Inara and on EDGIS.
+
+[[/images/basic-use/system-links.png| width=500px | alt=BGS Tally Activity Window Links]]
+
+On the right-hand side is a checkbox that allows you to permanently pin this system to the in-game overlay so your work is always displayed in-game (providing you have installed the EDMCOverlay Plugin - [instructions are here](Overlay)).
 
 #### Factions
 
@@ -52,9 +56,13 @@ The factions in the selected system are listed below in a table, with the follow
 * **Scens** Megaship and Space Installation scenarios won for the faction.
 
     <span style="font-size:0.75em;">_Note that the plugin will attempt to automatically determine megaship scenarios and count them. However, there is no way of knowing whether you have won a scenario, so we assume you'll win and count the megaship scenario if you fight there. Space installation scenarios must be tallied manually by you because they are not included in Elite's Player Journal, so there is no way of automatically working out whether they have been fought at._</span>
-* **Space CZs** Low, Medium and High in-space Conflict Zones completed for the faction.
+* **Space CZs** Low, Medium and High in-space Conflict Zones completed for the faction, as well as side objectives for Capital ships, spec ops wings, enemy captains and enemy propaganda wings.
 
-    <span style="font-size:0.75em;">_Note that the plugin will attempt to automatically determine the type of in-space CZs and count them. However, there is no way of knowing whether you have won a CZ, so we assume you'll win and count the CZ if you fight there._</span>
+    <span style="font-size:0.75em;">_Note that the plugin will attempt to automatically determine the type of in-space CZs and count them. However, there is no way of knowing whether you have won a CZ, so we assume you'll win and count the CZ if you fight there. Also note the following on side objectives:_
+    * <span style="font-size:0.75em;">_Capital ship defeats 👑 should be 100% reliable_</span>
+    * <span style="font-size:0.75em;">_Spec ops wing kills 🔠 are tallied as soon as BGS-Tally finds the **first detectable kill** in the spec ops wing. This may not be the first spec ops kill you make because the order of events logged by the game is not predictable, so we need to tally as soon as we spot a kill. Just make sure you finish off those spec ops wings CMDRs!_</span>
+    * <span style="font-size:0.75em;">_Enemy captain kills 👨‍✈️ will sometimes be tallied and sometimes not, for the same reason._</span>
+    * <span style="font-size:0.75em;">_Enemy propagandist wing kills ✒️ are also tallied as soon as BGS-Tally spots the **first detectable kill** in the propagandist wing, for the same reason._</span>
 * **On-foot CZs** Low, Medium and High on-foot Conflict Zones completed for the faction.
 
     <span style="font-size:0.75em;">_Note that the plugin will attempt to automatically determine the type of on-foot CZs and count them. However, there is no way of knowing whether you have won a CZ, so we assume you'll win and count the CZ if you fight there._</span>
@@ -66,11 +74,11 @@ Some of the above have manual controls for adjusting your count. In the case of 
 
 #### Discord
 
-[[/images/basic-use/3.png| width=500px | alt=BGS Tally Discord Report]]
+[[/images/basic-use/discord-preview.png| width=500px | alt=BGS Tally Discord Report]]
 
 The Discord report builds up in this panel as you accumulate activity. The Discord text includes formatting that means the message is coloured when shown in Discord, and this colouring is simulated in the preview panel.
 
-[[/images/basic-use/4.png| width=500px | alt=BGS Tally Checkboxes]]
+[[/images/basic-use/faction-checkboxes.png| width=500px | alt=BGS Tally Checkboxes]]
 
 Each faction in the table has a check-box alongside, which can be used to omit this faction from the Discord report. If all factions are switched off, the whole system is omitted.
 
@@ -79,11 +87,11 @@ Each faction in the table has a check-box alongside, which can be used to omit t
 
 There is also a 'notes' field for your own comments and text, which will be included in the Discord report:
 
-[[/images/basic-use/5.png| width=500px | alt=BGS Tally Notes Field]]
+[[/images/basic-use/discord-notes.png| width=500px | alt=BGS Tally Notes Field]]
 
 There are six settings for adjusting the report:
 
-[[/images/basic-use/6.png| width=500px | alt=BGS Tally Discord Settings]]
+[[/images/basic-use/discord-options.png| width=500px | alt=BGS Tally Discord Settings]]
 
 * The _Abbreviate Faction Names_ option, when enabled abbreviates all faction names to their initials.
 * The _Show Detailed INF_ option, when enabled adds a detailed breakdown into your INF reports, split by each mission reward level ➊, ➋, ➌, ➍, ➎.
@@ -96,7 +104,7 @@ There are six settings for adjusting the report:
 
 If you have set up a Discord webhook in the settings, you will see two buttons at the bottom of the activity windows:
 
-[[/images/basic-use/7.png| width=500px | alt=BGS Tally Discord Buttons]]
+[[/images/basic-use/discord-buttons.png| width=500px | alt=BGS Tally Discord Buttons]]
 
 The _Copy to Clipboard_ button does just that - copies the contents of the Discord report field into your clipboard so you can then paste it manually into a channel. Note that this uses the legacy 'text only' post format.
 

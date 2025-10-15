@@ -2,7 +2,7 @@
 
 If you own a Fleet Carrier, BGS-Tally can automatically track your commodity buy and sell orders and your bartender materials buy and sell orders, as well as the full contents of your commodities cargo and materials locker. These are tracked in a separate window - access this from the main EDMC window:
 
-[[/images/basic-use/12.png| width=347px | alt=Fleet Carrier Button]]
+[[/images/basic-use/fc-button.png| width=347px | alt=Fleet Carrier Button]]
 
 To enable this button, ensure 'Enable Fleetcarrier CAPI Queries' is ticked in the 'Configuration' tab of the EDMC Settings panel, ensure you have authenticated EDMC with your Frontier account, and visit your Fleet Carrier management screen in-game.
 
