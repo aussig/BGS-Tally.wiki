@@ -2,7 +2,7 @@
 
 The Colonisation feature was inspired by [DaftMav's Colonisation spreadsheet](https://docs.google.com/spreadsheets/d/1jsZOzNJSnPIWlU88puOc9gQXvsw-MGp8meoQ6k-Yj-Y/copy?usp=sharing) and [Kajoj's Colonisation plugin](https://forums.frontier.co.uk/members/kajoj.311207/https://github.com/karolnowacki/edmc-colonisation-plugin/). It now also integrates with the excellent [Raven Colonial](https://ravencolonial.com) site.
 
-DaftMav's spreadsheet is excellent for planning and Kajoj's plugin is great for tracking commodity deliveries. BGS-Tally Colonisation brings both features together, and adds a few extras. It's built as part of BGS-Tally because that already tracks carrier cargo, market data, and provides a range of other utilities capabilities.
+[DaftMav](https://forums.frontier.co.uk/members/daftmav.18309/)'s spreadsheet is excellent for planning and Kajoj's plugin is great for tracking commodity deliveries. BGS-Tally Colonisation brings both features together, and adds a number of extras. It's built as part of BGS-Tally because that already tracks carrier cargo, market data, and provides a range of other utilities capabilities.
 
 
 ### Features
@@ -27,22 +27,22 @@ Accessed from a Colonization icon this creates a window that
 
 Displayed in the ED:MC window only if builds are being tracked.
 
-* Lists required commodities sortable alphabetically or by category as station markets do.
+* Lists required commodities sortable numerically, alphabetically, or by category as station markets do.
 * Togglable between showing all commodities, just those still required, or just those currently relevant.
 * Shows user selection of required, delivered, remaining, purchase, cargo, or carrier quantities either in tonnes or ship loads.
 * When docked at a station or carrier highlights required commodities available at that station or carrier.
 * Indicates when a commodity has been fully delivered or purchased.
 * Left clicking on the build name copies a discord formatted string of requirements to the clipboard
-* Left clicking on a commodity links to Inara commodity search for nearest source, right clicking copies the commodity name to the clipboard.
+* Left clicking on a commodity links to Inara commodity search for nearest source or displays a Raven Colonial markets popup window, right clicking copies the commodity name to the clipboard.
 * Commodities are colour coded.
    * UI Default – more of this commodity is still required.
    * Gray – commodity has been fully delivered.
    * Green – there is sufficient on the carrier plus in the cargo hold.
    * Bold Green – there is sufficient in the cargo hold.
    * Blue – this market sells the commodity.
-   * Bold Blue – this market sells the commodity, you still need it and you have cargo space.
+   * Bold Blue – this market sells the commodity, you still need it, and you have cargo space.
    * Gold – this carrier sells the commodity.
-   * Bold Gold – this carrier sells the commodity, you still need it and you have cargo space.
+   * Bold Gold – this carrier sells the commodity, you still need it, and you have cargo space.
 
 #### Overlay
 
@@ -54,11 +54,11 @@ The BGS-Tally overlay supports colonisation showing the currently chosen build a
 
 The plugin provides deep integration with [Raven Colonial](https://ravencolonial.com) including:
 
-* Bi-directional, realtime plan synchronisation
+* Bi-directional, real-time plan synchronisation
 * Importation of existing system plans
 * Creation of Raven Colonial system plans and projects from Colonisation
 * Bi-directional synchronisation of project progress
-* Submission of carrier cargo
+* Synchronisation of fleetcarrier cargo
 * Per-plan activation/deactivation of synchronisation at anytime
 * Raven Colonial markets popup window
 
@@ -111,7 +111,7 @@ Shows the commodity requirements and current progress in the main ED:MC window.
 [[/images/use-colonisation/progress.png| width=444px| alt=Colonisation Progress Panel]]
 
 1. The commodity requirements for builds that in progress or that you choose to track will be displayed in the main ED:MC window.
-1. The number of commodity rows is limited. How many will be displayed is a BGS-Tally configuration option.
+1. The number of commodity rows is limited. How many it will display is a configuration option. The default is 20 rows and no single build requires more than 19 different commodities.
 
 #### Customization
 
@@ -139,7 +139,11 @@ What is displayed is configurable as follows.
 
 [[/images/use-colonisation/markets.png| width=500px| alt=Colonisation Markets Window]]
 
-The length of the commodity list is capped. How many it will display is a configuration option. The default is 20 rows, no single build requires more than 19 different commodities.
+# Limitations
+
+Due to journal file limitations, when builds are renamed, BGS-Tally Colonisation may create a duplicate entry. This can usually be avoided by renaming the build in the plan before visiting the base.
+
+Also due to journal limitations, often it is not possible to identify the type of an imported build and these must be entered manually.
 
 ED:MC limits how often the Frontier CAPI can be queried and the API itself can return out of date information so the carrier cargo can get out of date especially if you have multiple commanders loading or unloading your carrier. Visiting your carrier commodity trading configuration may bring it up to date.
 
