@@ -1,8 +1,9 @@
 ## Colonisation
 
-The Colonisation feature was inspired by [DaftMav's Colonisation spreadsheet](https://docs.google.com/spreadsheets/d/1jsZOzNJSnPIWlU88puOc9gQXvsw-MGp8meoQ6k-Yj-Y/copy?usp=sharing) and [Kajoj's Colonisation plugin](https://forums.frontier.co.uk/members/kajoj.311207/https://github.com/karolnowacki/edmc-colonisation-plugin/). It now also integrates with the excellent [Raven Colonial](https://racvencolonial.com) site.
+The Colonisation feature was inspired by [DaftMav's Colonisation spreadsheet](https://docs.google.com/spreadsheets/d/1jsZOzNJSnPIWlU88puOc9gQXvsw-MGp8meoQ6k-Yj-Y/copy?usp=sharing) and [Kajoj's Colonisation plugin](https://forums.frontier.co.uk/members/kajoj.311207/https://github.com/karolnowacki/edmc-colonisation-plugin/). It now also integrates with the excellent [Raven Colonial](https://ravencolonial.com) site.
 
 DaftMav's spreadsheet is excellent for planning and Kajoj's plugin is great for tracking commodity deliveries. BGS-Tally Colonisation brings both features together, and adds a few extras. It's built as part of BGS-Tally because that already tracks carrier cargo, market data, and provides a range of other utilities capabilities.
+
 
 ### Features
 Its purpose is to enable the planning, and tracking, of Colonisation activities. To that end it provides two main views: system planning and build progress tracking.
@@ -49,9 +50,9 @@ The BGS-Tally overlay supports colonisation showing the currently chosen build a
 
 #### Raven Colonial
 
-[[/images/use-colonisation/raven-colonial.png| alt=Raven Colonial and BGS-Tally Colonisation]]
+[[/images/use-colonisation/raven-colonial.png| width=500px| alt=Raven Colonial and BGS-Tally Colonisation]]
 
-The plugin provides deep integration with [Raven Colonial](https://racvencolonial.com) including:
+The plugin provides deep integration with [Raven Colonial](https://ravencolonial.com) including:
 
 * Bi-directional, realtime plan synchronisation
 * Importation of existing system plans
@@ -61,10 +62,13 @@ The plugin provides deep integration with [Raven Colonial](https://racvencolonia
 * Per-plan activation/deactivation of synchronisation at anytime
 * Raven Colonial markets popup window
 
+For a detailed description covering how BGS-Tally interacts with RC, and a How-To guide on how to get it working, [see this page &rarr;](Raven-Colonial-How-‐-To)
+
+
 ### Planning
 In the planning window you can plan out multiple system builds seeing their effects on the system as well as their requirements.
 
-[[/images/use-colonisation/planning.png| alt=Colonisation Planning Window]]
+[[/images/use-colonisation/planning.png| width=500px| alt=Colonisation Planning Window]]
 
 #### Creating a plan
 
@@ -85,17 +89,18 @@ In the planning window you can plan out multiple system builds seeing their effe
 #### System bodies
 The bodies popup provides a detailed list of all the system bodies and their types.
 
-[[/images/use-colonisation/system-bodies.png| alt=Colonisation Bodies Popup Window]]
+[[/images/use-colonisation/system-bodies.png| width=500px| alt=Colonisation Bodies Popup Window]]
 
 #### Notes
 The notes popup lets you keep records, thoughts and ideas.
 
-[[/images/use-colonisation/notes.png| alt=Colonisation Notes Popup Window]]
+[[/images/use-colonisation/notes.png| width=500px| alt=Colonisation Notes Popup Window]]
 
 #### Base Types
 The base types popup provides detailed and sortable information about each possible base and its attributes to aid in planning. Base layouts link to Raven Colonial's base details including an image.
 
-[[/images/use-colonisation/base-types.png| alt=Colonisation Base Types Window]]
+[[/images/use-colonisation/base-types.png| width=500px| alt=Colonisation Base Types Window]]
+
 
 ### Tracking
 
@@ -103,8 +108,7 @@ The base types popup provides detailed and sortable information about each possi
 
 Shows the commodity requirements and current progress in the main ED:MC window.
 
-[[/images/use-colonisation/progress.png| alt=Colonisation Progress Panel]]
-
+[[/images/use-colonisation/progress.png| width=444px| alt=Colonisation Progress Panel]]
 
 1. The commodity requirements for builds that in progress or that you choose to track will be displayed in the main ED:MC window.
 1. The number of commodity rows is limited. How many will be displayed is a BGS-Tally configuration option.
@@ -133,7 +137,7 @@ What is displayed is configurable as follows.
     * If a Raven Colonial project is in progress for the site it will open a popup with market details and quantities
     * If not it will link to Inara. Left click uses the system location as the source, middle click uses current location as the source.
 
-[[/images/use-colonisation/markets.png| alt=Colonisation Markets Window]]
+[[/images/use-colonisation/markets.png| width=500px| alt=Colonisation Markets Window]]
 
 The length of the commodity list is capped. How many it will display is a configuration option. The default is 20 rows, no single build requires more than 19 different commodities.
 
