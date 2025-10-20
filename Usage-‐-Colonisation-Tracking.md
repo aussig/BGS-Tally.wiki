@@ -62,7 +62,7 @@ The plugin provides deep integration with [Raven Colonial](https://ravencolonial
 * Per-plan activation/deactivation of synchronisation at anytime
 * Raven Colonial markets popup window
 
-For a detailed description covering how BGS-Tally interacts with RC, and a How-To guide on how to get it working, [see this page &rarr;](Raven-Colonial-How-‐-To)
+For a detailed description covering how BGS-Tally interacts with Raven Colonial, and a How-To guide on how to get it working, [see this page &rarr;](Raven-Colonial-How-‐-To)
 
 
 ### Planning

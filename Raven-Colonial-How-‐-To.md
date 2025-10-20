@@ -2,7 +2,7 @@
 
 ### Introduction
 
-The BGS-Tally plugin supports bi-directional synchronisation of both system and project data with [Raven Colonial](https://ravencolonial.com). This how to guide explains the features and process of synchronisation.
+The BGS-Tally plugin supports bi-directional synchronisation of both system and project data with [Raven Colonial](https://ravencolonial.com) ("RC"). This how to guide explains the features and process of synchronisation.
 
 The two systems were developed independently and so use slightly different terminology.
 
