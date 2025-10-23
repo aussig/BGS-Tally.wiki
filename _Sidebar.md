@@ -5,6 +5,7 @@
     * [[API Setup]]
 * [[Usage ‐ BGS and TW Tracking]]
 * [[Usage ‐ Colonisation Tracking]]
+    * [[Raven Colonial How-To]]
 * [[Usage ‐ Commander Tracking]]
 * [[Usage ‐ Fleet Carrier Tracking]]
 * [[Overlay]]

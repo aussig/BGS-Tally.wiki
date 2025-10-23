@@ -1,4 +1,4 @@
-This page is for developers and describes BGS-Tally's API for sending data to web services.
+This page is for developers and describes BGS-Tally's API for sending data to and receiving data from web services.
 
 The API defines the following endpoints, but servers are only required to implement the `/discovery` endpoint:
 
@@ -9,10 +9,11 @@ The API defines the following endpoints, but servers are only required to implem
 
 The latest published version of the API is documented here:
 
-* [v1.6.0](https://studio-ws.apicur.io/sharing/4cc039a5-fcdf-4bdb-adb3-1cd4b78f70d8) - Implemented in BGS-Tally 5.0.0
+* [v1.7.0](https://studio-ws.apicur.io/sharing/290c8aa2-50df-42ae-9bde-0e180bfb4df2) - Implemented in BGS-Tally 5.2.0
 
 Earlier versions of the API are documented here:
 
+* [v1.6.0](https://studio-ws.apicur.io/sharing/4cc039a5-fcdf-4bdb-adb3-1cd4b78f70d8) - Implemented in BGS-Tally 5.0.0
 * [v1.5.0](https://studio-ws.apicur.io/sharing/0f4472d2-d6b8-4718-8d38-205fc4539402) - Implemented in BGS-Tally 4.0.0
 * [v1.4.0](https://studio-ws.apicur.io/sharing/3164656a-eea9-4588-a9b9-e3f5f7ee66bc) - Implemented in BGS-Tally 3.6.0
 * [v1.3.0](https://studio-ws.apicur.io/sharing/d352797e-c40e-4f91-bcd8-773a14f40fc0) - Implemented in BGS-Tally 3.3.0

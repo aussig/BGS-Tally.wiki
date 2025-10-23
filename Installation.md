@@ -21,25 +21,25 @@ It will ask you where to extract the contents, just click _Extract_, which will 
 
 Launch EDMC and you should see the main window. It may look slightly different to this, depending on which other EDMC plugins you have installed:
 
-[[/images/installation/1.png| width=246px | alt=EDMC Main Window]]
+[[/images/installation/edmc-default.png| width=246px | alt=EDMC Main Window]]
 
 ### Step 5 - Open the EDMC Settings Screen
 
 Open the EDMC settings screen:
 
-[[/images/installation/2.png| width=288px | alt=EDMC Settings Menu]]
+[[/images/installation/settings-menu.png| width=288px | alt=EDMC Settings Menu]]
 
 ### Step 6 - Open the Plugins Settings Panel
 
 Open the Plugins panel within the settings screen:
 
-[[/images/installation/3.png| width=500px | alt=EDMC Plugin Settings]]
+[[/images/installation/settings-plugins-tab.png| width=500px | alt=EDMC Plugin Settings]]
 
 ### Step 7 - Open the Plugins Folder
 
-Click the _Open_ button which will open a Windows / Linux File Browser where all your EDMC plugins are installed.
+Click the _Open Plugins Folder_ button which will open a Windows / Linux File Browser where all your EDMC plugins are installed.
 
-[[/images/installation/4.png| width=500px | alt=EDMC Open Plugin File Browser]]
+[[/images/installation/settings-open-plugins-folder.png| width=500px | alt=EDMC Open Plugin File Browser]]
 
 ### Step 8 - Move BGS Tally to the Plugins Folder
 
@@ -57,7 +57,7 @@ Also note that the game must be running in either "Windowed" or "Bordless Fullsc
 
 Quit EDMC and restart it, you should now see a new panel in your main EDMC window.
 
-[[/images/installation/5.png| width=454px | alt=EDMC With BGS Tally]]
+[[/images/installation/edmc-panel.png| width=454px | alt=EDMC With BGS Tally]]
 
 If you can see the panel, everything is installed and working.
 

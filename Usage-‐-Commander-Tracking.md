@@ -13,7 +13,7 @@ BGS-Tally tracks interactions with other CMDRs in game, when one of the followin
 
 Access the list of tracked commanders from the main EDMC window:
 
-[[/images/basic-use/8.png| width=347px | alt=Targeted CMDR Button]]
+[[/images/basic-use/cmdr-button.png| width=347px | alt=Targeted CMDR Button]]
 
 ### Commander List Window
 
