@@ -14,11 +14,11 @@ The two systems were developed independently and so use slightly different termi
 
 ### Linking
 
-BGS-Tally supports RC's API Key authentication. In order to set this up:
+The first step is to connect BGS-Tally to Raven Colonial. BGS-Tally supports RC's API Key authentication. To set this up:
 
 1. Go to RC, login, and connect your Frontier account.
 1. Copy the API Key
-1. Paste the API Key into the ED:MC BGS-Tally configuration options.
+1. Go to BGS-Tally configuration and paste the API Key into the Raven Colonial API Key field.
 
 [[/images/use-colonisation/rc-cmdr-setup.png| width=470px| alt=Raven Colonial CMDR Setup]]
 [[/images/use-colonisation/rc-api-key.png| width=500px| alt=Raven Colonial API Key]]
@@ -69,13 +69,6 @@ When you make the final contribution or when you visit the site after completion
 
 This process can be somewhat challenging as a site's internal market identifier may change upon completion. This makes it hard to definitively determine that a site in the game is the result of completing a project (see [Challenges/Limitations](#Challenges/Limitations). Hopefully in future the CAPI market endpoint will make this easier.
 
-
-### Challenges/Limitations
-
-Due to limitations of the details Frontier records in the journal log it can sometimes be a challenge to match up a site (colonisation ship, colonisation site, or completed build) in the journal with the one in the plan. This can result in duplication of entries.
-
-The problem can be minimized by changing the name of a build in BGS-Tally if it changes in the system as this helps BGS-Tally to match the journal data with the right build.
-
 If a duplicate is created the best solution is to use the RC delete duplicates option. Visiting the build, either by docking or just dropping out of supercruise if it doesn't have landing pads, can also help.
 
 
@@ -97,3 +90,11 @@ The following actions initiate synchronisation events
 1. Carrier cargo changes – market and transfer activity with your carrier will send that data to RC.
 
 1. Refresh – pressing the refresh button will read the system from RC. There is a cooldown on this, currently 30 seconds.
+
+# Tips and Tricks
+
+Due to limitations of the details Frontier records in the journal log it can sometimes be a challenge to match up a site (colonisation ship, colonisation site, or completed build) in the journal with the one in the plan. This can result in duplication of entries.
+
+The problem can be minimized by changing the name of a build in BGS-Tally if it changes in the system as this helps BGS-Tally to match the journal data with the right build.
+
+When landing at a construction site for the first time BGS-Tally will not create a project in RC until you make your initial commodity contribution.

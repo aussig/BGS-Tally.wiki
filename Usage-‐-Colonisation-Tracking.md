@@ -1,8 +1,8 @@
 ## Colonisation
 
-The Colonisation feature was inspired by [DaftMav's Colonisation spreadsheet](https://docs.google.com/spreadsheets/d/1jsZOzNJSnPIWlU88puOc9gQXvsw-MGp8meoQ6k-Yj-Y/copy?usp=sharing) and [Kajoj's Colonisation plugin](https://forums.frontier.co.uk/members/kajoj.311207/https://github.com/karolnowacki/edmc-colonisation-plugin/). It now also integrates with the excellent [Raven Colonial](https://ravencolonial.com) site.
+The Colonisation feature was inspired by [DaftMav's Colonisation spreadsheet](https://docs.google.com/spreadsheets/d/1jsZOzNJSnPIWlU88puOc9gQXvsw-MGp8meoQ6k-Yj-Y/copy?usp=sharing) and [Kajoj's Colonisation plugin](https://github.com/karolnowacki/edmc-colonisation-plugin/). It now also integrates with the excellent [Raven Colonial](https://ravencolonial.com) site.
 
-[DaftMav](https://forums.frontier.co.uk/members/daftmav.18309/)'s spreadsheet is excellent for planning and Kajoj's plugin is great for tracking commodity deliveries. BGS-Tally Colonisation brings both features together, and adds a number of extras. It's built as part of BGS-Tally because that already tracks carrier cargo, market data, and provides a range of other utilities capabilities.
+DaftMav's [spreadsheet](https://docs.google.com/spreadsheets/d/1jsZOzNJSnPIWlU88puOc9gQXvsw-MGp8meoQ6k-Yj-Y/copy?usp=sharing) is excellent for planning and [Kajoj's plugin](https://github.com/karolnowacki/edmc-colonisation-plugin) is great for tracking commodity deliveries. BGS-Tally Colonisation brings both features together, and adds a number of extras. It's built as part of BGS-Tally because that already tracks carrier cargo, market data, and provides a range of other utilities capabilities.
 
 
 ### Features
@@ -139,9 +139,9 @@ What is displayed is configurable as follows.
 
 [[/images/use-colonisation/markets.png| width=500px| alt=Colonisation Markets Window]]
 
-# Limitations
+# Tips and Tricks
 
-Due to journal file limitations, when builds are renamed, BGS-Tally Colonisation may create a duplicate entry. This can usually be avoided by renaming the build in the plan before visiting the base.
+Due to journal file limitations, when builds are renamed, BGS-Tally Colonisation may create a duplicate entry. This can usually be avoided by renaming the build in the plan before visiting the base. The strong recommendation is that if you rename a base, or if E:D renames a base upon completion, you manually change its name in BGS-Tally to match.
 
 Also due to journal limitations, often it is not possible to identify the type of an imported build and these must be entered manually.
 
