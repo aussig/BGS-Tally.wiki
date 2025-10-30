@@ -2,7 +2,7 @@
 
 # BGS Tally
 
-This is a plugin to track and report on your personal Background Simulation (BGS), Colonisation, Powerplay and Thargoid War (TW) activity in Elite Dangerous. It generates Discord-ready text, summarising your activity for various factions, that can either be copied-and-pasted or automatically posted to Discord at the click of a button.
+This is a plugin to track and report on your personal Background Simulation (BGS), Colonisation, Powerplay Merits (PP) and Thargoid War (TW) activity in Elite Dangerous. It generates Discord-ready text, summarising your activity for various factions, that can either be copied-and-pasted or automatically posted to Discord at the click of a button.
 
 [[/images/basic-use/report.png| width=769px | alt=Discord Post]]
 
@@ -59,6 +59,8 @@ The plugin provides a range of features to enable the management of your Colonis
     1. Shows carrier and ship cargo quantities sortable by tonnes, trips, or percentage
     1. When docked, highlights commodities available at that station
 
+1. Full integration with the Raven Colonial online Colonisation management website.
+
 ## It Tracks Powerplay Activity
 
 The plugin ***automatically*** tracks your Powerplay merits gained each BGS tick.
@@ -83,7 +85,7 @@ The plugin ***automatically*** tracks the following activities for the 🍀 Thar
 
 ## It Reports Activity To Discord
 
-The plugin allows you to report your activity to a Discord server or servers of your choice at the click of a button, with separate channels for BGS and TW if you need.
+The plugin allows you to report your activity to a Discord server or servers of your choice at the click of a button, or fully automatically, with separate channels for BGS, PP and TW if you need.
 
 If you prefer to post your activity manually, there is also a quick copy-to-clipboard button for the activity report.
 
