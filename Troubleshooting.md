@@ -1,4 +1,6 @@
-### Nothing Appearing in Activity Window
+## BGS / Thargoid War Tracking Issues
+
+### Nothing Appearing in BGS / Thargoid War Activity Window
 
 1. **Ensure that BGSTally is active**:  In _File_ &rarr; _Settings_ &rarr; _BGS-Tally_, ensure _BGS Tally Active_ is ticked.
 
@@ -11,22 +13,6 @@
 5. Ensure you have actually **done activity that counts for the BGS**. For example, handing in BVs for a faction that isn't present in the system doesn't count for anything.
 
 6. Ensure that **EDMC is picking up Elite's journal file location correctly**: Go to _File_ &rarr; _Settings_ &rarr; _Configuration_ and check the _E:D journal file location_ is pointing to your active game journal.
-
-### In-game Overlay Doesn't Appear
-
-1. If the in-game overlay doesn't appear, ensure you've installed the [EDMCOverlay plugin from here](https://github.com/inorton/EDMCOverlay/releases/latest) and restarted EDMC.
-
-2. Also ensure you have enabled the overlay in the BGS-Tally settings panel:
-
-    [[/images/overlay/settings.png| width=500px | alt=Overlay Settings Panel]]
-
-3. The Overlay requires Elite Dangerous to be running in either "Windowed" or "Borderless Fullscreen" modes.
-
-4. If it still doesn't show up, try restarting EDMC **with the game already running and at the main menu**. This is especially important if you are running Windows 11 or if you run multiple accounts and switch between the Steam, Frontier and Epic versions of the game - EDMCOverlay can get very confused by this.
-
-### In-game Overlay Shows a Solid Red Block
-
-This is the urgent warning message, which should be black text on a red background, but due to a bug in EDMCOverlay, it doesn't always draw the text so ends up showing a solid red block. This is an intermittent error.
 
 ### Tick Isn't Detected
 
@@ -42,12 +28,27 @@ This is a known game bug, where it sometimes simply doesn't log your Cartography
 
 Unfortunately the game does not log provide enough information for tracking installation scenarios automatically, so you will need to tally these manually. Megaship scenarios should be tracked automatically.
 
-### 'Post to Discord' Button is Greyed Out
+### BGS / TW Activity Not Tallied in a System
 
-To be able to post to Discord, you must:
+If you quit EDMC, jump to a new system, then relaunch EDMC, BGS-Tally realises that you are in a new system but it isn't able to get hold of faction or conflict information in this situation. If you haven't visited the system already in the current tick, this can mean BGS and TW activity is not logged correctly.
 
-1. Set up at least one Discord webhook in your BGS-Tally settings. Instructions are [here &rarr;](Basic-Setup#step-4---optionally-enable-discord-integration).
-2. Set a Discord username in your BGS-Tally settings. Instructions are [here &rarr;](Basic-Setup#step-5---set-discord-username).
+If you plan to work in the new system, you should jump to another system and back, or re-log to the main menu and back, either of which will properly load up the factions and conflicts.
+
+### Negative INF for Some Mission Types not Tallied
+
+For certain mission types, for example illegal black box collection, the negative INF component of the mission is sometimes not tallied. Unfortunately this is due to an intermittent game bug where it fails to log the target faction. Nothing can be done about this, so the only solution is to tally this -ve INF manually.
+
+
+## Colonisation Issues
+
+### Empty Red Layouts in Build List
+
+If you are seeing entries in your build list with empty layouts highlighted in red, you will need to set the layouts manually as the game doesn't provide enough information in the journal to populate automatically.
+
+[[/images/troubleshooting/colonisation-empty-layouts.png| width=500px| alt=Colonisation Empty Layouts highlighted in red]]
+
+
+## Fleet Carrier Issues
 
 ### Fleet Carrier Button is Greyed Out
 
@@ -79,21 +80,44 @@ If the 'From' system is showing as 'Unknown' then this is most likely because yo
 
 Otherwise, follow the troubleshooting steps in [Fleet Carrier Button is Greyed Out](#fleet-carrier-button-is-greyed-out) above.
 
-### BGS / TW Activity Not Tallied in a System
 
-If you quit EDMC, jump to a new system, then relaunch EDMC, BGS-Tally realises that you are in a new system but it isn't able to get hold of faction or conflict information in this situation. If you haven't visited the system already in the current tick, this can mean BGS and TW activity is not logged correctly.
+## Discord Issues
 
-If you plan to work in the new system, you should jump to another system and back, or re-log to the main menu and back, either of which will properly load up the factions and conflicts.
+### 'Post to Discord' Button is Greyed Out
 
-### Negative INF for Some Mission Types not Tallied
+To be able to post to Discord, you must:
 
-For certain mission types, for example illegal black box collection, the negative INF component of the mission is sometimes not tallied. Unfortunately this is due to an intermittent game bug where it fails to log the target faction. Nothing can be done about this, so the only solution is to tally this -ve INF manually.
+1. Set up at least one Discord webhook in your BGS-Tally settings. Instructions are [here &rarr;](Basic-Setup#step-4---optionally-enable-discord-integration).
+2. Set a Discord username in your BGS-Tally settings. Instructions are [here &rarr;](Basic-Setup#step-5---set-discord-username).
+
+
+## Overlay Issues
+
+### In-game Overlay Doesn't Appear
+
+1. If the in-game overlay doesn't appear, ensure you've installed the [EDMCOverlay plugin from here](https://github.com/inorton/EDMCOverlay/releases/latest) and restarted EDMC.
+
+2. Also ensure you have enabled the overlay in the BGS-Tally settings panel:
+
+    [[/images/overlay/settings.png| width=500px | alt=Overlay Settings Panel]]
+
+3. The Overlay requires Elite Dangerous to be running in either "Windowed" or "Borderless Fullscreen" modes.
+
+4. If it still doesn't show up, try restarting EDMC **with the game already running and at the main menu**. This is especially important if you are running Windows 11 or if you run multiple accounts and switch between the Steam, Frontier and Epic versions of the game - EDMCOverlay can get very confused by this.
+
+### In-game Overlay Shows a Solid Red Block
+
+This is the urgent warning message, which should be black text on a red background, but due to a bug in EDMCOverlay, it doesn't always draw the text so ends up showing a solid red block. This is an intermittent error.
+
+
+## Objectives Issues
 
 ### Objectives / Missions Button is Greyed Out
 
 Objectives are sent to BGS-Tally from a server, so this button is only available when you connect to a server that supports them. If you want to take advantage of this feature, you'll need to set up a server yourself that implements [BGS-Tally API v1.6.0](API) or above, or be part of a player group or squadron that runs a compatible server.
 
-### Reporting a Bug
+
+## Reporting a Bug if your Issue Isn't Covered Here
 
 If you've tried the solutions above and still think you have found a bug, I'm available for chat on [the BGS-Tally Discord server](https://discord.gg/YDNVtjPnnm) or the EDCD Community Developers and Elite Kode Discord servers (user `Aussi`), or you can raise a bug here on GitHub in the [Issues](https://github.com/aussig/BGS-Tally/issues) area - please attach the following files to help with diagnosing the problem:
 
