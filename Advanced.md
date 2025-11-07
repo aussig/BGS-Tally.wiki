@@ -38,9 +38,12 @@ The global settings that affect all panels are configured in the `[overlay]` sec
 Each panel is configured in its own section of the file, with the section title in square brackets. For example the `[overlay.frame.cmdr_info]` section controls the panel showing information about CMDRs you interact with in-game.  The available panels are:
 
 * `[overlay.frame.cmdr_info]` - Information about CMDRs you interact with in game.
+* `[overlay.frame.colonisation]` - Panel showing information relating to your colonisation builds.
 * `[overlay.frame.indicator]` - Small rectangular indicator that flashes up whenever you do any BGS or TW activity.
 * `[overlay.frame.info]` - Panel that shows general information about the BGS-Tally plugin, for example on startup.
+* `[overlay.frame.objectives]` - Panel showing your objectives. Objectives are only available if you have connected BGS-Tally to a server that supports them.
 * `[overlay.frame.system_info]` - Panel showing information about the system you have just done BGS or TW work in.
+* `[overlay.frame.system_tick]` - Panel showing the time of the last tick for the current system (if it is a populated system).
 * `[overlay.frame.tick]` - Panel showing the time of the last tick.
 * `[overlay.frame.tickwarn]` - Panel showing warning or info messages about the tick (for example if it's imminent or overdue).
 * `[overlay.frame.tw]` - Panel showing information about the Thargoid War progress in the current system.
