@@ -24,7 +24,7 @@ Ensure the _BGS Tally Active_ checkbox is ticked:
 
 The first 6 settings under `Discord Options` affect the content of your Discord posts. These are described in detail in the [Usage ‐ BGS and TW Tracking](Usage-‐-BGS-and-TW-Tracking#discord) section.
 
-The 7th setting - `Automatically Post BGS and TW Activity` - when enabled will switch on fully automatic posting of your work to Discord. To avoid hitting rate limits, this is restricted to a maximum of one post every 5 minutes.
+The 7th setting - `Automatically Post BGS and TW Activity` - when enabled will switch on fully automatic posting of your work to Discord. To avoid hitting rate limits, this is restricted to a maximum of one post every minute.
 
 [[/images/basic-setup/discord-options.png| width=500px | alt=BGS Tally Discord Options]]
 
