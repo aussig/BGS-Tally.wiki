@@ -69,7 +69,11 @@ The factions in the selected system are listed below in a table, with the follow
 
 If you have fought at on-foot CZs, the settlement names are listed below the faction.
 
-Some of the above have manual controls for adjusting your count. In the case of in-space installation scenarios, manual is currently the only way to tally them. In the case of `INF`, the game can be inaccurate when calculating it (for example, none is logged when doing missions for NPCs standing in stations, and -ve INF is sometimes not associated with a faction for some mission types), and in the case of `Expl`, the game sometimes simply doesn't log it, so this allows you to tweak the tally.
+Some of the above have manual controls for adjusting your count:
+
+* In the case of in-space installation scenarios, manual is currently the only way to tally them.
+* In the case of `INF`, the game can be inaccurate when calculating it (for example, none is logged when doing missions for NPCs standing in stations, and -ve INF is sometimes not associated with a faction for some mission types). Note that the manual INF adjusters are applied _after_ any automatically tallied INF, so they will show '0' even if you have handed in some missions.
+* In the case of `Expl`, the game sometimes simply doesn't log it, so this allows you to tweak the tally.
 
 
 #### Discord
