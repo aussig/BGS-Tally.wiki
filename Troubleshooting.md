@@ -38,6 +38,10 @@ If you plan to work in the new system, you should jump to another system and bac
 
 For certain mission types, for example illegal black box collection, the negative INF component of the mission is sometimes not tallied. Unfortunately this is due to an intermittent game bug where it fails to log the target faction. Nothing can be done about this, so the only solution is to tally this -ve INF manually.
 
+### Primary and Secondary INF showing '0' in Activity Table
+
+Manual INF adjusters are applied _after_ any automatically tallied INF, so they will show '0' even if you have handed in some missions. The manual adjusters allow both positive and negative values, so you can decrease the INF for a faction below what has been automatically tallied, if you need.
+
 
 ## Colonisation Issues
 
