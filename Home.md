@@ -2,7 +2,7 @@
 
 # BGS Tally
 
-This is a plugin to track and report on your personal Background Simulation (BGS), Colonisation, Powerplay Merits (PP) and Thargoid War (TW) activity in Elite Dangerous. It generates Discord-ready text, summarising your activity for various factions, that can either be copied-and-pasted or automatically posted to Discord at the click of a button.
+This is an EDMC plugin to track and report on your personal Background Simulation (BGS), Colonisation, Powerplay Merits (PP) and Thargoid War (TW) activity in Elite Dangerous. It generates Discord-ready text, summarising your activity for various factions, that can either be copied-and-pasted or posted to Discord either at the click of a button or fully automatically.
 
 [[/images/basic-use/report.png| width=769px | alt=Discord Post]]
 
@@ -12,7 +12,7 @@ BGS-Tally is translated into a number of languages. It will automatically pick u
 
 The plugin ***automatically*** tracks the following activities, for each faction in each system, as you play the game:
 
-1. Mission INF, split by each mission reward level ➊, ➋, ➌, ➍, ➎ and into primary 🅟 and secondary 🅢 if you choose
+1. Mission Influence, split by each mission reward level ➊, ➋, ➌, ➍, ➎ and into primary 🅟 and secondary 🅢 if you choose
 1. Election / War / CivilWar mission count
 1. Total trade purchases, split by demand level at the market 🅻 / 🅼 / 🅷 if you choose
 1. Total trade profit, and negative trade loss, split by demand level at the market 🆉 / 🅻 / 🅼 / 🅷 if you choose
@@ -112,7 +112,7 @@ Multiple missions can be active at any time, and missions can contain one or mor
 
 ## It Optionally Provides Information In-Game, Overlaid in your Cockpit
 
-If you install the EDMCOverlay plugin, BGS-Tally provides an in-game overlay displaying:
+If you install either the [EDMCModernOverlay](https://github.com/SweetJonnySauce/EDMCModernOverlay), [EDMCOverlay](https://github.com/inorton/EDMCOverlay) or [edmcoverlay2](https://github.com/pan-mroku/edmcoverlay2) plugins, BGS-Tally provides an in-game overlay displaying:
 
 1. The current galaxy-wide tick time, and alerting you when the next tick is due within an hour
 1. The current system tick time for your current system
@@ -122,13 +122,11 @@ If you install the EDMCOverlay plugin, BGS-Tally provides an in-game overlay dis
 1. A warning while in space Conflict Zones when you target a friendly vessel
 1. Information when you target a CMDR
 1. A list of commodities required for your current colonisation build.
-1. A list of your current mission objectives
-
-    <span style="font-size:0.75em;">_Note that this feature requires connection to a server that supports Objectives via the BGS-Tally API._</span>
+1. A list of your current mission objectives <span style="font-size:0.75em;">_Note that this feature requires connection to a server that supports Objectives via the BGS-Tally API._</span>
 
 ## It has Other Useful Features
 
-1. Every time you target another commander (whether in their own ship or a taxi / dropship), receive a friend request, add a friend, are interdicted by a commander, receive a message from a commander in local chat, are invited to a team, are killed by a CMDR or are killed by a team, it stores the details for you to review. If the commander has an Inara profile, and if they are in a squadron and their squadron has an Inara page, links are displayed to take you to those pages on Inara. You can post this information to a Discord channel of your choice.
+1. Every time you target another commander, receive a friend request, add a friend, are interdicted by a commander, receive a message from a commander in local chat, are invited to a team, are killed by a CMDR or are killed by a team, it stores the details for you to review. If the commander has an Inara profile, and if they are in a squadron and their squadron has an Inara page, links are displayed to take you to those pages on Inara. You can post this information to a Discord channel of your choice.
 1. If you own a Fleet Carrier:
     1. It allows you to automatically announce your commodities and materials buy and sell orders, with quantities and prices, to a Discord channel of your choice.
     1. It can automatically report your carrier jumps (and cancelled jumps) to a Discord channel of your choice.

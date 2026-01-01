@@ -45,13 +45,11 @@ Click the _Open Plugins Folder_ button which will open a Windows / Linux File Br
 
 Move the `BGS-Tally` folder you extracted from the zip earlier into the plugins folder opened in the previous step.
 
-### Step 9 - OPTIONALLY Install the EDMCOverlay Plugin
+### Step 9 - OPTIONALLY Install an In-game Overlay Plugin
 
-If you want BGS-Tally to display useful in-game information, overlaid directly on your cockpit while flying, you can optionally [install the EDMCOverlay plugin from here](https://github.com/inorton/EDMCOverlay/releases/latest).
+If you want BGS-Tally to display useful in-game information, overlaid directly on your cockpit while flying, you can optionally install the [EDMCModernOverlay plugin](https://github.com/SweetJonnySauce/EDMCModernOverlay) (Windows and Linux, recommended), [EDMCOverlay plugin](https://github.com/inorton/EDMCOverlay/releases/latest) (Windows) or [edmcoverlay2 plugin](https://github.com/pan-mroku/edmcoverlay2) (Linux).
 
-Note that if you are using another plugin (such as [ED Recon](https://github.com/lekeno/edr)) that has EDMCOverlay built in then you don't need to install EDMCOverlay separately - the BGS-Tally overlay should just work.
-
-Also note that the game must be running in either "Windowed" or "Bordless Fullscreen" modes for the overlay to show.
+Also note that the game must be running in either "Windowed" or "Bordless Fullscreen" modes for the in-game overlay provided by these plugins to show.
 
 ### Step 10 - Quit and Restart EDMC
 
