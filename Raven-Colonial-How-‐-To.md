@@ -65,7 +65,7 @@ Changes made to your fleetcarrier's cargo are sent to RC.
 
 #### Completion
 
-When you make the final contribution or when you visit the site after completion the build will be marked as completed and BGS-Tally will endeavor to mark the project as completed in RC.
+When you make the final contribution or when you visit the site after completion the build will be marked as completed. BGS-Tally will not mark the project as completed in RC as this is irreversible.
 
 This process can be somewhat challenging as a site's internal market identifier may change upon completion. This makes it hard to definitively determine that a site in the game is the result of completing a project (see [Challenges/Limitations](#Challenges/Limitations). Hopefully in future the CAPI market endpoint will make this easier.
 
