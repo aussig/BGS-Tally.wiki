@@ -22,4 +22,4 @@ Earlier versions of the API are documented here:
 * [v1.0.0](https://app.swaggerhub.com/apis-docs/bgstally/BGS-Tally/1.0.0) - Implemented in BGS-Tally 3.0.0
 
 > [!NOTE]
-> Developers: The latest bleeding-edge version is [documented here](https://app.swaggerhub.com/apis-docs/bgstally/BGS-Tally/latest), which is under development and subject to change and therefore may include as-yet unreleased features. Also, the OpenAPI YAML defining the API is published as a [separate GitHub project here](https://github.com/aussig/BGS-Tally-API), which is kept synchronised with API version releases from the Swagger project.
+> Developers: The latest bleeding-edge version is [documented here](https://app.swaggerhub.com/apis/AUSSI/BGS-Tally/latest), which is under development and subject to change and therefore may include as-yet unreleased features. Also, the OpenAPI YAML defining the API is published as a [separate GitHub project here](https://github.com/aussig/BGS-Tally-API), which is kept synchronised with API version releases from the Swagger project.
