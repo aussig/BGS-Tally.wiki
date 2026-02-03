@@ -4,9 +4,16 @@ The Colonisation feature was inspired by [DaftMav's Colonisation spreadsheet](ht
 
 DaftMav's [spreadsheet](https://docs.google.com/spreadsheets/d/1jsZOzNJSnPIWlU88puOc9gQXvsw-MGp8meoQ6k-Yj-Y/copy?usp=sharing) is excellent for planning and [Kajoj's plugin](https://github.com/karolnowacki/edmc-colonisation-plugin) is great for tracking commodity deliveries. BGS-Tally Colonisation brings both features together, and adds a number of extras. It's built as part of BGS-Tally because that already tracks carrier cargo, market data, and provides a range of other utilities capabilities.
 
+### Deactivation
+
+In order to avoid conflicts with other tools, Colonisation tracking can be completely deactivated in the BGS-Tally options.
+
+[[/images/use-colonisation/options.png| alt=Disable BGS-Tally Colonisation]]
 
 ### Features
-Its purpose is to enable the planning, and tracking, of Colonisation activities. To that end it provides two main views: system planning and build progress tracking.
+
+Its purpose is to enable the planning and tracking of Colonisation activities. To that end it provides two main views: system planning and build progress tracking.
+
 
 #### Planning
 
@@ -29,6 +36,7 @@ Displayed in the ED:MC window only if builds are being tracked.
 
 * Lists required commodities sortable numerically, alphabetically, or by category as station markets do.
 * Togglable between showing all commodities, just those still required, or just those currently relevant.
+* The commodity display can be configured to have limit the number of commodities displayed or to use a scrolling window.
 * Shows user selection of required, delivered, remaining, purchase, cargo, or carrier quantities either in tonnes or ship loads.
 * When docked at a station or carrier highlights required commodities available at that station or carrier.
 * Indicates when a commodity has been fully delivered or purchased.
@@ -130,6 +138,10 @@ What is displayed is configurable as follows.
       1. Purchase – amount still to be purchased i.e. amount remaining minus amount on carrier and in cargo
       1. Cargo – amount in current cargo
       1. Carrier – amount in fleet carrier cargo
+
+1. In the BGS-Tally options you can limit the number of rows of commodities displayed. If you select _Use scrolbar_ a window will be created with that many rows, otherwise the commodity list will simply be truncated to that number of rows.
+
+[[/images/use-colonisation/progress-rows.png| alt=Colonisation Progress Configuration]]
 
 #### Availability
 
