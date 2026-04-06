@@ -39,6 +39,8 @@ If you are connecting to [Comguard](https://comguard.app/), [EICo](https://eicga
 
 [[/images/api-setup/quick-access.png| width=500px | alt=API Server Settings, quick access buttons]]
 
+If you want to connect the API to multiple servers, this is not directly possible with BGS-Tally although it is planned for a future version. However, CMDR JanJonTheo has built a very flexible and useful alternative: A [local relay server](https://github.com/JanJonTheo/VALKBGSTallyRelayServer) that can be configured to pass your data on to other servers. Once you have set this up, just click the 'Local Server' button to configure BGS-Tally to send data locally.
+
 
 ### Step 5 - Establish Connection
 
