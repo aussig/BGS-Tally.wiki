@@ -35,7 +35,7 @@ Enter the four required items, ask your group's administrator for this informati
 
 [[/images/api-setup/configure-server.png| width=500px | alt=API Server Settings]]
 
-If you are connecting to [Comguard](https://comguard.app/), [EICo](https://eicgaming.com/) or [Spectrum](https://78os.space/), click the appropriate quick access button for fast setup - this automatically sets the URL, _Enable Activities_ and _Enable Events_ checkboxes, so you only need to enter your _API key_ which will be provided by the website you're connecting to:
+If you are connecting to [Comguard](https://comguard.app/), [EICo](https://eicgaming.com/) or [Sinistra](https://dashboard.sinistra-ciu.space/), click the appropriate quick access button for fast setup - this automatically sets the URL, _Enable Activities_ and _Enable Events_ checkboxes, so you only need to enter your _API key_ which will be provided by the website you're connecting to:
 
 [[/images/api-setup/quick-access.png| width=500px | alt=API Server Settings, quick access buttons]]
 
