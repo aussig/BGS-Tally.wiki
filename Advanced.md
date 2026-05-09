@@ -67,3 +67,7 @@ The available settings for each panel are:
 Note that if you remove a panel configuration section from the file, or omit any settings from within a section then those settings will revert to the defaults.
 
 Also note that some values are automatically set by BGS-Tally and cannot be overridden - for example the colour of the text in the tick warning panel is automatic (it changes based on the relationship between the current time and the tick time), as is the TTL for the tick panel (as it is always visible).
+
+### Sending Data to Multiple Destination Servers Via the API
+
+If you want to connect the API to multiple servers, this is not directly possible with BGS-Tally although it is planned for a future version. However, CMDR JanJonTheo has built a very flexible and useful alternative: A [local relay server](https://github.com/JanJonTheo/VALKBGSTallyRelayServer) that can be configured to pass your data on to other servers.

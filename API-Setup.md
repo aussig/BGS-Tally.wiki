@@ -35,9 +35,11 @@ Enter the four required items, ask your group's administrator for this informati
 
 [[/images/api-setup/configure-server.png| width=500px | alt=API Server Settings]]
 
-If you are connecting to [Comguard](https://comguard.app/), [EICo](https://eicgaming.com/) or [Spectrum](https://78os.space/), click the appropriate quick access button for fast setup - this automatically sets the URL, _Enable Activities_ and _Enable Events_ checkboxes, so you only need to enter your _API key_ which will be provided by the website you're connecting to:
+If you are connecting to [Comguard](https://comguard.app/), [EICo](https://eicgaming.com/) or [Sinistra](https://dashboard.sinistra-ciu.space/), click the appropriate quick access button for fast setup - this automatically sets the URL, _Enable Activities_ and _Enable Events_ checkboxes, so you only need to enter your _API key_ which will be provided by the website you're connecting to:
 
 [[/images/api-setup/quick-access.png| width=500px | alt=API Server Settings, quick access buttons]]
+
+If you want to connect the API to multiple servers, this is not directly possible with BGS-Tally although it is planned for a future version. However, CMDR JanJonTheo has built a very flexible and useful alternative: A [local relay server](https://github.com/JanJonTheo/VALKBGSTallyRelayServer) that can be configured to pass your data on to other servers. Once you have set this up, just click the 'Local Server' button to configure BGS-Tally to send data locally.
 
 
 ### Step 5 - Establish Connection

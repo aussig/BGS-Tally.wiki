@@ -9,10 +9,11 @@ The API defines the following endpoints, but servers are only required to implem
 
 The latest published version of the API is documented here:
 
-* [v1.7.0](https://app.swaggerhub.com/apis-docs/bgstally/BGS-Tally/1.7.0) - Implemented in BGS-Tally 5.2.0
+* [v1.8.0](https://app.swaggerhub.com/apis-docs/bgstally/BGS-Tally/1.8.0) - Implemented in BGS-Tally 5.5.0
 
 Earlier versions of the API are documented here:
 
+* [v1.7.0](https://app.swaggerhub.com/apis-docs/bgstally/BGS-Tally/1.7.0) - Implemented in BGS-Tally 5.2.0
 * [v1.6.0](https://app.swaggerhub.com/apis-docs/bgstally/BGS-Tally/1.6.0) - Implemented in BGS-Tally 5.0.0
 * [v1.5.0](https://app.swaggerhub.com/apis-docs/bgstally/BGS-Tally/1.5.0) - Implemented in BGS-Tally 4.0.0
 * [v1.4.0](https://app.swaggerhub.com/apis-docs/bgstally/BGS-Tally/1.4.0) - Implemented in BGS-Tally 3.6.0
