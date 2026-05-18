@@ -112,7 +112,7 @@ If you have set up a Discord webhook in the settings, you will see two buttons a
 
 The _Copy to Clipboard_ button does just that - copies the contents of the Discord report field into your clipboard so you can then paste it manually into a channel. Note that this uses the legacy 'text only' post format.
 
-The _Post to Discord_ button automatically posts your activity to the BGS and TW Discord channels associated with the webhook(s) in the settings. This button will not appear if you have not set up any webhooks. [More information on setting up Discord webhooks is available here &rarr;](Discord-Server-Setup).
+The _Post to Discord_ button automatically posts your activity to the BGS and TW Discord channels associated with the webhook(s) in the settings. This button will not appear if you have not set up any webhooks or if you have not set a user name to post to Discord as. [More information on setting up Discord webhooks is available here &rarr;](Discord-Server-Setup).
 
 Alongside the _Post to Discord_ button there is a drop-down allowing you to choose whether to post only BGS, only TW or all activity.
 

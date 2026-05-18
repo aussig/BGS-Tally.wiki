@@ -24,10 +24,6 @@ If there has definitely been a tick, and you are running v1 of BGS-Tally, you ne
 
 This is a known game bug, where it sometimes simply doesn't log your Cartography sales. Unfortunately there's nothing we can do about this, but the cartography fields are manually editable in the activity windows so you can keep track of it manually when this happens.
 
-### Installation Scenario Wins aren't Tallied
-
-Unfortunately the game does not log provide enough information for tracking installation scenarios automatically, so you will need to tally these manually. Megaship scenarios should be tracked automatically.
-
 ### BGS / TW Activity Not Tallied in a System
 
 If you quit EDMC, jump to a new system, then relaunch EDMC, BGS-Tally realises that you are in a new system but it isn't able to get hold of faction or conflict information in this situation. If you haven't visited the system already in the current tick, this can mean BGS and TW activity is not logged correctly.
@@ -41,6 +37,28 @@ For certain mission types, for example illegal black box collection, the negativ
 ### Primary and Secondary INF showing '0' in Activity Table
 
 Manual INF adjusters are applied _after_ any automatically tallied INF, so they will show '0' even if you have handed in some missions. The manual adjusters allow both positive and negative values, so you can decrease the INF for a faction below what has been automatically tallied, if you need.
+
+### Conflict Zone and Scenario Tracking is Unreliable
+
+#### In-Space CZs
+
+BGS-Tally will try to automatically determine the type of in-space CZs and count them. However, the game provides no way of knowing whether you have won a CZ, so **we just assume you'll win** and count the CZ if you fight there. Also note the following on side objectives:
+* Spec ops wing kills 🔠 are tallied as soon as BGS-Tally finds the **first detectable kill** in the spec ops wing. This may not be the first spec ops kill you make because the order of events logged by the game is not predictable, so we need to tally as soon as we spot a kill. Just make sure you finish off those spec ops wings CMDRs!
+* Enemy captain kills 👨‍✈️ will sometimes be tallied and sometimes not, for the same reason.
+* Enemy propagandist wing kills ✒️ are also tallied as soon as BGS-Tally spots the **first detectable kill** in the propagandist wing, for the same reason.
+* Tracking of Capital ship defeats 👑 should be 100% reliable
+
+#### On-foot CZs
+
+BGS-Tally will try to automatically determine the type of on-foot CZs and count them. However, the game provides no way of knowing whether you have won a CZ, so **we assume you'll win and count the CZ if you fight there**.  We try to work out the type of CZ (Low / Medium / High) from the value of the Combat Bond issued, but this can be unreliable when fighting in a team and sharing CBs.  Always carefully check and manually adjust your tallies.
+
+#### Megaship Scenarios
+
+BGS-Tally will try to automatically determine megaship scenarios and count them. However, the game does not provide any way of knowing whether you have won a scenario, so **we assume you'll win and count the megaship scenario if you fight there**.
+
+#### Installation Scenarios
+
+Unfortunately the game does not log provide enough information for tracking installation scenarios automatically, so you will need to tally these manually.
 
 
 ## Colonisation Issues
